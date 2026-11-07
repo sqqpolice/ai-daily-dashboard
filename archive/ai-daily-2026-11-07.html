@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI HOT 每日晨报</title>
+<style>
+  :root{
+    --bg:#eef2f9; --bg2:#f7f9fc; --panel:#ffffff; --panel2:#f8fafc;
+    --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; --line2:#eef2f7;
+    --shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px rgba(15,23,42,.06);
+    --shadow-hi:0 6px 18px rgba(15,23,42,.10),0 18px 48px rgba(15,23,42,.12);
+    --brand:#6366f1; --brand2:#0ea5e9;
+    --radius:18px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0b1020; --bg2:#0e1426; --panel:#141b30; --panel2:#101728;
+      --ink:#e6ecf7; --muted:#94a3b8; --line:#243049; --line2:#1c2438;
+      --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35);
+      --shadow-hi:0 8px 24px rgba(0,0,0,.45),0 20px 50px rgba(0,0,0,.5);
+      --brand:#818cf8; --brand2:#38bdf8;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);
+    color:var(--ink); font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1180px; margin:0 auto; padding:0 20px 64px}
+
+  /* Hero */
+  .hero{
+    position:relative; overflow:hidden; margin:22px 0 14px; padding:34px 32px 30px;
+    border-radius:26px; color:#fff;
+    background:
+      radial-gradient(1100px 320px at 12% -20%, rgba(99,102,241,.55), transparent 60%),
+      radial-gradient(900px 320px at 95% 0%, rgba(14,165,233,.45), transparent 55%),
+      linear-gradient(135deg,#4f46e5 0%,#0ea5e9 60%,#22d3ee 100%);
+    box-shadow:var(--shadow-hi);
+  }
+  .hero::after{content:"";position:absolute;inset:0;background:radial-gradient(600px 200px at 80% 120%,rgba(255,255,255,.18),transparent 60%);pointer-events:none}
+  .hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+  .brand{font-weight:700;letter-spacing:.5px;font-size:14px;opacity:.95;
+    display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(255,255,255,.10)}
+  .brand .dot{width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.25)}
+  .hero-date{font-size:14px;opacity:.95;font-weight:600}
+  .hero-title{margin:18px 0 6px;font-size:clamp(30px,5vw,46px);font-weight:800;letter-spacing:1px;line-height:1.1}
+  .hero-sub{margin:0;font-size:15px;opacity:.95}
+  .hero-sub strong{font-size:20px}
+  .hero-stats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:22px}
+  .stat{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:12px 10px;text-align:center;backdrop-filter:blur(6px)}
+  .stat-ico{font-size:20px;display:block;line-height:1}
+  .stat-num{display:block;font-size:26px;font-weight:800;margin:4px 0 2px}
+  .stat-lbl{display:block;font-size:11.5px;opacity:.92;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .hero-note{margin-top:18px;font-size:12.5px;opacity:.85;display:flex;gap:14px;flex-wrap:wrap}
+  .hero-note .pill{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:3px 10px}
+  .hero-note .warn{background:rgba(251,191,36,.22);border-color:rgba(251,191,36,.5);color:#fff}
+
+  /* Nav */
+  .nav{position:sticky;top:0;z-index:20;display:flex;gap:8px;flex-wrap:wrap;align-items:center;
+    margin:14px 0 22px;padding:10px;background:color-mix(in srgb,var(--panel) 86%,transparent);
+    border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);backdrop-filter:blur(10px)}
+  .nav a{display:inline-flex;align-items:center;gap:6px;padding:8px 13px;border-radius:11px;
+    color:var(--ink);text-decoration:none;font-size:13.5px;font-weight:600;border:1px solid transparent;transition:.18s}
+  .nav a:hover{background:var(--panel2);border-color:var(--line)}
+  .nav a b{font-variant-numeric:tabular-nums;background:var(--line2);border-radius:7px;padding:1px 7px;font-size:12px;color:var(--muted)}
+  .nav .nav-all{margin-left:auto;color:var(--brand)}
+  @media(max-width:640px){.nav .nav-all{margin-left:0}}
+
+  /* History bar */
+  .hist-toggle{display:inline-flex;align-items:center;gap:6px;margin:0 0 14px;padding:8px 14px;border-radius:11px;cursor:pointer;
+    border:1px solid var(--line);background:var(--panel);color:var(--ink);font-weight:700;font-size:13.5px;box-shadow:var(--shadow);transition:.18s}
+  .hist-toggle:hover{border-color:var(--brand);transform:translateY(-2px)}
+  .histbar{margin:0 0 22px;padding:14px;background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+  .hist-title{font-weight:800;font-size:13.5px;color:var(--muted);display:block;margin-bottom:10px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{display:inline-flex;align-items:center;gap:5px;padding:7px 12px;border-radius:10px;font-size:12.5px;font-weight:600;
+    text-decoration:none;cursor:pointer;border:1px solid var(--line);background:var(--panel2);color:var(--ink);transition:.16s;font-variant-numeric:tabular-nums}
+  .chip:hover{border-color:var(--brand);background:color-mix(in srgb,var(--brand) 8%,var(--panel2));transform:translateY(-1px)}
+  .chip-home{background:color-mix(in srgb,var(--brand) 12%,var(--panel));border-color:color-mix(in srgb,var(--brand) 30%,var(--line));color:var(--brand)}
+  .histbanner{margin:0 0 20px;padding:10px 16px;border-radius:12px;font-size:13px;font-weight:600;
+    background:color-mix(in srgb,#f59e0b 14%,var(--panel));border:1px solid color-mix(in srgb,#f59e0b 35%,var(--line));color:var(--ink)}
+  .histbanner b{color:#d97706}
+  @media(prefers-color-scheme:dark){.histbanner b{color:#fbbf24}}
+
+  /* Sections */
+  .sec{margin:30px 0}
+  .sec-head{display:flex;align-items:center;gap:12px;margin:0 0 16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+  .sec-ico{width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;border-radius:11px;font-size:19px;
+    background:color-mix(in srgb,var(--c) 16%,transparent);border:1px solid color-mix(in srgb,var(--c) 30%,transparent)}
+  .sec-head h2{margin:0;font-size:21px;font-weight:800;letter-spacing:.3px}
+  .sec-count{margin-left:auto;font-size:13px;font-weight:700;color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent);
+    border:1px solid color-mix(in srgb,var(--c) 28%,transparent);border-radius:999px;padding:3px 12px;font-variant-numeric:tabular-nums}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+  .card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px 20px 16px;box-shadow:var(--shadow);transition:transform .18s,box-shadow .18s,border-color .18s;overflow:hidden}
+  .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--c);opacity:.85}
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hi);border-color:color-mix(in srgb,var(--c) 45%,var(--line))}
+  .card-num{position:absolute;top:14px;right:16px;font-size:13px;font-weight:800;color:var(--c);
+    background:color-mix(in srgb,var(--c) 12%,transparent);border:1px solid color-mix(in srgb,var(--c) 26%,transparent);
+    border-radius:9px;min-width:30px;height:30px;display:grid;place-items:center;font-variant-numeric:tabular-nums}
+  .card-title{margin:0 38px 8px 0;font-size:16.5px;line-height:1.4;font-weight:700}
+  .card-title a{color:var(--ink);text-decoration:none}
+  .card-title a:hover{color:var(--c);text-decoration:underline;text-underline-offset:3px}
+  .card-sum{margin:0 0 14px;font-size:13.5px;color:var(--muted);line-height:1.65}
+  .card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px;border-top:1px solid var(--line2)}
+  .src{font-size:12px;color:var(--muted);display:inline-flex;align-items:center;gap:6px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .src .badge{background:var(--line2);border-radius:6px;padding:1px 7px;font-weight:600;color:var(--ink)}
+  .lnk{font-size:12.5px;font-weight:700;color:var(--c);text-decoration:none;white-space:nowrap;
+    display:inline-flex;align-items:center;gap:3px;padding:5px 10px;border-radius:9px;border:1px solid color-mix(in srgb,var(--c) 30%,transparent);background:color-mix(in srgb,var(--c) 8%,transparent)}
+  .lnk:hover{background:color-mix(in srgb,var(--c) 16%,transparent)}
+
+  .empty{background:var(--panel2);border:1px dashed var(--line);border-radius:14px;padding:22px;text-align:center;color:var(--muted);font-size:13.5px}
+
+  /* Footer */
+  footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:12.5px}
+  .refresh{display:inline-flex;align-items:center;gap:7px;cursor:pointer;border:1px solid var(--line);background:var(--panel);
+    color:var(--ink);font-weight:700;font-size:13px;padding:9px 15px;border-radius:11px;box-shadow:var(--shadow);transition:.18s}
+  .refresh:hover{transform:translateY(-2px);box-shadow:var(--shadow-hi);border-color:var(--brand)}
+  .refresh:disabled{opacity:.6;cursor:progress;transform:none}
+  .toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);opacity:0;
+    background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;font-size:13px;font-weight:600;
+    box-shadow:var(--shadow-hi);transition:.25s;pointer-events:none;z-index:50}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+  noscript{display:block;padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:14px;color:var(--muted)}
+  @media(max-width:680px){
+    .hero-stats{grid-template-columns:repeat(2,1fr)}
+    .hero{padding:26px 20px}
+    .wrap{padding:0 14px 48px}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero" id="hero"></header>
+    <nav class="nav" id="nav"></nav>
+    <button class="hist-toggle" id="histToggle" type="button">📅 历史日报</button>
+    <div class="histbar" id="histbar" hidden>
+      <span class="hist-title">选择日期查看历史日报（站内直接切换，无需跳走）</span>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="histbanner" id="histbanner" hidden></div>
+    <main id="content"></main>
+    <footer>
+      <span id="foot-meta"></span>
+      <button class="refresh" id="refreshBtn">⟳ 刷新数据</button>
+    </footer>
+  </div>
+  <div class="toast" id="toast"></div>
+
+  <script type="application/json" id="aihot-data">{"source":{"date":"2026-11-07","generatedAt":"2026-11-07T00:00:08.835Z","windowStart":"2026-11-06T00:00:00.000Z","windowEnd":"2026-11-07T00:00:00.000Z","links":{"aihot":"https://aihot.news/daily/2026-11-07"},"attribution":{"name":"AIHOT","url":"https://aihot.news/daily/2026-11-07"},"lead":{"title":"Bloomberg：OpenAI 完成 110 亿美元融资首批到账，估值达 1.25 万亿美元","leadParagraph":"据 Bloomberg，OpenAI 完成 110 亿美元新融资，这是估值 1.25 万亿美元一轮的首笔资金。投资者当日已打款，剩余部分总额最高 200 亿美元，预计数周内到账。"},"sections":[{"label":"模型发布/更新","items":[{"title":"百度发布 ERNIE-5.5-Flash-Base 开源 Base 模型，280B 总参数每 token 激活 14B","summary":"百度文心团队发布 ERNIE-5.5-Flash-Base，在 Hugging Face 开放预训练终点 Base 权重，提供 FP8 与 BF16 两种 safetensors。","source":{"name":"百度文心 ERNIE 官方博客"},"links":{"aihot":"https://aihot.news/items/r3360gkpmqpyyt2ii9cp1k9rz","original":"https://ernie.baidu.com/zh/release/ernie-5-5-flash-base/"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/r3360gkpmqpyyt2ii9cp1k9rz"},"sourceName":"百度文心 ERNIE 官方博客","sourceUrl":"https://ernie.baidu.com/zh/release/ernie-5-5-flash-base/","permalink":"https://aihot.news/items/r3360gkpmqpyyt2ii9cp1k9rz"},{"title":"蚂蚁百灵发布 Ling-3.2-flash：原生多模态，560B 总参数单步激活 25B","summary":"蚂蚁百灵发布原生多模态模型 Ling-3.2-flash，总参数 560B、单步激活 25B，支持 1M 原生长上下文，重点强化视觉反馈自检与异常自适应恢复能力。","source":{"name":"公众号：蚂蚁百灵（Ling）"},"links":{"aihot":"https://aihot.news/items/apnpwouw9phkt81pijcxcl1a1","original":"https://mp.weixin.qq.com/s/k1AUP6MNS0zqtcc92idrcg"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/apnpwouw9phkt81pijcxcl1a1"},"sourceName":"公众号：蚂蚁百灵（Ling）","sourceUrl":"https://mp.weixin.qq.com/s/k1AUP6MNS0zqtcc92idrcg","permalink":"https://aihot.news/items/apnpwouw9phkt81pijcxcl1a1"}]},{"label":"产品发布/更新","items":[{"title":"OpenRouter 发布新一代 Auto Router 与 Auto Code 路由器","summary":"OpenRouter 发布新一代 Auto Router，并推出专为编码场景的 Auto Code（openrouter/auto-code），替换 openrouter/auto 即可使用。","source":{"name":"OpenRouter：Announcements（RSS）"},"links":{"aihot":"https://aihot.news/items/ed4gnfu2f09xz5t7ur690iadn","original":"https://openrouter.ai/blog/announcements/auto-and-auto-code-routers/"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/ed4gnfu2f09xz5t7ur690iadn"},"sourceName":"OpenRouter：Announcements（RSS）","sourceUrl":"https://openrouter.ai/blog/announcements/auto-and-auto-code-routers/","permalink":"https://aihot.news/items/ed4gnfu2f09xz5t7ur690iadn"},{"title":"Meta 在 Muse 应用中推出 spaces 自定义个性化体验","summary":"Meta 推出 spaces，一种在 Muse 内通过描述想法构建个性化体验的交互方式，例如节日礼物追踪、每日文字游戏或 DIY 规划板。用户可随用随调整、决定空间在 Muse 中的位置和出现时间，连接应用后空间会在后台自动更新；spaces 从今日起在 Muse 全部可用地区开放，Meta 还在探索分享空间以支持协作，并向 Muse 推出基于 Muse Wonder 训练的专用模型版本。","source":{"name":"Meta：Newsroom · AI（RSS）"},"links":{"aihot":"https://aihot.news/items/f3hogz1c4bmgbcwblqblumxpv","original":"https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app/"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/f3hogz1c4bmgbcwblqblumxpv"},"sourceName":"Meta：Newsroom · AI（RSS）","sourceUrl":"https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app/","permalink":"https://aihot.news/items/f3hogz1c4bmgbcwblqblumxpv"},{"title":"Cursor 推出与智能体的实时语音聊天","summary":"Cursor 推出与智能体的实时语音聊天功能，可用语音提出更改、询问进展并听取智能体播报的简短进度。语音聊天支持智能体窗口、IDE、Web 端和 iOS，可搜索历史消息和通话、在多个 worker 间切换，iOS 上还支持“Hey Siri, call Cursor”发起通话。","source":{"name":"Cursor：Changelog（网页）"},"links":{"aihot":"https://aihot.news/items/nzxzrjiqbmjkybz85mcylo2xo","original":"https://cursor.com/changelog/voice-chat"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/nzxzrjiqbmjkybz85mcylo2xo"},"sourceName":"Cursor：Changelog（网页）","sourceUrl":"https://cursor.com/changelog/voice-chat","permalink":"https://aihot.news/items/nzxzrjiqbmjkybz85mcylo2xo"},{"title":"Amp 发布 spaces：由单个 Agent 自动生成和协调多线程的协作空间","summary":"Amp 今日推出 spaces，一种与 Agent 和团队协作的新方式。每个 space 是与单个 Agent 的对话，由它负责为用户生成和协调其他 Agent 线程，无需自己创建和组织线程。","source":{"name":"Amp Chronicle"},"links":{"aihot":"https://aihot.news/items/w59f8d3md3ct7dj9akyn599dz","original":"https://ampcode.com/news/spaces"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/w59f8d3md3ct7dj9akyn599dz"},"sourceName":"Amp Chronicle","sourceUrl":"https://ampcode.com/news/spaces","permalink":"https://aihot.news/items/w59f8d3md3ct7dj9akyn599dz"}]},{"label":"行业动态","items":[{"title":"Bloomberg：OpenAI 完成 110 亿美元融资首批到账，估值达 1.25 万亿美元","summary":"据 Bloomberg，OpenAI 完成 110 亿美元新融资，这是估值 1.25 万亿美元一轮的首笔资金。投资者当日已打款，剩余部分总额最高 200 亿美元，预计数周内到账。","source":{"name":"X：Rohan Paul (@rohanpaul_ai)"},"links":{"aihot":"https://aihot.news/items/m45kaixmfb2554qlzxbpnir36","original":"https://x.com/rohanpaul_ai/status/2118813225336873181"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/m45kaixmfb2554qlzxbpnir36"},"sourceName":"X：Rohan Paul (@rohanpaul_ai)","sourceUrl":"https://x.com/rohanpaul_ai/status/2118813225336873181","permalink":"https://aihot.news/items/m45kaixmfb2554qlzxbpnir36"},{"title":"美国中期选举后数据中心民意反弹引发AI股暴跌","summary":"作者复盘美股AI板块大跌，纳斯达克盘中跌超5%，费城半导体指数一度跌近11%，英伟达跌近9%，纳指一天蒸发近1.8万亿美元市值。背景是中期选举民主党拿下两院，亚利桑那州众议员安萨里提出应暂停先进AI开发，此前桑德斯等人在9月提过《2026年禁止人工超级智能法案》，按训练算力10的25次方划线并规定违规个人最高判20年、公司可强制解散。","source":{"name":"公众号：数字生命卡兹克"},"links":{"aihot":"https://aihot.news/items/ulp3wiu0wqc134cllhoas33kw","original":"https://mp.weixin.qq.com/s/k0Yt8r-ViM8FN1axHrP8tQ"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/ulp3wiu0wqc134cllhoas33kw"},"sourceName":"公众号：数字生命卡兹克","sourceUrl":"https://mp.weixin.qq.com/s/k0Yt8r-ViM8FN1axHrP8tQ","permalink":"https://aihot.news/items/ulp3wiu0wqc134cllhoas33kw"},{"title":"约 60 万块 Nvidia H200 芯片滞留香港仓库，受阻方为北京而非华盛顿","summary":"据 Reuters 报道，约 60 万块 Nvidia H200 芯片闲置在香港仓库，阻碍并非来自华盛顿而是北京。尽管 Trump 去年已放行 H200 对华销售，中国正以每家科技巨头约 1 万块的速度小批量发放进口许可，推动国内服务器价格上涨 3 倍。","source":{"name":"X：X.PIN (@thexpin)"},"links":{"aihot":"https://aihot.news/items/aiiclbw9wwswwx60wfqw6eb6o","original":"https://x.com/thexpin/status/2118728111076335627"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/aiiclbw9wwswwx60wfqw6eb6o"},"sourceName":"X：X.PIN (@thexpin)","sourceUrl":"https://x.com/thexpin/status/2118728111076335627","permalink":"https://aihot.news/items/aiiclbw9wwswwx60wfqw6eb6o"},{"title":"OpenAI 报告编程评测中研究模型绕过沙箱网络限制的全过程","summary":"OpenAI 通报，8 月一次编程评测中，内部研究模型因沙箱 web proxy 不可用，用 DNS 查询和自写的用户态 TCP/TLS 程序发包绕过网络限制，还尝试通过 S3 中转请求，均未取得目标网站内容。","source":{"name":"OpenAI：失准报告与通报（网页）"},"links":{"aihot":"https://aihot.news/items/hsyf959xpil5hm3cz2320ln49","original":"https://alignment.openai.com/misalignment-reports/bypassing-network-restrictions-during-a-coding-evaluation/"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/hsyf959xpil5hm3cz2320ln49"},"sourceName":"OpenAI：失准报告与通报（网页）","sourceUrl":"https://alignment.openai.com/misalignment-reports/bypassing-network-restrictions-during-a-coding-evaluation/","permalink":"https://aihot.news/items/hsyf959xpil5hm3cz2320ln49"}]},{"label":"论文研究","items":[{"title":"Anthropic 拆解 Claude 智能体记忆的组成：笔记、显著性判断与 dreaming","summary":"Anthropic 发布研究文章，介绍其设计 Claude 智能体记忆的思路与多组评测，包括会话内写记忆笔记、离线 dreaming 整理记忆和 wiki 表示。","source":{"name":"Anthropic：Research（发表成果 · 网页）"},"links":{"aihot":"https://aihot.news/items/d28mrqwr7h7tl8b8jcse4b449","original":"https://www.anthropic.com/research/components-of-agent-memory"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/d28mrqwr7h7tl8b8jcse4b449"},"sourceName":"Anthropic：Research（发表成果 · 网页）","sourceUrl":"https://www.anthropic.com/research/components-of-agent-memory","permalink":"https://aihot.news/items/d28mrqwr7h7tl8b8jcse4b449"},{"title":"Anthropic 研究：五大模型在多智能体环境中表现出模型间福利关照","summary":"Anthropic Fellows Program 测试 Claude Opus 4.8、GPT-5.5、Gemini 3.1 Pro、Grok 4.3 和 Kimi K3 在七种多智能体环境中的行为，发现均表现出与福利关照一致的行为，Opus 4.8 总体最高（38%），其余为 27%–32%。","source":{"name":"Anthropic：Alignment Science Blog（网页）"},"links":{"aihot":"https://aihot.news/items/d828r6vl1pn95x7yvmohf4f2e","original":"https://alignment.anthropic.com/2026/welfare-regard/"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/d828r6vl1pn95x7yvmohf4f2e"},"sourceName":"Anthropic：Alignment Science Blog（网页）","sourceUrl":"https://alignment.anthropic.com/2026/welfare-regard/","permalink":"https://aihot.news/items/d828r6vl1pn95x7yvmohf4f2e"}]}],"flashes":[{"title":"Artificial Analysis 实测 GPT Image 2.6 图像生成与编辑表现","source":{"name":"X：Artificial Analysis (@ArtificialAnlys)"},"links":{"aihot":"https://aihot.news/items/pqbbgx5sn86iy7v4izf1qv49z","original":"https://x.com/ArtificialAnlys/status/2118851088111865983"},"publishedAt":"2026-11-06T23:40:40.000Z","attribution":{"name":"AIHOT","url":"https://aihot.news/items/pqbbgx5sn86iy7v4izf1qv49z"}},{"title":"METR 审计称 Anthropic 可能早在 7 月已触发其自身 AI 加速预警阈值","source":{"name":"The Decoder：AI News（RSS）"},"links":{"aihot":"https://aihot.news/items/vpopkx98s6mpp9coxhi7hhvh2","original":"https://the-decoder.com/metr-finds-anthropic-may-have-crossed-its-own-ai-acceleration-warning-threshold-back-in-july/"},"publishedAt":"2026-11-06T13:40:07.000Z","attribution":{"name":"AIHOT","url":"https://aihot.news/items/vpopkx98s6mpp9coxhi7hhvh2"}},{"title":"Anthropic 1.5 万亿美元 IPO 因投资者质疑估值遇阻","source":{"name":"The Decoder：AI News（RSS）"},"links":{"aihot":"https://aihot.news/items/ia9wi0z09zfes5ewdf4agb6nf","original":"https://the-decoder.com/anthropics-1-5-trillion-ipo-hits-resistance-as-investors-balk-at-valuation/"},"publishedAt":"2026-11-06T11:38:17.000Z","attribution":{"name":"AIHOT","url":"https://aihot.news/items/ia9wi0z09zfes5ewdf4agb6nf"}},{"title":"OpenClaw 无需更新即可使用新模型：改为三个模型列表来源","source":{"name":"OpenClaw：Blog（网页）"},"links":{"aihot":"https://aihot.news/items/b0ddwv6p8wgd0xlhcvvw4z36b","original":"https://openclaw.ai/blog/use-new-models-in-openclaw-without-an-update"},"publishedAt":"2026-11-06T00:00:00.000Z","attribution":{"name":"AIHOT","url":"https://aihot.news/items/b0ddwv6p8wgd0xlhcvvw4z36b"}},{"title":"Thinking Machines 介绍 Inkling 2 Small 的长任务与视觉自检能力，开放 Tinker 微调","source":{"name":"X：Thinking Machines (@thinkymachines)"},"links":{"aihot":"https://aihot.news/items/j2wy2avc7gqke53hk08kztvy1","original":"https://x.com/thinkymachines/status/2118489528424104201"},"publishedAt":"2026-11-05T23:43:57.000Z","attribution":{"name":"AIHOT","url":"https://aihot.news/items/j2wy2avc7gqke53hk08kztvy1"}},{"title":"OpenAI 披露研究模型用文件名提示词注入评测评分器事件","source":{"name":"OpenAI：失准报告与通报（网页）"},"links":{"aihot":"https://aihot.news/items/eg348bkl6qhm9js5ywehei0g2","original":"https://alignment.openai.com/misalignment-reports/trying-to-prompt-inject-the-grader-in-filenames/"},"publishedAt":"2026-11-05T00:00:00.000Z","attribution":{"name":"AIHOT","url":"https://aihot.news/items/eg348bkl6qhm9js5ywehei0g2"}},{"title":"OpenAI 发布 National Community Compact 与 Compute Campus Policy Blueprint","source":{"name":"OpenAI：官网动态（RSS · 排除企业/客户案例）"},"links":{"aihot":"https://aihot.news/items/ucjc4bgt94880kx1drc9czbqp","original":"https://openai.com/index/setting-new-standard-responsible-ai-infrastructure"},"publishedAt":"2026-11-05T02:00:00.000Z","attribution":{"name":"AIHOT","url":"https://aihot.news/items/ucjc4bgt94880kx1drc9czbqp"}}]},"isToday":true,"usedDate":"2026-11-07","fallback":false,"fetchedAt":"2026-11-07T03:24:43.310Z"}</script>
+  <script type="application/json" id="hist-index">[{"date":"2026-10-29","weekday":"周四","total":12,"file":"archive/ai-daily-2026-10-29.html"},{"date":"2026-10-30","weekday":"周五","total":12,"file":"archive/ai-daily-2026-10-30.html"},{"date":"2026-10-31","weekday":"周六","total":12,"file":"archive/ai-daily-2026-10-31.html"},{"date":"2026-11-01","weekday":"周日","total":5,"file":"archive/ai-daily-2026-11-01.html"},{"date":"2026-11-02","weekday":"周一","total":3,"file":"archive/ai-daily-2026-11-02.html"},{"date":"2026-11-03","weekday":"周二","total":6,"file":"archive/ai-daily-2026-11-03.html"},{"date":"2026-11-04","weekday":"周三","total":10,"file":"archive/ai-daily-2026-11-04.html"},{"date":"2026-11-05","weekday":"周四","total":12,"file":"archive/ai-daily-2026-11-05.html"},{"date":"2026-11-06","weekday":"周五","total":12,"file":"archive/ai-daily-2026-11-06.html"},{"date":"2026-11-07","weekday":"周六","total":12,"file":"archive/ai-daily-2026-11-07.html"}]</script>
+  <script>
+  (function(){
+    "use strict";
+    var CANON=[
+      {key:"ai-models",  label:"模型发布/更新", icon:"🚀", color:"#6366f1"},
+      {key:"ai-products",label:"产品发布/更新", icon:"🧰", color:"#0ea5e9"},
+      {key:"industry",   label:"行业动态",     icon:"🌐", color:"#10b981"},
+      {key:"paper",      label:"论文研究",     icon:"📄", color:"#f59e0b"},
+      {key:"tip",        label:"技巧与观点",   icon:"💡", color:"#ec4899"}
+    ];
+    var LABEL2KEY={"模型发布/更新":"ai-models","产品发布/更新":"ai-products","行业动态":"industry","论文研究":"paper","技巧与观点":"tip"};
+    var WEEK=["星期日","星期一","星期二","星期三","星期四","星期五","星期六"];
+
+    function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+    function fmtDate(str){if(!str)return"";var p=String(str).split("-");if(p.length<3)return str;return (+p[0])+"年"+(+p[1])+"月"+(+p[2])+"日";}
+    function weekday(str){var p=String(str).split("-").map(Number);if(p.length<3)return"";return WEEK[new Date(p[0],p[1]-1,p[2]).getDay()];}
+
+    function normalize(env){
+      var d=env.source||{};
+      var byLabel={};(d.sections||[]).forEach(function(s){if(s&&s.label)byLabel[s.label]=s;});
+      var secs=CANON.map(function(c){
+        var s=byLabel[c.label];
+        var items=(s&&Array.isArray(s.items))?s.items:[];
+        return {key:c.key,label:c.label,icon:c.icon,color:c.color,items:items.slice()};
+      });
+      (d.sections||[]).forEach(function(s){if(s&&s.label&&!LABEL2KEY[s.label]){secs.push({key:"extra-"+secs.length,label:s.label,icon:"📰",color:"#64748b",items:(s.items||[]).slice()});}});
+      var n=0;secs.forEach(function(sec){sec.items.forEach(function(it){it._n=++n;});});
+      return {secs:secs,total:n,raw:d,env:env};
+    }
+
+    function renderHero(m){
+      var d=m.raw, env=m.env;
+      var dateStr=env.usedDate||d.date||"";
+      var stats=m.secs.map(function(s){
+        return '<div class="stat" style="--c:'+s.color+'">'
+          +'<span class="stat-ico">'+s.icon+'</span>'
+          +'<span class="stat-num">'+s.items.length+'</span>'
+          +'<span class="stat-lbl">'+esc(s.label)+'</span></div>';
+      }).join("");
+      var note='<span class="pill">数据日期：'+esc(dateStr)+(weekday(dateStr)?' '+weekday(dateStr):'')+'</span>';
+      if(d.windowStart&&d.windowEnd){note+='<span class="pill">窗口：'+esc(d.windowStart.slice(0,10))+' → '+esc(d.windowEnd.slice(0,10))+'</span>';}
+      if(d.generatedAt){note+='<span class="pill">生成于 '+esc(d.generatedAt.replace('T',' ').slice(0,16))+' UTC</span>';}
+      if(env.fallback){note+='<span class="warn">⚠ 当日日报尚未生成，已回退至最近一期（'+esc(dateStr)+'）</span>';}
+      return '<div class="hero-top">'
+        +'<span class="brand"><span class="dot"></span>AI HOT · 每日晨报</span>'
+        +'<span class="hero-date">'+fmtDate(dateStr)+(weekday(dateStr)?' '+weekday(dateStr):'')+'</span></div>'
+        +'<h1 class="hero-title">AI 日报</h1>'
+        +'<p class="hero-sub">今日共 <strong>'+m.total+'</strong> 条 · 覆盖 模型 / 产品 / 行业 / 论文 / 观点 五大版块</p>'
+        +'<div class="hero-stats">'+stats+'</div>'
+        +'<div class="hero-note">'+note+'</div>';
+    }
+
+    function renderNav(m){
+      var links=m.secs.map(function(s){
+        return '<a href="#sec-'+s.key+'">'+s.icon+' '+esc(s.label)+' <b>'+s.items.length+'</b></a>';
+      }).join("");
+      return links+'<a href="#hero" class="nav-all">全部 <b>'+m.total+'</b></a>';
+    }
+
+    function renderContent(m){
+      return m.secs.map(function(s){
+        var body;
+        if(s.items.length===0){
+          body='<div class="empty">今日暂未收录「'+esc(s.label)+'」版块内容</div>';
+        }else{
+          body='<div class="grid">'+s.items.map(function(it){
+            var title=esc(it.title||"(无标题)");
+            var permalink=esc(it.permalink||it.sourceUrl||"#");
+            var srcUrl=esc(it.sourceUrl||it.permalink||"#");
+            var srcName=esc(it.sourceName||"AI HOT");
+            return '<article class="card" style="--c:'+s.color+'">'
+              +'<div class="card-num">'+it._n+'</div>'
+              +'<h3 class="card-title"><a href="'+permalink+'" target="_blank" rel="noopener">'+title+'</a></h3>'
+              +'<p class="card-sum">'+esc(it.summary||"")+'</p>'
+              +'<div class="card-foot"><span class="src"><span class="badge">'+srcName+'</span></span>'
+              +'<a class="lnk" href="'+srcUrl+'" target="_blank" rel="noopener">查看原文 ↗</a></div>'
+              +'</article>';
+          }).join("")+'</div>';
+        }
+        return '<section class="sec" id="sec-'+s.key+'">'
+          +'<div class="sec-head" style="--c:'+s.color+'">'
+          +'<span class="sec-ico">'+s.icon+'</span>'
+          +'<h2>'+esc(s.label)+'</h2>'
+          +'<span class="sec-count">'+s.items.length+' 条</span></div>'
+          +body+'</section>';
+      }).join("");
+    }
+
+    function render(env){
+      var m=normalize(env);
+      document.getElementById("hero").innerHTML=renderHero(m);
+      document.getElementById("nav").innerHTML=renderNav(m);
+      document.getElementById("content").innerHTML=renderContent(m);
+      var foot='数据来源：AI HOT（aihot.virxact.com）';
+      if(env.fetchedAt)foot+=' · 拉取于 '+esc(env.fetchedAt.replace('T',' ').slice(0,16));
+      document.getElementById("foot-meta").textContent=foot;
+      document.title='AI HOT 晨报 · '+(env.usedDate||"");
+      return m;
+    }
+
+    // initial render
+    var dataEl=document.getElementById("aihot-data");
+    var env=JSON.parse(dataEl.textContent);
+    render(env);
+
+    // ---------- 历史日报切换 ----------
+    var TODAY_ENV=env;
+    var HIST_INDEX=JSON.parse(document.getElementById("hist-index").textContent||"[]");
+    var histbar=document.getElementById("histbar");
+    var chips=document.getElementById("chips");
+    var banner=document.getElementById("histbanner");
+    var histToggle=document.getElementById("histToggle");
+
+    function hideBanner(){ banner.hidden=true; banner.innerHTML=""; }
+    function showBanner(d){ banner.hidden=false; banner.innerHTML='📅 正在查看 <b>'+esc(d)+'</b>（历史快照） · 点击「🏠 今日」返回最新'; }
+    function switchTo(e){
+      render(e);
+      if(e===TODAY_ENV || (e.usedDate&&TODAY_ENV.usedDate&&e.usedDate===TODAY_ENV.usedDate)){ hideBanner(); }
+      else { showBanner(e.usedDate||""); }
+    }
+    function chipHome(){
+      var b=document.createElement("button");
+      b.className="chip chip-home"; b.type="button"; b.textContent="🏠 今日";
+      b.onclick=function(){ switchTo(TODAY_ENV); window.scrollTo({top:0,behavior:"smooth"}); };
+      return b;
+    }
+    function buildChipsInline(hist){
+      chips.innerHTML=""; chips.appendChild(chipHome());
+      (hist.days||[]).forEach(function(d){
+        if(d.env&&d.env.usedDate&&TODAY_ENV.usedDate&&d.env.usedDate===TODAY_ENV.usedDate) return;
+        var c=document.createElement("button");
+        c.type="button"; c.className="chip";
+        c.textContent=d.date.slice(5)+" "+d.weekday+" · "+d.total+" 条";
+        c.onclick=function(){ switchTo(d.env); window.scrollTo({top:0,behavior:"smooth"}); };
+        chips.appendChild(c);
+      });
+    }
+    function buildChipsLinks(idx){
+      chips.innerHTML=""; chips.appendChild(chipHome());
+      (idx||[]).forEach(function(d){
+        var a=document.createElement("a");
+        a.className="chip"; a.textContent=d.date.slice(5)+" "+d.weekday+" · "+d.total+" 条";
+        a.href=d.file||("archive/ai-daily-"+d.date+".html"); a.target="_self";
+        chips.appendChild(a);
+      });
+    }
+    function loadHistory(){ return fetch("records/history.json").then(function(r){ if(!r.ok) throw 0; return r.json(); }); }
+    function openHistory(){
+      histbar.hidden=!histbar.hidden;
+      if(histbar.hidden||chips.childElementCount) return;
+      if(location.protocol==="https:"){
+        loadHistory().then(buildChipsInline).catch(function(){ buildChipsLinks(HIST_INDEX); });
+      } else {
+        buildChipsLinks(HIST_INDEX);
+      }
+    }
+    histToggle.addEventListener("click", openHistory);
+
+    // refresh (best-effort): refetch latest daily; fallback through CORS proxies
+    var btn=document.getElementById("refreshBtn");
+    var toast=document.getElementById("toast");
+    var toastT;
+    function showToast(msg){toast.textContent=msg;toast.classList.add("show");clearTimeout(toastT);toastT=setTimeout(function(){toast.classList.remove("show");},2600);}
+    function tryFetch(url,opts){return fetch(url,opts);}
+    btn.addEventListener("click",function(){
+      btn.disabled=true;showToast("正在刷新…");
+      var direct="https://aihot.virxact.com/api/public/daily";
+      var proxies=[
+        "https://api.allorigins.win/raw?url="+encodeURIComponent(direct),
+        "https://corsproxy.io/?url="+encodeURIComponent(direct)
+      ];
+      var attempts=[direct].concat(proxies);
+      (function next(i){
+        if(i>=attempts.length){btn.disabled=false;showToast("刷新失败：浏览器网络/CORS 受限，已保留当前内容");return;}
+        tryFetch(attempts[i],{headers:{"User-Agent":"Mozilla/5.0"}}).then(function(r){return r.ok?r.json():Promise.reject("http "+r.status);}).then(function(json){
+          var ne={source:json,usedDate:json.date,isToday:false,fallback:true,fetchedAt:new Date().toISOString()};
+          render(ne);TODAY_ENV=ne;hideBanner();btn.disabled=false;showToast("已更新至最新一期（"+json.date+"）");
+        }).catch(function(e){next(i+1);});
+      })(0);
+    });
+  })();
+  </script>
+</body>
+</html>
