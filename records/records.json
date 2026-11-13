@@ -1,248 +1,6 @@
 {
-  "generatedAt": "2026-11-12T12:51:03.794Z",
+  "generatedAt": "2026-11-13T04:31:53.536Z",
   "days": [
-    {
-      "date": "2026-11-03",
-      "weekday": "周二",
-      "available": true,
-      "total": 6,
-      "sections": [
-        {
-          "label": "产品发布/更新",
-          "count": 2
-        },
-        {
-          "label": "行业动态",
-          "count": 2
-        },
-        {
-          "label": "论文研究",
-          "count": 1
-        },
-        {
-          "label": "技巧与观点",
-          "count": 1
-        }
-      ],
-      "file": "archive/ai-daily-2026-11-03.html",
-      "env": {
-        "source": {
-          "date": "2026-11-03",
-          "generatedAt": "2026-11-03T00:00:32.882Z",
-          "windowStart": "2026-11-02T00:00:00.000Z",
-          "windowEnd": "2026-11-03T00:00:00.000Z",
-          "links": {
-            "aihot": "https://aihot.news/daily/2026-11-03"
-          },
-          "attribution": {
-            "name": "AIHOT",
-            "url": "https://aihot.news/daily/2026-11-03"
-          },
-          "lead": {
-            "title": "OpenAI 推出 Grid Protectors 计划，从 Georgia 校园开始支持电网削峰",
-            "leadParagraph": "OpenAI 推出 Grid Protectors 计划，与电力公司、监管机构和政策制定者合作，让未来算力校园在电网紧张时降低用电需求，首站为 Effingham County 校园。"
-          },
-          "sections": [
-            {
-              "label": "产品发布/更新",
-              "items": [
-                {
-                  "title": "Claude Platform 推出 message threads 公测，降低长会话智能体延迟",
-                  "summary": "Anthropic 在 Claude Platform 推出 message threads 公测，智能体每轮只需发送新增消息而无需重发全部对话历史，从而缩短首 token 时间。",
-                  "source": {
-                    "name": "Claude：Blog（网页）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/sg5u3u91kw42j1grtyp3ny65n",
-                    "original": "https://claude.com/blog/message-threads"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/sg5u3u91kw42j1grtyp3ny65n"
-                  },
-                  "sourceName": "Claude：Blog（网页）",
-                  "sourceUrl": "https://claude.com/blog/message-threads",
-                  "permalink": "https://aihot.news/items/sg5u3u91kw42j1grtyp3ny65n"
-                },
-                {
-                  "title": "腾讯混元发布 Hyra 2.0：让通用 agent 研发可复用的科学工具与模型",
-                  "summary": "腾讯混元发布 Hyra 2.0，将自动化科研重点从直接解题转向由 agent 研发和升级科学模型、工作流与软件工具。系统采用 Overall、Mission、Worker 三层分工，接入企业微信、计算平台和代码仓库的实际研发环境，成果已公开在 GitHub 仓库。",
-                  "source": {
-                    "name": "公众号：腾讯混元"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/l37ydaic43icz85huclc2io6c",
-                    "original": "https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ%3D%3D&mid=2247498763&idx=1&sn=279f8fb4e43a987fdc0aa2af0b0f7958"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/l37ydaic43icz85huclc2io6c"
-                  },
-                  "sourceName": "公众号：腾讯混元",
-                  "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ%3D%3D&mid=2247498763&idx=1&sn=279f8fb4e43a987fdc0aa2af0b0f7958",
-                  "permalink": "https://aihot.news/items/l37ydaic43icz85huclc2io6c"
-                }
-              ]
-            },
-            {
-              "label": "行业动态",
-              "items": [
-                {
-                  "title": "OpenAI 推出 Grid Protectors 计划，从 Georgia 校园开始支持电网削峰",
-                  "summary": "OpenAI 推出 Grid Protectors 计划，与电力公司、监管机构和政策制定者合作，让未来算力校园在电网紧张时降低用电需求，首站为 Effingham County 校园。",
-                  "source": {
-                    "name": "OpenAI：官网动态（RSS · 排除企业/客户案例）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/sxbs5a90fgybhyucacmzvrc6w",
-                    "original": "https://openai.com/index/grid-protectors-program"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/sxbs5a90fgybhyucacmzvrc6w"
-                  },
-                  "sourceName": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
-                  "sourceUrl": "https://openai.com/index/grid-protectors-program",
-                  "permalink": "https://aihot.news/items/sxbs5a90fgybhyucacmzvrc6w"
-                },
-                {
-                  "title": "Anthropic 季度营收增长十二倍至近 170 亿美元，但净亏损达 233 亿美元",
-                  "summary": "据 Bloomberg 与 The Information，Anthropic 该季度营收近 170 亿美元，为一年前的十二倍，但运营成本达 175 亿美元，季度净亏损 233 亿美元，高于去年同期的 121 亿美元。",
-                  "source": {
-                    "name": "The Decoder：AI News（RSS）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/owfopy087lszd1cpfp3c82pxv",
-                    "original": "https://the-decoder.com/anthropic-grows-revenue-twelvefold-but-posts-23-billion-loss/"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/owfopy087lszd1cpfp3c82pxv"
-                  },
-                  "sourceName": "The Decoder：AI News（RSS）",
-                  "sourceUrl": "https://the-decoder.com/anthropic-grows-revenue-twelvefold-but-posts-23-billion-loss/",
-                  "permalink": "https://aihot.news/items/owfopy087lszd1cpfp3c82pxv"
-                }
-              ]
-            },
-            {
-              "label": "论文研究",
-              "items": [
-                {
-                  "title": "OpenAI 训练并部署激活分类器作为前沿模型安全监控层",
-                  "summary": "OpenAI 自 GPT-5.6 起在其最强模型的内部和外部流量上部署激活分类器（probes），利用模型内部激活逐 token 实时评分，可在生成中途阻断违规回复和工具调用并交由推理模型复审。实验显示 probes 比更大的文本分类器对测试的越狱攻击更鲁棒，准确率随模型能力提升，且在后训练各检查点间迁移良好，但需为新基础模型重新训练，且只能检测可显式训练的已知违规类型。",
-                  "source": {
-                    "name": "OpenAI：Alignment 研究博客（RSS）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/wlmiqh13694tqabyvu6nzvlrs",
-                    "original": "https://alignment.openai.com/training-activation-classifiers/"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/wlmiqh13694tqabyvu6nzvlrs"
-                  },
-                  "sourceName": "OpenAI：Alignment 研究博客（RSS）",
-                  "sourceUrl": "https://alignment.openai.com/training-activation-classifiers/",
-                  "permalink": "https://aihot.news/items/wlmiqh13694tqabyvu6nzvlrs"
-                }
-              ]
-            },
-            {
-              "label": "技巧与观点",
-              "items": [
-                {
-                  "title": "数字生命卡兹克分享折腾一年的Agent自动化系统架构",
-                  "summary": "自媒体作者卡兹克分享自己搭建近一年的Agent自动化系统，核心是把任务起点从人身上移开，由事件触发Agent工作。系统分为自动化中台、Agent执行、CI中台和飞书决策四层：中台用rules.json统一管理事件触发和Agent调度，本地MacMini跑Agent任务，自建CI中台完成审查、检查、合并、发布、核实五步，只在删数据、花钱、改方向等关键决策时通过飞书卡片找作者拍板。",
-                  "source": {
-                    "name": "公众号：数字生命卡兹克"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/dzwfvd9xp6v4qaj6olxezpier",
-                    "original": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647688060&idx=1&sn=e00d7e57b6f0e3670f0e267e677047df"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/dzwfvd9xp6v4qaj6olxezpier"
-                  },
-                  "sourceName": "公众号：数字生命卡兹克",
-                  "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647688060&idx=1&sn=e00d7e57b6f0e3670f0e267e677047df",
-                  "permalink": "https://aihot.news/items/dzwfvd9xp6v4qaj6olxezpier"
-                }
-              ]
-            }
-          ],
-          "flashes": [
-            {
-              "title": "Anthropic 算力与基础设施合同承诺达 $895.4B，其中 $447.5B 须在 2031 年前支付",
-              "source": {
-                "name": "X：Rohan Paul (@rohanpaul_ai)"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/xiu342i7osbgfxe2ezhrjndl0",
-                "original": "https://x.com/rohanpaul_ai/status/2117368258571784296"
-              },
-              "publishedAt": "2026-11-02T21:28:26.000Z",
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/xiu342i7osbgfxe2ezhrjndl0"
-              }
-            }
-          ],
-          "highlights": [
-            {
-              "title": "Claude Platform 推出 message threads 公测，降低长会话智能体延迟",
-              "summary": "Anthropic 在 Claude Platform 推出 message threads 公测，智能体每轮只需发送新增消息而无需重发全部对话历史，从而缩短首 token 时间。",
-              "source": {
-                "name": "Claude：Blog（网页）"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/sg5u3u91kw42j1grtyp3ny65n",
-                "original": "https://claude.com/blog/message-threads"
-              },
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/sg5u3u91kw42j1grtyp3ny65n"
-              }
-            },
-            {
-              "title": "Anthropic 季度营收增长十二倍至近 170 亿美元，但净亏损达 233 亿美元",
-              "summary": "据 Bloomberg 与 The Information，Anthropic 该季度营收近 170 亿美元，为一年前的十二倍，但运营成本达 175 亿美元，季度净亏损 233 亿美元，高于去年同期的 121 亿美元。",
-              "source": {
-                "name": "The Decoder：AI News（RSS）"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/owfopy087lszd1cpfp3c82pxv",
-                "original": "https://the-decoder.com/anthropic-grows-revenue-twelvefold-but-posts-23-billion-loss/"
-              },
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/owfopy087lszd1cpfp3c82pxv"
-              }
-            },
-            {
-              "title": "数字生命卡兹克分享折腾一年的Agent自动化系统架构",
-              "summary": "自媒体作者卡兹克分享自己搭建近一年的Agent自动化系统，核心是把任务起点从人身上移开，由事件触发Agent工作。系统分为自动化中台、Agent执行、CI中台和飞书决策四层：中台用rules.json统一管理事件触发和Agent调度，本地MacMini跑Agent任务，自建CI中台完成审查、检查、合并、发布、核实五步，只在删数据、花钱、改方向等关键决策时通过飞书卡片找作者拍板。",
-              "source": {
-                "name": "公众号：数字生命卡兹克"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/dzwfvd9xp6v4qaj6olxezpier",
-                "original": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647688060&idx=1&sn=e00d7e57b6f0e3670f0e267e677047df"
-              },
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/dzwfvd9xp6v4qaj6olxezpier"
-              }
-            }
-          ]
-        },
-        "isToday": false,
-        "usedDate": "2026-11-03",
-        "fallback": false,
-        "fetchedAt": "2026-11-12T12:51:03.261Z"
-      }
-    },
     {
       "date": "2026-11-04",
       "weekday": "周三",
@@ -578,7 +336,7 @@
         "isToday": false,
         "usedDate": "2026-11-04",
         "fallback": false,
-        "fetchedAt": "2026-11-12T12:51:03.352Z"
+        "fetchedAt": "2026-11-13T04:31:52.857Z"
       }
     },
     {
@@ -952,7 +710,7 @@
         "isToday": false,
         "usedDate": "2026-11-05",
         "fallback": false,
-        "fetchedAt": "2026-11-12T12:51:03.401Z"
+        "fetchedAt": "2026-11-13T04:31:52.911Z"
       }
     },
     {
@@ -1446,7 +1204,7 @@
         "isToday": false,
         "usedDate": "2026-11-06",
         "fallback": false,
-        "fetchedAt": "2026-11-12T12:51:03.451Z"
+        "fetchedAt": "2026-11-13T04:31:53.068Z"
       }
     },
     {
@@ -1886,7 +1644,7 @@
         "isToday": false,
         "usedDate": "2026-11-07",
         "fallback": false,
-        "fetchedAt": "2026-11-12T12:51:03.502Z"
+        "fetchedAt": "2026-11-13T04:31:53.127Z"
       }
     },
     {
@@ -1965,7 +1723,7 @@
         "isToday": false,
         "usedDate": "2026-11-08",
         "fallback": false,
-        "fetchedAt": "2026-11-12T12:51:03.585Z"
+        "fetchedAt": "2026-11-13T04:31:53.183Z"
       }
     },
     {
@@ -2090,7 +1848,7 @@
         "isToday": false,
         "usedDate": "2026-11-09",
         "fallback": false,
-        "fetchedAt": "2026-11-12T12:51:03.644Z"
+        "fetchedAt": "2026-11-13T04:31:53.238Z"
       }
     },
     {
@@ -2433,7 +2191,7 @@
         "isToday": false,
         "usedDate": "2026-11-10",
         "fallback": false,
-        "fetchedAt": "2026-11-12T12:51:03.694Z"
+        "fetchedAt": "2026-11-13T04:31:53.390Z"
       }
     },
     {
@@ -2927,7 +2685,7 @@
         "isToday": false,
         "usedDate": "2026-11-11",
         "fallback": false,
-        "fetchedAt": "2026-11-12T12:51:03.749Z"
+        "fetchedAt": "2026-11-13T04:31:53.441Z"
       }
     },
     {
@@ -3358,10 +3116,450 @@
             }
           ]
         },
-        "isToday": true,
+        "isToday": false,
         "usedDate": "2026-11-12",
         "fallback": false,
-        "fetchedAt": "2026-11-12T12:51:03.786Z"
+        "fetchedAt": "2026-11-13T04:31:53.498Z"
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "weekday": "周五",
+      "available": true,
+      "total": 12,
+      "sections": [
+        {
+          "label": "模型发布/更新",
+          "count": 1
+        },
+        {
+          "label": "产品发布/更新",
+          "count": 4
+        },
+        {
+          "label": "行业动态",
+          "count": 5
+        },
+        {
+          "label": "技巧与观点",
+          "count": 2
+        }
+      ],
+      "file": "archive/ai-daily-2026-11-13.html",
+      "env": {
+        "source": {
+          "date": "2026-11-13",
+          "generatedAt": "2026-11-13T00:00:48.174Z",
+          "windowStart": "2026-11-12T00:00:00.000Z",
+          "windowEnd": "2026-11-13T00:00:00.000Z",
+          "links": {
+            "aihot": "https://aihot.news/daily/2026-11-13"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/daily/2026-11-13"
+          },
+          "lead": {
+            "title": "NVIDIA 宣布 CEO 变动：Jensen Huang 辞任，CFO Colette Kress 出任临时 CEO",
+            "leadParagraph": "NVIDIA 董事会宣布 Jensen Huang 即刻辞去总裁、CEO 及董事职务，CFO Colette Kress 被任命为临时 CEO，直至选定永久继任者，董事会已启动内外部人选遴选。"
+          },
+          "sections": [
+            {
+              "label": "模型发布/更新",
+              "items": [
+                {
+                  "title": "Google DeepMind 发布 Gemini 4 Hydrogen",
+                  "summary": "Google DeepMind 发布 Gemini 4 Hydrogen，定位快速执行日常编码与智能体工作流，面向 Gemini API、AI Studio、Gemini 应用、Google Search 等全层级开放。",
+                  "source": {
+                    "name": "Google DeepMind：Blog（RSS）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/uy1ayrrlqx1snqsv4lub7whsa",
+                    "original": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/uy1ayrrlqx1snqsv4lub7whsa"
+                  },
+                  "sourceName": "Google DeepMind：Blog（RSS）",
+                  "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+                  "permalink": "https://aihot.news/items/uy1ayrrlqx1snqsv4lub7whsa"
+                }
+              ]
+            },
+            {
+              "label": "产品发布/更新",
+              "items": [
+                {
+                  "title": "Anthropic 推出 Claude Meetings，Claude 以参会者身份加入视频会议",
+                  "summary": "Anthropic 推出 Claude Meetings beta，Claude 可作为可见参会者加入视频通话，在会中回答提问、协作创建文档和白板，并生成笔记和行动项。",
+                  "source": {
+                    "name": "Claude：Blog（网页）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/l36ne5q2gsdx6thyia7fi10kn",
+                    "original": "https://claude.com/blog/claude-meetings"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/l36ne5q2gsdx6thyia7fi10kn"
+                  },
+                  "sourceName": "Claude：Blog（网页）",
+                  "sourceUrl": "https://claude.com/blog/claude-meetings",
+                  "permalink": "https://aihot.news/items/l36ne5q2gsdx6thyia7fi10kn"
+                },
+                {
+                  "title": "Anthropic 建议把 Claude Opus 5.5 作为知识工作的日常主力模型",
+                  "summary": "Anthropic 宣布 Claude Opus 5.5 成为 Pro、Max、Ultra 和 Team 套餐的默认模型，并推荐将其作为研究、分析和写作等知识工作的日常主力。",
+                  "source": {
+                    "name": "Claude：Blog（网页）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/t5pucqx6ac58z0ed1b0875ci0",
+                    "original": "https://claude.com/blog/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/t5pucqx6ac58z0ed1b0875ci0"
+                  },
+                  "sourceName": "Claude：Blog（网页）",
+                  "sourceUrl": "https://claude.com/blog/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
+                  "permalink": "https://aihot.news/items/t5pucqx6ac58z0ed1b0875ci0"
+                },
+                {
+                  "title": "Google 智能眼镜开放预购，12 月 10 日发货",
+                  "summary": "Josh Woodward 宣布 Google 智能眼镜开启预购，用户可在 https://glasses.google 下单，12 月 10 日发货。首批用户可到部分 Warby Parker、Gentle Monster 和 Google 门店试戴体验。",
+                  "source": {
+                    "name": "X：Josh Woodward (@joshwoodward, Google Labs VP)"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/hjhcsj440ym8b7ynttcx4433j",
+                    "original": "https://x.com/joshwoodward/status/2120990821902397885"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/hjhcsj440ym8b7ynttcx4433j"
+                  },
+                  "sourceName": "X：Josh Woodward (@joshwoodward, Google Labs VP)",
+                  "sourceUrl": "https://x.com/joshwoodward/status/2120990821902397885",
+                  "permalink": "https://aihot.news/items/hjhcsj440ym8b7ynttcx4433j"
+                },
+                {
+                  "title": "Replit Agent 新增代购能力和 Google Ads 投放功能",
+                  "summary": "Replit 给 Replit Agent 新增两项能力：通过 Stripe Link 和 Visa 为企业代购物资，以及在 Replit 内直接创建和投放 Google Ads 覆盖 Search、YouTube 等渠道。",
+                  "source": {
+                    "name": "Replit：Blog（RSS）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/k7sfjumcmtq0zswb5yj5kmju1",
+                    "original": "https://replit.com/blog/replit-agent-ads-commerce"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/k7sfjumcmtq0zswb5yj5kmju1"
+                  },
+                  "sourceName": "Replit：Blog（RSS）",
+                  "sourceUrl": "https://replit.com/blog/replit-agent-ads-commerce",
+                  "permalink": "https://aihot.news/items/k7sfjumcmtq0zswb5yj5kmju1"
+                }
+              ]
+            },
+            {
+              "label": "行业动态",
+              "items": [
+                {
+                  "title": "NVIDIA 宣布 CEO 变动：Jensen Huang 辞任，CFO Colette Kress 出任临时 CEO",
+                  "summary": "NVIDIA 董事会宣布 Jensen Huang 即刻辞去总裁、CEO 及董事职务，CFO Colette Kress 被任命为临时 CEO，直至选定永久继任者，董事会已启动内外部人选遴选。",
+                  "source": {
+                    "name": "NVIDIA：Newsroom（RSS）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/qsbjbz754aodhcijq56puh6va",
+                    "original": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/qsbjbz754aodhcijq56puh6va"
+                  },
+                  "sourceName": "NVIDIA：Newsroom（RSS）",
+                  "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+                  "permalink": "https://aihot.news/items/qsbjbz754aodhcijq56puh6va"
+                },
+                {
+                  "title": "Anthropic 官宣首次公开募股（IPO）",
+                  "summary": "Anthropic 官方宣布启动首次公开募股（IPO），并公布入口 ipo.anthropic.com。Anthropic 已向 SEC 提交注册声明及招股说明书，证券在注册声明生效前不得出售，初步招股说明书可经高盛与摩根士丹利获取。",
+                  "source": {
+                    "name": "X：Anthropic (@AnthropicAI)"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/k99zjo9hbtous9r6vmmz7pxyh",
+                    "original": "https://x.com/AnthropicAI/status/2120841731302154708"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/k99zjo9hbtous9r6vmmz7pxyh"
+                  },
+                  "sourceName": "X：Anthropic (@AnthropicAI)",
+                  "sourceUrl": "https://x.com/AnthropicAI/status/2120841731302154708",
+                  "permalink": "https://aihot.news/items/k99zjo9hbtous9r6vmmz7pxyh"
+                },
+                {
+                  "title": "Jensen Huang 辞任 Nvidia CEO 后对 AI 经济的五点影响分析",
+                  "summary": "Tomasz Tunguz 分析 Jensen Huang 即日辞任 Nvidia 总裁、CEO 及董事后对 AI 行业的影响，CFO Colette Kress 出任临时 CEO。",
+                  "source": {
+                    "name": "Tomasz Tunguz 博客（VC 分析）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/ivpl9ziip8mpoa90avi3ke9pj",
+                    "original": "https://tomtunguz.com/the-impact-of-jensens-resignation/"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/ivpl9ziip8mpoa90avi3ke9pj"
+                  },
+                  "sourceName": "Tomasz Tunguz 博客（VC 分析）",
+                  "sourceUrl": "https://tomtunguz.com/the-impact-of-jensens-resignation/",
+                  "permalink": "https://aihot.news/items/ivpl9ziip8mpoa90avi3ke9pj"
+                },
+                {
+                  "title": "民主党对 Nvidia 对华芯片销售启动调查，致函质疑黄仁勋与特朗普的安排",
+                  "summary": "民主党议员 Rep. Richard Neal 和 Sen. Ron Wyden 就特朗普政府处理 Nvidia 对华芯片销售一事开启调查，并致函商务部长 Howard Lutnick 要求保存相关记录。",
+                  "source": {
+                    "name": "TechCrunch：AI（RSS）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/cfh0nazzl7eedgttz8n99fza4",
+                    "original": "https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump/"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/cfh0nazzl7eedgttz8n99fza4"
+                  },
+                  "sourceName": "TechCrunch：AI（RSS）",
+                  "sourceUrl": "https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump/",
+                  "permalink": "https://aihot.news/items/cfh0nazzl7eedgttz8n99fza4"
+                },
+                {
+                  "title": "Rohan Paul 类比乔布斯被逐，评 NVIDIA 放走黄仁勋",
+                  "summary": "Lex Fridman 发文称 NVIDIA 让黄仁勋离开对美国和人类都是巨大错误，堪比 Apple 当年解雇 Steve Jobs 但影响更大，并为其品格辩护、回应间谍传闻。Rohan Paul 转引并列举 Atari 1978（Nolan Bushnell）、Apple 1985（Steve Jobs）、Uber 2017（Travis Kalanick）、OpenAI 2023（Sam Altman），称每隔几年董事会就会重新认识到创始人本身就是战略。",
+                  "source": {
+                    "name": "X：Rohan Paul (@rohanpaul_ai)"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/k1kga19xtdab67lhplor8he8n",
+                    "original": "https://x.com/rohanpaul_ai/status/2120994977421705296"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/k1kga19xtdab67lhplor8he8n"
+                  },
+                  "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+                  "sourceUrl": "https://x.com/rohanpaul_ai/status/2120994977421705296",
+                  "permalink": "https://aihot.news/items/k1kga19xtdab67lhplor8he8n"
+                }
+              ]
+            },
+            {
+              "label": "技巧与观点",
+              "items": [
+                {
+                  "title": "OpenRouter 详解自纠错网站本地化流水线：GPT-6.1 Sol 翻译 7 种语言全站约 $460",
+                  "summary": "OpenRouter 上线简体中文、日语等 7 种语言 Beta 本地化，并详解配套的自纠错翻译流水线：GPT-6.1 Sol 翻译 16,918 条字符串，经代码检查、同模型校验和每日 AI 审查重试，最坏情况每条约 20 次模型调用。全站重译 7 种语言约 $460，约为 Smartling 机器翻译牌价的 6%，错误报告会转化为术语规则、风格注释或评测用例。",
+                  "source": {
+                    "name": "OpenRouter：Announcements（RSS）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/cve017k4le2q7l8x1bfr2xdjx",
+                    "original": "https://openrouter.ai/blog/announcements/openrouter-in-8-languages/"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/cve017k4le2q7l8x1bfr2xdjx"
+                  },
+                  "sourceName": "OpenRouter：Announcements（RSS）",
+                  "sourceUrl": "https://openrouter.ai/blog/announcements/openrouter-in-8-languages/",
+                  "permalink": "https://aihot.news/items/cve017k4le2q7l8x1bfr2xdjx"
+                },
+                {
+                  "title": "OpenRouter 实测六模型并给出四层防护，解决 AI Agent 无限循环烧钱问题",
+                  "summary": "OpenRouter 发布教程，讲解 AI Agent 因工具反复失败而陷入无限循环的成因，并给出四层防护：doom-loop 检测、loopKey 参数归一化、stopWhen 步数与成本上限、API key 信用额度。",
+                  "source": {
+                    "name": "OpenRouter：Announcements（RSS）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/vq9nwgwhtm31cgoliyb7ydyde",
+                    "original": "https://openrouter.ai/blog/tutorials/ai-agent-infinite-loop/"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/vq9nwgwhtm31cgoliyb7ydyde"
+                  },
+                  "sourceName": "OpenRouter：Announcements（RSS）",
+                  "sourceUrl": "https://openrouter.ai/blog/tutorials/ai-agent-infinite-loop/",
+                  "permalink": "https://aihot.news/items/vq9nwgwhtm31cgoliyb7ydyde"
+                }
+              ]
+            }
+          ],
+          "flashes": [
+            {
+              "title": "World Labs 开放世界模型 Atlas，支持生成关键帧、视频片段和 3D Gaussian splats",
+              "source": {
+                "name": "X：Fei-Fei Li (@drfeifei, World Labs)"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/lazmov9ciw8y5uqpuda9qcizm",
+                "original": "https://x.com/drfeifei/status/2120942509786558671"
+              },
+              "publishedAt": "2026-11-12T18:11:14.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/lazmov9ciw8y5uqpuda9qcizm"
+              }
+            },
+            {
+              "title": "Anthropic 发布 Claude Tag 创业公司使用指南",
+              "source": {
+                "name": "Claude：Blog（网页）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/djhxmxr9hq0ekn8iwdqt5usih",
+                "original": "https://claude.com/blog/claude-tag-guide-for-startups"
+              },
+              "publishedAt": "2026-11-12T00:00:00.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/djhxmxr9hq0ekn8iwdqt5usih"
+              }
+            },
+            {
+              "title": "Epoch AI 分析华为和林格尔数据中心，揭示中美算力差距",
+              "source": {
+                "name": "Epoch AI：Gradient Updates（RSS）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/adkgofriq3tvp6qrawfc63yw4",
+                "original": "https://epochai.substack.com/p/what-huaweis-horinger-data-center"
+              },
+              "publishedAt": "2026-11-12T16:03:15.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/adkgofriq3tvp6qrawfc63yw4"
+              }
+            },
+            {
+              "title": "OpenAI 用自动化红队训练提升 GPT-6 Astra 和 Sol 在高风险领域的模糊鲁棒性",
+              "source": {
+                "name": "OpenAI：Alignment 研究博客（RSS）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/yg97h3u5vthadivuv5po5f0aw",
+                "original": "https://alignment.openai.com/fuzzy-robustness/"
+              },
+              "publishedAt": "2026-11-12T08:00:00.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/yg97h3u5vthadivuv5po5f0aw"
+              }
+            },
+            {
+              "title": "Figma 3D transforms 开放测试上线，品牌团队分享用它制作发布视频的过程",
+              "source": {
+                "name": "Figma AI / Agent / Make"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/x751c9ptxg9qviw1ts32aoa79",
+                "original": "https://www.figma.com/blog/how-3d-transforms-and-figmas-agent-brought-a-launch-video-to-life/"
+              },
+              "publishedAt": "2026-11-12T14:00:00.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/x751c9ptxg9qviw1ts32aoa79"
+              }
+            },
+            {
+              "title": "Grok Bot 1.0 发布，主打团队协作的 AI 智能体队友",
+              "source": {
+                "name": "X：Grok Bot (@bot)"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/yl9gdujoqcqyf76ih8c75nnx3",
+                "original": "https://x.com/bot/status/2120582957782200586"
+              },
+              "publishedAt": "2026-11-11T18:22:30.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/yl9gdujoqcqyf76ih8c75nnx3"
+              }
+            },
+            {
+              "title": "Thinking Machines 开源 Inkling 2 Small 模型权重，采用 Apache 2.0 许可",
+              "source": {
+                "name": "X：Thinking Machines (@thinkymachines)"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/qnfdpojlsa0nsd1h801kt1b9s",
+                "original": "https://x.com/thinkymachines/status/2120982625582195011"
+              },
+              "publishedAt": "2026-11-12T20:50:38.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/qnfdpojlsa0nsd1h801kt1b9s"
+              }
+            }
+          ],
+          "highlights": [
+            {
+              "title": "Google DeepMind 发布 Gemini 4 Hydrogen",
+              "summary": "Google DeepMind 发布 Gemini 4 Hydrogen，定位快速执行日常编码与智能体工作流，面向 Gemini API、AI Studio、Gemini 应用、Google Search 等全层级开放。",
+              "source": {
+                "name": "Google DeepMind：Blog（RSS）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/uy1ayrrlqx1snqsv4lub7whsa",
+                "original": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
+              },
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/uy1ayrrlqx1snqsv4lub7whsa"
+              }
+            },
+            {
+              "title": "Anthropic 官宣首次公开募股（IPO）",
+              "summary": "Anthropic 官方宣布启动首次公开募股（IPO），并公布入口 ipo.anthropic.com。Anthropic 已向 SEC 提交注册声明及招股说明书，证券在注册声明生效前不得出售，初步招股说明书可经高盛与摩根士丹利获取。",
+              "source": {
+                "name": "X：Anthropic (@AnthropicAI)"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/k99zjo9hbtous9r6vmmz7pxyh",
+                "original": "https://x.com/AnthropicAI/status/2120841731302154708"
+              },
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/k99zjo9hbtous9r6vmmz7pxyh"
+              }
+            },
+            {
+              "title": "Jensen Huang 辞任 Nvidia CEO 后对 AI 经济的五点影响分析",
+              "summary": "Tomasz Tunguz 分析 Jensen Huang 即日辞任 Nvidia 总裁、CEO 及董事后对 AI 行业的影响，CFO Colette Kress 出任临时 CEO。",
+              "source": {
+                "name": "Tomasz Tunguz 博客（VC 分析）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/ivpl9ziip8mpoa90avi3ke9pj",
+                "original": "https://tomtunguz.com/the-impact-of-jensens-resignation/"
+              },
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/ivpl9ziip8mpoa90avi3ke9pj"
+              }
+            }
+          ]
+        },
+        "isToday": true,
+        "usedDate": "2026-11-13",
+        "fallback": false,
+        "fetchedAt": "2026-11-13T04:31:53.526Z"
       }
     }
   ]
