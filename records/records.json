@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-22T10:39:53.390Z",
+  "generatedAt": "2026-11-22T10:40:08.705Z",
   "days": [
     {
       "date": "2026-11-13",
@@ -482,7 +482,7 @@
         "isToday": false,
         "usedDate": "2026-11-13",
         "fallback": false,
-        "fetchedAt": "2026-11-22T10:39:52.073Z"
+        "fetchedAt": "2026-11-22T10:40:08.581Z"
       }
     },
     {
@@ -974,7 +974,7 @@
         "isToday": false,
         "usedDate": "2026-11-14",
         "fallback": false,
-        "fetchedAt": "2026-11-22T10:39:52.235Z"
+        "fetchedAt": "2026-11-22T10:40:08.592Z"
       }
     },
     {
@@ -1190,7 +1190,7 @@
         "isToday": false,
         "usedDate": "2026-11-15",
         "fallback": false,
-        "fetchedAt": "2026-11-22T10:39:52.477Z"
+        "fetchedAt": "2026-11-22T10:40:08.604Z"
       }
     },
     {
@@ -1730,7 +1730,7 @@
         "isToday": false,
         "usedDate": "2026-11-17",
         "fallback": false,
-        "fetchedAt": "2026-11-22T10:39:52.598Z"
+        "fetchedAt": "2026-11-22T10:40:08.640Z"
       }
     },
     {
@@ -2274,7 +2274,7 @@
         "isToday": false,
         "usedDate": "2026-11-18",
         "fallback": false,
-        "fetchedAt": "2026-11-22T10:39:52.820Z"
+        "fetchedAt": "2026-11-22T10:40:08.651Z"
       }
     },
     {
@@ -2818,7 +2818,7 @@
         "isToday": false,
         "usedDate": "2026-11-19",
         "fallback": false,
-        "fetchedAt": "2026-11-22T10:39:53.062Z"
+        "fetchedAt": "2026-11-22T10:40:08.662Z"
       }
     },
     {
@@ -3302,7 +3302,7 @@
         "isToday": false,
         "usedDate": "2026-11-20",
         "fallback": false,
-        "fetchedAt": "2026-11-22T10:39:53.206Z"
+        "fetchedAt": "2026-11-22T10:40:08.675Z"
       }
     },
     {
@@ -3735,7 +3735,7 @@
         "isToday": false,
         "usedDate": "2026-11-21",
         "fallback": false,
-        "fetchedAt": "2026-11-22T10:39:53.369Z"
+        "fetchedAt": "2026-11-22T10:40:08.688Z"
       }
     },
     {
@@ -3970,7 +3970,7 @@
         "isToday": true,
         "usedDate": "2026-11-22",
         "fallback": false,
-        "fetchedAt": "2026-11-22T10:39:53.381Z"
+        "fetchedAt": "2026-11-22T10:40:08.698Z"
       }
     }
   ]
