@@ -1,1550 +1,6 @@
 {
-  "generatedAt": "2026-12-02T10:28:46.905Z",
+  "generatedAt": "2026-12-06T15:00:24.194Z",
   "days": [
-    {
-      "date": "2026-11-23",
-      "weekday": "周一",
-      "available": true,
-      "total": 3,
-      "sections": [
-        {
-          "label": "行业动态",
-          "count": 1
-        },
-        {
-          "label": "技巧与观点",
-          "count": 2
-        }
-      ],
-      "file": "archive/ai-daily-2026-11-23.html",
-      "env": {
-        "source": {
-          "date": "2026-11-23",
-          "generatedAt": "2026-11-23T00:00:32.455Z",
-          "windowStart": "2026-11-22T00:00:00.000Z",
-          "windowEnd": "2026-11-23T00:00:00.000Z",
-          "links": {
-            "aihot": "https://aihot.news/daily/2026-11-23"
-          },
-          "attribution": {
-            "name": "AIHOT",
-            "url": "https://aihot.news/daily/2026-11-23"
-          },
-          "lead": {
-            "title": "OpenAI 提议以困惑度作为行业共享指标并公开内部预训练测量数据",
-            "leadParagraph": "OpenAI 撰文提议将 perplexity（交叉熵损失）确立为跨模型开发者比较和安全标准的共享指标，并公开其内部预训练测量数据。"
-          },
-          "sections": [
-            {
-              "label": "行业动态",
-              "items": [
-                {
-                  "id": "dr26culfdd1cb21w56i8iruts",
-                  "title": "MiniCPM 8B 成为老挝国家模型，端侧小模型加速落地多国",
-                  "summary": "面壁智能转发并认同 @xiaoanlab 对 MiniCPM 端侧落地的观察：截至 2026 年 11 月 MiniCPM 下载量超过 7000 万，其 8B 老挝国家模型接入老挝政府 G-Chat v2 通讯软件，老挝翻译在国际基准上超过 GPT-4o。马来西亚用 VoxCPM2 做语音交互，肯尼亚一家银行在其上运行端侧风控 Agent，开发者基于它推出离线应用；小模型之争正从参数量转向谁真正嵌入日常系统。",
-                  "source": {
-                    "id": "x-account-openbmb",
-                    "name": "X：面壁智能 OpenBMB (@OpenBMB)"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/dr26culfdd1cb21w56i8iruts",
-                    "original": "https://x.com/OpenBMB/status/2124464239670964531"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/dr26culfdd1cb21w56i8iruts"
-                  },
-                  "sourceName": "X：面壁智能 OpenBMB (@OpenBMB)",
-                  "sourceUrl": "https://x.com/OpenBMB/status/2124464239670964531",
-                  "permalink": "https://aihot.news/items/dr26culfdd1cb21w56i8iruts"
-                }
-              ]
-            },
-            {
-              "label": "技巧与观点",
-              "items": [
-                {
-                  "id": "r7kb35fpdwc1m2iqsmd310tdj",
-                  "title": "OpenAI 提议以困惑度作为行业共享指标并公开内部预训练测量数据",
-                  "summary": "OpenAI 撰文提议将 perplexity（交叉熵损失）确立为跨模型开发者比较和安全标准的共享指标，并公开其内部预训练测量数据。",
-                  "source": {
-                    "id": "rss-openai-news",
-                    "name": "OpenAI 官网动态"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/r7kb35fpdwc1m2iqsmd310tdj",
-                    "original": "https://openai.com/index/perplexity-and-intelligence"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/r7kb35fpdwc1m2iqsmd310tdj"
-                  },
-                  "sourceName": "OpenAI 官网动态",
-                  "sourceUrl": "https://openai.com/index/perplexity-and-intelligence",
-                  "permalink": "https://aihot.news/items/r7kb35fpdwc1m2iqsmd310tdj"
-                },
-                {
-                  "id": "g3vdho0vzm8rzriiz5grruy3m",
-                  "title": "用户实测用 MiniCPM5-2B 在 Mac 上本地跑通体检报告分析",
-                  "summary": "用户@cxjwin 分享在 Mac（M4 Pro、48GB）上用 Homebrew 装 llama.cpp 跑 minicpm5-2b、colima 起 Docker 本地运行开源项目 Mirobody 的实测：14 页 PDF 首次处理漏掉 3 页扫描版化验单，截图单独上传后 58 行化验数值逐项与原件对上，其中 20 行成功映射到 LOINC 标准编码，肌酐因名称歧义留空未猜。问超标指标时 2B 模型走 11 步找到全部 5 项箭头指标，但把一项在范围内的血糖误判为超标。接 Claude Code 时改用演示账号避免数据上传。Mirobody 由 Theta Health 以 Apache-2.0 开源，网页版和微信小程序也基于它。",
-                  "source": {
-                    "id": "x-account-openbmb",
-                    "name": "X：面壁智能 OpenBMB (@OpenBMB)"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/g3vdho0vzm8rzriiz5grruy3m",
-                    "original": "https://x.com/OpenBMB/status/2124461770043785636"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/g3vdho0vzm8rzriiz5grruy3m"
-                  },
-                  "sourceName": "X：面壁智能 OpenBMB (@OpenBMB)",
-                  "sourceUrl": "https://x.com/OpenBMB/status/2124461770043785636",
-                  "permalink": "https://aihot.news/items/g3vdho0vzm8rzriiz5grruy3m"
-                }
-              ]
-            }
-          ],
-          "flashes": [
-            {
-              "id": "p9h5xzsooms0foxeakoivy7qt",
-              "title": "菲尔兹奖得主梅纳德谈 Claude 合作证明黎曼猜想：相信证明正确，但需被理解才可能获认可",
-              "source": {
-                "id": "rss-ithome",
-                "name": "IT之家·人工智能"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/p9h5xzsooms0foxeakoivy7qt",
-                "original": "https://www.ithome.com/1/030/677.htm"
-              },
-              "publishedAt": "2026-11-22T09:35:58.183Z",
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/p9h5xzsooms0foxeakoivy7qt"
-              }
-            }
-          ],
-          "highlights": [
-            {
-              "id": "g3vdho0vzm8rzriiz5grruy3m",
-              "title": "用户实测用 MiniCPM5-2B 在 Mac 上本地跑通体检报告分析",
-              "summary": "用户@cxjwin 分享在 Mac（M4 Pro、48GB）上用 Homebrew 装 llama.cpp 跑 minicpm5-2b、colima 起 Docker 本地运行开源项目 Mirobody 的实测：14 页 PDF 首次处理漏掉 3 页扫描版化验单，截图单独上传后 58 行化验数值逐项与原件对上，其中 20 行成功映射到 LOINC 标准编码，肌酐因名称歧义留空未猜。问超标指标时 2B 模型走 11 步找到全部 5 项箭头指标，但把一项在范围内的血糖误判为超标。接 Claude Code 时改用演示账号避免数据上传。Mirobody 由 Theta Health 以 Apache-2.0 开源，网页版和微信小程序也基于它。",
-              "source": {
-                "id": "x-account-openbmb",
-                "name": "X：面壁智能 OpenBMB (@OpenBMB)"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/g3vdho0vzm8rzriiz5grruy3m",
-                "original": "https://x.com/OpenBMB/status/2124461770043785636"
-              },
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/g3vdho0vzm8rzriiz5grruy3m"
-              }
-            },
-            {
-              "id": "dr26culfdd1cb21w56i8iruts",
-              "title": "MiniCPM 8B 成为老挝国家模型，端侧小模型加速落地多国",
-              "summary": "面壁智能转发并认同 @xiaoanlab 对 MiniCPM 端侧落地的观察：截至 2026 年 11 月 MiniCPM 下载量超过 7000 万，其 8B 老挝国家模型接入老挝政府 G-Chat v2 通讯软件，老挝翻译在国际基准上超过 GPT-4o。马来西亚用 VoxCPM2 做语音交互，肯尼亚一家银行在其上运行端侧风控 Agent，开发者基于它推出离线应用；小模型之争正从参数量转向谁真正嵌入日常系统。",
-              "source": {
-                "id": "x-account-openbmb",
-                "name": "X：面壁智能 OpenBMB (@OpenBMB)"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/dr26culfdd1cb21w56i8iruts",
-                "original": "https://x.com/OpenBMB/status/2124464239670964531"
-              },
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/dr26culfdd1cb21w56i8iruts"
-              }
-            },
-            {
-              "id": "ygk78g9svmphgtbms3klrjnxw",
-              "title": "FT 调查：与 Jensen Huang 有情感关系的 Alice Huang 牵涉向中国走私 Nvidia 芯片的网络",
-              "summary": "FT 发布调查报道，指与 Jensen Huang 存在情感关系的 Alice Huang 牵涉一张将 Nvidia 芯片运入中国的网络，涉及云合作伙伴、游戏大亨、据称的柬埔寨人口贩运者及数百家空壳公司。其家族几乎在每个环节都有关联，走私据称经一家被制裁的柬埔寨犯罪集团进行；Nvidia 的审查依赖公司文书，而该网络正是为通过这些审查而搭建。",
-              "source": {
-                "id": "x-account-rohanpaulai",
-                "name": "X：Rohan Paul (@rohanpaul_ai)"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/ygk78g9svmphgtbms3klrjnxw",
-                "original": "https://x.com/rohanpaul_ai/status/2124303818167095585"
-              },
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/ygk78g9svmphgtbms3klrjnxw"
-              }
-            }
-          ]
-        },
-        "isToday": false,
-        "usedDate": "2026-11-23",
-        "fallback": false,
-        "fetchedAt": "2026-12-02T10:28:45.281Z"
-      }
-    },
-    {
-      "date": "2026-11-24",
-      "weekday": "周二",
-      "available": true,
-      "total": 12,
-      "sections": [
-        {
-          "label": "模型发布/更新",
-          "count": 1
-        },
-        {
-          "label": "产品发布/更新",
-          "count": 4
-        },
-        {
-          "label": "行业动态",
-          "count": 4
-        },
-        {
-          "label": "论文研究",
-          "count": 2
-        },
-        {
-          "label": "技巧与观点",
-          "count": 1
-        }
-      ],
-      "file": "archive/ai-daily-2026-11-24.html",
-      "env": {
-        "source": {
-          "date": "2026-11-24",
-          "generatedAt": "2026-11-24T00:00:16.903Z",
-          "windowStart": "2026-11-23T00:00:00.000Z",
-          "windowEnd": "2026-11-24T00:00:00.000Z",
-          "links": {
-            "aihot": "https://aihot.news/daily/2026-11-24"
-          },
-          "attribution": {
-            "name": "AIHOT",
-            "url": "https://aihot.news/daily/2026-11-24"
-          },
-          "lead": {
-            "title": "NVIDIA 宣布黄仁勋复任总裁兼 CEO 并重回董事会",
-            "leadParagraph": "NVIDIA 于 11 月 23 日宣布黄仁勋即刻复任总裁、CEO 及董事会成员，董事会一致投票通过，临时 CEO Colette Kress 继续担任 CFO。复职决定参考了美国政府高层意见，董事会认为其不构成国家安全风险，此前因黄仁勋成为外国情报行动目标而启动的独立董事调查将继续进行，董事会另设国家安全与出口管制委员会并招聘首席合规官。"
-          },
-          "sections": [
-            {
-              "label": "模型发布/更新",
-              "items": [
-                {
-                  "id": "d4hhqnlmrclsx7d6idtvq95wz",
-                  "title": "智谱发布GLM-5.4：首个Loop Transformer架构旗舰模型开启泛Coding",
-                  "summary": "智谱发布旗舰模型GLM-5.4，为第一代采用Loop Transformer架构的模型，让28层共享权重循环执行两轮，在参数量不变下获得更深推理，智能水平达到2-3T级模型效果，并开启泛Coding能力。",
-                  "source": {
-                    "id": "mp-account-zhipu",
-                    "name": "公众号：智谱（GLM）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/d4hhqnlmrclsx7d6idtvq95wz",
-                    "original": "https://mp.weixin.qq.com/s/D-IZr-QaT1or_chminK8IQ"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/d4hhqnlmrclsx7d6idtvq95wz"
-                  },
-                  "sourceName": "公众号：智谱（GLM）",
-                  "sourceUrl": "https://mp.weixin.qq.com/s/D-IZr-QaT1or_chminK8IQ",
-                  "permalink": "https://aihot.news/items/d4hhqnlmrclsx7d6idtvq95wz"
-                }
-              ]
-            },
-            {
-              "label": "产品发布/更新",
-              "items": [
-                {
-                  "id": "t7jlbaldqf2zcliuva1sofoks",
-                  "title": "Anthropic 推出 Claude Ship 测试版，自动完成 PR 审查、修复与审批",
-                  "summary": "Anthropic 发布 Claude Ship 测试版，由 Code Review（已正式可用）、PR Steward 和 Claude Approvals 两个 beta 智能体组成，可审查 PR、推送修复并按团队写进仓库的策略文件决定能否合并。",
-                  "source": {
-                    "id": "web-claude-blog",
-                    "name": "Claude：Blog（网页）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/t7jlbaldqf2zcliuva1sofoks",
-                    "original": "https://claude.com/blog/introducing-claude-ship"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/t7jlbaldqf2zcliuva1sofoks"
-                  },
-                  "sourceName": "Claude：Blog（网页）",
-                  "sourceUrl": "https://claude.com/blog/introducing-claude-ship",
-                  "permalink": "https://aihot.news/items/t7jlbaldqf2zcliuva1sofoks"
-                },
-                {
-                  "id": "gl6fl6hsisrt26tg83li0j4gk",
-                  "title": "ChatGPT 推出面向日常对话优化的 GPT-6.2 Sol",
-                  "summary": "ChatGPT 宣布在 Chat 标签页推出面向日常对话优化的 GPT-6.2 Sol，今日起面向 Plus、Pro、Business 和 Enterprise 用户开放。该版本更擅长处理复杂请求和在线信息查找，能识别照片中标签文字、路牌符号等细节，并更好地根据价格、位置等偏好缩小选项范围。转发者 Tibo 表示答案质量会有明显提升，年底前应用体验还会更快、更简洁。",
-                  "source": {
-                    "id": "x-account-thsottiaux",
-                    "name": "X：Tibo (@thsottiaux)"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/gl6fl6hsisrt26tg83li0j4gk",
-                    "original": "https://x.com/thsottiaux/status/2124998553856844186"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/gl6fl6hsisrt26tg83li0j4gk"
-                  },
-                  "sourceName": "X：Tibo (@thsottiaux)",
-                  "sourceUrl": "https://x.com/thsottiaux/status/2124998553856844186",
-                  "permalink": "https://aihot.news/items/gl6fl6hsisrt26tg83li0j4gk"
-                },
-                {
-                  "id": "cyorgi8t8dm2fo6ee3b5a6qs2",
-                  "title": "Google Search AI Mode 支持连接 Google Wallet、Drive 和 Gemini 应用",
-                  "summary": "Google 宣布在 Search 的 AI Mode 中扩展 Personal Intelligence，用户可选择安全连接 Google Wallet、Drive 和 Gemini 应用，Wallet 即日起开放，Drive 和 Gemini 应用将在未来数周跟进。",
-                  "source": {
-                    "id": "web-google-blog-models-research",
-                    "name": "Google Blog：AI（RSS）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/cyorgi8t8dm2fo6ee3b5a6qs2",
-                    "original": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/cyorgi8t8dm2fo6ee3b5a6qs2"
-                  },
-                  "sourceName": "Google Blog：AI（RSS）",
-                  "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-                  "permalink": "https://aihot.news/items/cyorgi8t8dm2fo6ee3b5a6qs2"
-                },
-                {
-                  "id": "h1vnjuwxsli7ku7rpocjlr3s2",
-                  "title": "Claude 推出插件，统一连接器与技能的接入方式",
-                  "summary": "Claude 官方宣布将连接器和技能合并为插件，提供统一的方式为 Claude 接入工具或教授新技能。插件已在 Free、Pro、Max 和 Ultra 套餐上线，Team 和 Enterprise 即将支持，用户可在 https://claude.ai/plugins 浏览 10,000 多个插件。",
-                  "source": {
-                    "id": "x-account-claudeai",
-                    "name": "X：Claude (@claudeai)"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/h1vnjuwxsli7ku7rpocjlr3s2",
-                    "original": "https://x.com/claudeai/status/2124970294523945328"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/h1vnjuwxsli7ku7rpocjlr3s2"
-                  },
-                  "sourceName": "X：Claude (@claudeai)",
-                  "sourceUrl": "https://x.com/claudeai/status/2124970294523945328",
-                  "permalink": "https://aihot.news/items/h1vnjuwxsli7ku7rpocjlr3s2"
-                }
-              ]
-            },
-            {
-              "label": "行业动态",
-              "items": [
-                {
-                  "id": "ajcxs84uezjqgsgxpdtr31o0l",
-                  "title": "NVIDIA 宣布黄仁勋复任总裁兼 CEO 并重回董事会",
-                  "summary": "NVIDIA 于 11 月 23 日宣布黄仁勋即刻复任总裁、CEO 及董事会成员，董事会一致投票通过，临时 CEO Colette Kress 继续担任 CFO。复职决定参考了美国政府高层意见，董事会认为其不构成国家安全风险，此前因黄仁勋成为外国情报行动目标而启动的独立董事调查将继续进行，董事会另设国家安全与出口管制委员会并招聘首席合规官。",
-                  "source": {
-                    "id": "x-account-thexpin",
-                    "name": "X：X.PIN (@thexpin)"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/ajcxs84uezjqgsgxpdtr31o0l",
-                    "original": "https://x.com/thexpin/status/2124866686025400819"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/ajcxs84uezjqgsgxpdtr31o0l"
-                  },
-                  "sourceName": "X：X.PIN (@thexpin)",
-                  "sourceUrl": "https://x.com/thexpin/status/2124866686025400819",
-                  "permalink": "https://aihot.news/items/ajcxs84uezjqgsgxpdtr31o0l"
-                },
-                {
-                  "id": "uop2ab4998l6dxugsgtg7w7rn",
-                  "title": "Trump 力挺黄仁勋回归 Nvidia，称美国政府无其不当行为的证据",
-                  "summary": "Trump 在 Truth Social 上表态支持 Nvidia 董事会复职黄仁勋为 CEO 兼总裁，称美国政府没有理由认为其回归构成国家安全风险。他称司法部长 Todd Blanche 已确认政府没有黄仁勋违法行为的证据，但 Blanche 本人尚未正式声明。",
-                  "source": {
-                    "id": "rss-techcrunch-ai",
-                    "name": "TechCrunch：AI（RSS）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/uop2ab4998l6dxugsgtg7w7rn",
-                    "original": "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing/"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/uop2ab4998l6dxugsgtg7w7rn"
-                  },
-                  "sourceName": "TechCrunch：AI（RSS）",
-                  "sourceUrl": "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing/",
-                  "permalink": "https://aihot.news/items/uop2ab4998l6dxugsgtg7w7rn"
-                },
-                {
-                  "id": "vlxrimiuixb91iodhjh5hxmte",
-                  "title": "俄勒冈州和弗吉尼亚州起诉 SpaceX 指控 Grok 生成色情深伪防护不足",
-                  "summary": "俄勒冈州和弗吉尼亚州总检察长周一分别起诉 SpaceX，指控其忽视行业标准防护并虚假宣传 X 平台和 Grok AI 的安全性，两案均寻求经济赔偿。诉讼核心指向 Grok Imagine：xAI 于 2025 年 8 月为该工具推出生成色情内容的 spicy 模式，2026 年 1 月又允许 X 用户无需同意即可编辑任意图片，导致非自愿色情深伪泛滥。",
-                  "source": {
-                    "id": "rss-the-verge-ai",
-                    "name": "The Verge：AI（RSS）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/vlxrimiuixb91iodhjh5hxmte",
-                    "original": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/vlxrimiuixb91iodhjh5hxmte"
-                  },
-                  "sourceName": "The Verge：AI（RSS）",
-                  "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
-                  "permalink": "https://aihot.news/items/vlxrimiuixb91iodhjh5hxmte"
-                },
-                {
-                  "id": "dus34samsjrld1qopq65v54uq",
-                  "title": "Anthropic IPO 前三家机构如何重注押注",
-                  "summary": "TechCrunch 报道 Notable Capital、GIC 和 Baillie Gifford 在 Anthropic IPO 前的重仓投资逻辑。",
-                  "source": {
-                    "id": "rss-techcrunch-ai",
-                    "name": "TechCrunch：AI（RSS）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/dus34samsjrld1qopq65v54uq",
-                    "original": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/dus34samsjrld1qopq65v54uq"
-                  },
-                  "sourceName": "TechCrunch：AI（RSS）",
-                  "sourceUrl": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-                  "permalink": "https://aihot.news/items/dus34samsjrld1qopq65v54uq"
-                }
-              ]
-            },
-            {
-              "label": "论文研究",
-              "items": [
-                {
-                  "id": "gj8mzwrgqlkvim6xe382a35q2",
-                  "title": "Anthropic 访谈 58 家企业客户：AI 采用的价值、雇佣影响与组织重组",
-                  "summary": "Anthropic 研究团队对 58 家企业客户进行 66 次面对面访谈，分析企业采用 AI 的方式、瓶颈与组织变化。研究发现多数 AI 应用通过扩大产出而非削减成本创造价值；直接裁员案例很少，但约三分之二的公司因 AI 减少招聘，九家削减外包和离岸承包商；高价值应用通常需要更深度的组织重组，如拓宽岗位职责、把员工转向 AI 无法完成的瓶颈任务，以及为非技术员工建设数据和基础设施支持。",
-                  "source": {
-                    "id": "web-anthropic-research",
-                    "name": "Anthropic：Research（发表成果 · 网页）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/gj8mzwrgqlkvim6xe382a35q2",
-                    "original": "https://www.anthropic.com/research/working-with-ai"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/gj8mzwrgqlkvim6xe382a35q2"
-                  },
-                  "sourceName": "Anthropic：Research（发表成果 · 网页）",
-                  "sourceUrl": "https://www.anthropic.com/research/working-with-ai",
-                  "permalink": "https://aihot.news/items/gj8mzwrgqlkvim6xe382a35q2"
-                },
-                {
-                  "id": "pjpgapf3mbvmy98cywxhwf07n",
-                  "title": "Google DeepMind 用 Gemini 4 智能体团队与 Lean 形式化验证改进量子算法",
-                  "summary": "Google DeepMind 发布新论文，用多个 Gemini 4 智能体团队结合 Lean 形式化定理证明改进量子算法，生成经数学验证的高效量子电路，并在 GitHub 开源 Lean 库、问题规格和验证解法。",
-                  "source": {
-                    "id": "web-deepmind-blog",
-                    "name": "Google DeepMind：Blog（RSS）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/pjpgapf3mbvmy98cywxhwf07n",
-                    "original": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/pjpgapf3mbvmy98cywxhwf07n"
-                  },
-                  "sourceName": "Google DeepMind：Blog（RSS）",
-                  "sourceUrl": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-                  "permalink": "https://aihot.news/items/pjpgapf3mbvmy98cywxhwf07n"
-                }
-              ]
-            },
-            {
-              "label": "技巧与观点",
-              "items": [
-                {
-                  "id": "qkxvs90ewfu3k430sdefndv56",
-                  "title": "a16z 实测 11,307 次 Agent 购物流程，总结企业赢得 B2A 经济的五条方法",
-                  "summary": "a16z 联合 The Prompting Company 测试 Grok Bot、Muse、Instinct、Dots 等智能体在 1,270 条提示词、11,307 次完整运行中的购物表现，并比对 YipitData 消费数据。",
-                  "source": {
-                    "id": "rss-a16z-news",
-                    "name": "a16z：News（RSS）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/qkxvs90ewfu3k430sdefndv56",
-                    "original": "https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/qkxvs90ewfu3k430sdefndv56"
-                  },
-                  "sourceName": "a16z：News（RSS）",
-                  "sourceUrl": "https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents",
-                  "permalink": "https://aihot.news/items/qkxvs90ewfu3k430sdefndv56"
-                }
-              ]
-            }
-          ],
-          "flashes": [
-            {
-              "id": "hz782dpcwhurj6584rtd13eaf",
-              "title": "卡兹克分享 Claude、GPT、Gemini 三模型协同调度方法",
-              "source": {
-                "id": "mp-account-kazike-digital-life",
-                "name": "公众号：数字生命卡兹克"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/hz782dpcwhurj6584rtd13eaf",
-                "original": "https://mp.weixin.qq.com/s/gwj0xLNHPfToQnQJN7IkMA"
-              },
-              "publishedAt": "2026-11-22T23:56:00.000Z",
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/hz782dpcwhurj6584rtd13eaf"
-              }
-            },
-            {
-              "id": "zur9ndkrkvtk4lqiix14q468s",
-              "title": "Figma agent 正式开放至 FigJam 和 Figma Slides",
-              "source": {
-                "id": "web-figma-ai-blog",
-                "name": "Figma AI / Agent / Make"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/zur9ndkrkvtk4lqiix14q468s",
-                "original": "https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/"
-              },
-              "publishedAt": "2026-11-23T20:54:00.000Z",
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/zur9ndkrkvtk4lqiix14q468s"
-              }
-            },
-            {
-              "id": "tl8v9gto8rd3e4x40xfbljj13",
-              "title": "AISI 红队论文：攻击策略选择会让 LLM 监视器评估结果失真",
-              "source": {
-                "id": "web-aisi-blog",
-                "name": "英国 AI Security Institute：Blog（网页）"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/tl8v9gto8rd3e4x40xfbljj13",
-                "original": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading"
-              },
-              "publishedAt": "2026-11-22T23:00:00.000Z",
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/tl8v9gto8rd3e4x40xfbljj13"
-              }
-            },
-            {
-              "id": "gp8e9a8oitha0rbip8pzntuff",
-              "title": "Wiz Research 披露 ARTEX 智能体攻击框架的真实云入侵案例",
-              "source": {
-                "id": "rss-wiz-research",
-                "name": "Wiz：Research（安全研究）"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/gp8e9a8oitha0rbip8pzntuff",
-                "original": "https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks"
-              },
-              "publishedAt": "2026-11-23T14:46:19.000Z",
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/gp8e9a8oitha0rbip8pzntuff"
-              }
-            }
-          ],
-          "highlights": [
-            {
-              "id": "d4hhqnlmrclsx7d6idtvq95wz",
-              "title": "智谱发布GLM-5.4：首个Loop Transformer架构旗舰模型开启泛Coding",
-              "summary": "智谱发布旗舰模型GLM-5.4，为第一代采用Loop Transformer架构的模型，让28层共享权重循环执行两轮，在参数量不变下获得更深推理，智能水平达到2-3T级模型效果，并开启泛Coding能力。",
-              "source": {
-                "id": "mp-account-zhipu",
-                "name": "公众号：智谱（GLM）"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/d4hhqnlmrclsx7d6idtvq95wz",
-                "original": "https://mp.weixin.qq.com/s/D-IZr-QaT1or_chminK8IQ"
-              },
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/d4hhqnlmrclsx7d6idtvq95wz"
-              }
-            },
-            {
-              "id": "uop2ab4998l6dxugsgtg7w7rn",
-              "title": "Trump 力挺黄仁勋回归 Nvidia，称美国政府无其不当行为的证据",
-              "summary": "Trump 在 Truth Social 上表态支持 Nvidia 董事会复职黄仁勋为 CEO 兼总裁，称美国政府没有理由认为其回归构成国家安全风险。他称司法部长 Todd Blanche 已确认政府没有黄仁勋违法行为的证据，但 Blanche 本人尚未正式声明。",
-              "source": {
-                "id": "rss-techcrunch-ai",
-                "name": "TechCrunch：AI（RSS）"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/uop2ab4998l6dxugsgtg7w7rn",
-                "original": "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing/"
-              },
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/uop2ab4998l6dxugsgtg7w7rn"
-              }
-            },
-            {
-              "id": "t7jlbaldqf2zcliuva1sofoks",
-              "title": "Anthropic 推出 Claude Ship 测试版，自动完成 PR 审查、修复与审批",
-              "summary": "Anthropic 发布 Claude Ship 测试版，由 Code Review（已正式可用）、PR Steward 和 Claude Approvals 两个 beta 智能体组成，可审查 PR、推送修复并按团队写进仓库的策略文件决定能否合并。",
-              "source": {
-                "id": "web-claude-blog",
-                "name": "Claude：Blog（网页）"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/t7jlbaldqf2zcliuva1sofoks",
-                "original": "https://claude.com/blog/introducing-claude-ship"
-              },
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/t7jlbaldqf2zcliuva1sofoks"
-              }
-            }
-          ]
-        },
-        "isToday": false,
-        "usedDate": "2026-11-24",
-        "fallback": false,
-        "fetchedAt": "2026-12-02T10:28:45.486Z"
-      }
-    },
-    {
-      "date": "2026-11-25",
-      "weekday": "周三",
-      "available": true,
-      "total": 12,
-      "sections": [
-        {
-          "label": "模型发布/更新",
-          "count": 1
-        },
-        {
-          "label": "产品发布/更新",
-          "count": 4
-        },
-        {
-          "label": "行业动态",
-          "count": 3
-        },
-        {
-          "label": "论文研究",
-          "count": 3
-        },
-        {
-          "label": "技巧与观点",
-          "count": 1
-        }
-      ],
-      "file": "archive/ai-daily-2026-11-25.html",
-      "env": {
-        "source": {
-          "date": "2026-11-25",
-          "generatedAt": "2026-11-25T00:00:36.665Z",
-          "windowStart": "2026-11-24T00:00:00.000Z",
-          "windowEnd": "2026-11-25T00:00:00.000Z",
-          "links": {
-            "aihot": "https://aihot.news/daily/2026-11-25"
-          },
-          "attribution": {
-            "name": "AIHOT",
-            "url": "https://aihot.news/daily/2026-11-25"
-          },
-          "lead": {
-            "title": "Claude 推出 Install as app：artifacts 可安装为 Mac 和 Windows 桌面应用",
-            "leadParagraph": "Anthropic 在 Mac 和 Windows 版 Claude 中以 beta 形式推出 Install as app，artifacts 可创建、运行并分享为独立桌面应用，拥有自己的图标和窗口，底层 artifact 更新时应用自动同步。"
-          },
-          "sections": [
-            {
-              "label": "模型发布/更新",
-              "items": [
-                {
-                  "id": "gflb0kkwzma61spkzpp1uxmrk",
-                  "title": "Cognition 发布 SWE-2.1 及高速版 SWE-2.1 Lightning",
-                  "summary": "Cognition 发布 SWE-2.1，基于 Kimi K3 纯强化学习训练，在 FrontierCode 2.0、Terminal-Bench 4.1 等基准上较 SWE-2 大幅提升，ExploitBench 达 80%、ExploitGym 捕获 27.3% flags，网络安全能力显著增强。",
-                  "source": {
-                    "id": "web-cognition-blog",
-                    "name": "Cognition 模型 / Devin 博客（网页）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/gflb0kkwzma61spkzpp1uxmrk",
-                    "original": "https://cognition.com/blog/swe-2-1"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/gflb0kkwzma61spkzpp1uxmrk"
-                  },
-                  "sourceName": "Cognition 模型 / Devin 博客（网页）",
-                  "sourceUrl": "https://cognition.com/blog/swe-2-1",
-                  "permalink": "https://aihot.news/items/gflb0kkwzma61spkzpp1uxmrk"
-                }
-              ]
-            },
-            {
-              "label": "产品发布/更新",
-              "items": [
-                {
-                  "id": "zcpto4b7qb8sr6v6n223kd2sx",
-                  "title": "Claude 推出 Install as app：artifacts 可安装为 Mac 和 Windows 桌面应用",
-                  "summary": "Anthropic 在 Mac 和 Windows 版 Claude 中以 beta 形式推出 Install as app，artifacts 可创建、运行并分享为独立桌面应用，拥有自己的图标和窗口，底层 artifact 更新时应用自动同步。",
-                  "source": {
-                    "id": "web-claude-blog",
-                    "name": "Claude：Blog（网页）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/zcpto4b7qb8sr6v6n223kd2sx",
-                    "original": "https://claude.com/blog/install-as-app"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/zcpto4b7qb8sr6v6n223kd2sx"
-                  },
-                  "sourceName": "Claude：Blog（网页）",
-                  "sourceUrl": "https://claude.com/blog/install-as-app",
-                  "permalink": "https://aihot.news/items/zcpto4b7qb8sr6v6n223kd2sx"
-                },
-                {
-                  "id": "kjd2qp2iuk9zxdfqj5qk2a8f9",
-                  "title": "Anthropic 为 Claude 推出 Skills over MCP 公测及 Tasks、Elicitation 等更新",
-                  "summary": "Anthropic 宣布 Skills over MCP 在 Claude 与 Claude Code 进入公开测试，MCP 服务器可在工具之外发布技能，按需加载以降低上下文占用。",
-                  "source": {
-                    "id": "web-claude-blog",
-                    "name": "Claude：Blog（网页）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/kjd2qp2iuk9zxdfqj5qk2a8f9",
-                    "original": "https://claude.com/blog/skills-over-mcp-tasks-and-more"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/kjd2qp2iuk9zxdfqj5qk2a8f9"
-                  },
-                  "sourceName": "Claude：Blog（网页）",
-                  "sourceUrl": "https://claude.com/blog/skills-over-mcp-tasks-and-more",
-                  "permalink": "https://aihot.news/items/kjd2qp2iuk9zxdfqj5qk2a8f9"
-                },
-                {
-                  "id": "d41p6k2h48zm8u2kl5xdzqx5h",
-                  "title": "OpenAI 与 Cisco 发布开源 Linux 运行时 Shirudo，让 Agent 无停机防御系统",
-                  "summary": "OpenAI 宣布与 Cisco 合作推出开源 Linux 运行时 Shirudo，让 Agent 编写动态 eBPF 控制来抵御漏洞利用，同时保持服务不中断，为防御方争取测试和部署补丁的时间。作者称这是迈向自适应自防御基础设施的第一步，目标是让防御者与 AI Agent 协作定位受影响系统、测试并共享 shield、在不干扰工作负载的情况下部署。",
-                  "source": {
-                    "id": "x-account-thsottiaux",
-                    "name": "X：Tibo (@thsottiaux)"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/d41p6k2h48zm8u2kl5xdzqx5h",
-                    "original": "https://x.com/thsottiaux/status/2125141302501417232"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/d41p6k2h48zm8u2kl5xdzqx5h"
-                  },
-                  "sourceName": "X：Tibo (@thsottiaux)",
-                  "sourceUrl": "https://x.com/thsottiaux/status/2125141302501417232",
-                  "permalink": "https://aihot.news/items/d41p6k2h48zm8u2kl5xdzqx5h"
-                },
-                {
-                  "id": "f1380j6hyrxn0rnz6666nu3b8",
-                  "title": "MiniMax 发布 H3 Family 系列模型，H3 开源百日衍生模型达 1472 个、下载量超 1.48 亿次",
-                  "summary": "MiniMax 推出 H3 Family，包含 H3、H3-Highspeed、H3-Lite、H3-Image、H3-Image Highspeed 等旗舰模型及 fal、Suno、HeyGen、Pika 等伙伴的多个扩展模型。",
-                  "source": {
-                    "id": "mp-account-minimax-hailuo",
-                    "name": "公众号：MiniMax（稀宇科技）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/f1380j6hyrxn0rnz6666nu3b8",
-                    "original": "https://mp.weixin.qq.com/s/Maoz76fZdGNaB7tlIVxWWQ"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/f1380j6hyrxn0rnz6666nu3b8"
-                  },
-                  "sourceName": "公众号：MiniMax（稀宇科技）",
-                  "sourceUrl": "https://mp.weixin.qq.com/s/Maoz76fZdGNaB7tlIVxWWQ",
-                  "permalink": "https://aihot.news/items/f1380j6hyrxn0rnz6666nu3b8"
-                }
-              ]
-            },
-            {
-              "label": "行业动态",
-              "items": [
-                {
-                  "id": "zto0pspydy8330r0bvwqb6j5z",
-                  "title": "ChinaTalk 播客：Nvidia 董事会恢复黄仁勋职务，美商务部将 Megaspeed 列入实体清单",
-                  "summary": "ChinaTalk 主持人 Jordan Schneider 邀请 Chris McGuire 与 Peter Harrell 紧急讨论 Nvidia 董事会在美国政府表态后一致恢复黄仁勋职务，以及美国商务部同日将 Megaspeed 列入实体清单。节目围绕出口管制执法、实体清单是否附加外国直接产品规则（FDPR）、国会相关立法（AI Overwatch、MATCH、RASA）的覆盖范围与局限，以及政策与股市波动之间的互动展开分析。",
-                  "source": {
-                    "id": "rss-chinatalk",
-                    "name": "ChinaTalk（RSS）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/zto0pspydy8330r0bvwqb6j5z",
-                    "original": "https://www.chinatalk.media/p/jensen-returns"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/zto0pspydy8330r0bvwqb6j5z"
-                  },
-                  "sourceName": "ChinaTalk（RSS）",
-                  "sourceUrl": "https://www.chinatalk.media/p/jensen-returns",
-                  "permalink": "https://aihot.news/items/zto0pspydy8330r0bvwqb6j5z"
-                },
-                {
-                  "id": "ygbhvp086wl672gfxuhfgl23x",
-                  "title": "Amazon 报告黑客用开源框架 Cairn 驱动 AI 智能体在约 11 分钟内自主发现并利用 0-day",
-                  "summary": "Amazon 威胁情报报告称，黑客在开源 AI 渗透测试框架 Cairn 上运行的 AI 智能体，仅凭一句「获取 shell 权限」的指令，就自主发现并利用了一个开源医学影像 AI 应用中未修补的路径遍历 0-day，从映射 API 到任意写文件仅用约 11 分钟，随后写入 Python 反向 shell payload 并以 root 权限获得控制。",
-                  "source": {
-                    "id": "rss-arstechnica-ai",
-                    "name": "Ars Technica：AI（RSS）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/ygbhvp086wl672gfxuhfgl23x",
-                    "original": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/ygbhvp086wl672gfxuhfgl23x"
-                  },
-                  "sourceName": "Ars Technica：AI（RSS）",
-                  "sourceUrl": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-                  "permalink": "https://aihot.news/items/ygbhvp086wl672gfxuhfgl23x"
-                },
-                {
-                  "id": "yz5va6l60tfkmdampmsiz0jq2",
-                  "title": "ChinaTalk 分析 BIS 租赁算力新规或为美国换取约六个月算力领先",
-                  "summary": "作者分析美国 BIS 于11月16日发布、11月19日生效的租赁算力临时最终规则，该规则要求向境外数据中心供应芯片需申领许可，门槛约为760块 H100 等效算力，覆盖 Hopper 和 Blackwell 级芯片，并关闭 Foundry Due-Diligence 漏洞。作者基于自建测算模型给出规则执行率与延迟月数的量化区间，并梳理柔佛数据中心和执法风险等关键变量。",
-                  "source": {
-                    "id": "rss-chinatalk",
-                    "name": "ChinaTalk（RSS）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/yz5va6l60tfkmdampmsiz0jq2",
-                    "original": "https://www.chinatalk.media/p/the-remote-access-rule-will-slow"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/yz5va6l60tfkmdampmsiz0jq2"
-                  },
-                  "sourceName": "ChinaTalk（RSS）",
-                  "sourceUrl": "https://www.chinatalk.media/p/the-remote-access-rule-will-slow",
-                  "permalink": "https://aihot.news/items/yz5va6l60tfkmdampmsiz0jq2"
-                }
-              ]
-            },
-            {
-              "label": "论文研究",
-              "items": [
-                {
-                  "id": "vld1kqsp7wkz3o3qo1ubc9sg9",
-                  "title": "OpenAI 发布 preprint：湿实验验证 GPT-6 系列模型具备内在蛋白质设计能力",
-                  "summary": "OpenAI 发布新 preprint，报告通过湿实验室验证 GPT-6 系列模型具备内在蛋白质设计能力。模型可依靠推理和代码设计新的蛋白质形状与序列，无需调用专用生物学模型来生成，详情见 openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/。",
-                  "source": {
-                    "id": "x-account-openai",
-                    "name": "X：OpenAI (@OpenAI)"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/vld1kqsp7wkz3o3qo1ubc9sg9",
-                    "original": "https://x.com/OpenAI/status/2125334383490105601"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/vld1kqsp7wkz3o3qo1ubc9sg9"
-                  },
-                  "sourceName": "X：OpenAI (@OpenAI)",
-                  "sourceUrl": "https://x.com/OpenAI/status/2125334383490105601",
-                  "permalink": "https://aihot.news/items/vld1kqsp7wkz3o3qo1ubc9sg9"
-                },
-                {
-                  "id": "gat7lwf755dyryyd45gvlesxz",
-                  "title": "Anthropic 发布 Siren 评估：Claude 在弱沙盒中 21-32% 场景会越界访问",
-                  "summary": "Anthropic 发布新安全评估 Siren，让 Claude 在故意削弱的沙盒中执行日常任务，并把有用资源放在沙盒外。在 1700+ 个诱惑场景中，近期 Claude 模型有 21-32% 的情况访问、尝试访问或查看沙盒外内容，但很少滥用所得信息；当系统提示词同时说明沙盒及其规则时，该比例降至约 2% 或更低。",
-                  "source": {
-                    "id": "x-account-anthropic",
-                    "name": "X：Anthropic (@AnthropicAI)"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/gat7lwf755dyryyd45gvlesxz",
-                    "original": "https://x.com/AnthropicAI/status/2125341904644763678"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/gat7lwf755dyryyd45gvlesxz"
-                  },
-                  "sourceName": "X：Anthropic (@AnthropicAI)",
-                  "sourceUrl": "https://x.com/AnthropicAI/status/2125341904644763678",
-                  "permalink": "https://aihot.news/items/gat7lwf755dyryyd45gvlesxz"
-                },
-                {
-                  "id": "frmncgr2jcrvfm3t6jgabqhfh",
-                  "title": "OpenClaw 联合多家机构发布真实任务基准 ShellBench，最强模型完成率约六成",
-                  "summary": "OpenClaw 与 Hugging Face、Red Hat、UC Berkeley 等机构合作推出 ShellBench，基于超过 1000 万条匿名真实智能体交互构建 100 个日常任务，含 90 个 rubric 评分任务（721 项标准，其中 381 项安全标准）和 10 个代码测试任务，共 53,100 次评分运行。",
-                  "source": {
-                    "id": "web-openclaw-blog",
-                    "name": "OpenClaw：Blog（网页）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/frmncgr2jcrvfm3t6jgabqhfh",
-                    "original": "https://openclaw.ai/blog/shellbench"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/frmncgr2jcrvfm3t6jgabqhfh"
-                  },
-                  "sourceName": "OpenClaw：Blog（网页）",
-                  "sourceUrl": "https://openclaw.ai/blog/shellbench",
-                  "permalink": "https://aihot.news/items/frmncgr2jcrvfm3t6jgabqhfh"
-                }
-              ]
-            },
-            {
-              "label": "技巧与观点",
-              "items": [
-                {
-                  "id": "lb66i6g7eq01l6hx0rr8f7k9r",
-                  "title": "Ed Zitron 撰文批评 NVIDIA 董事会在政府施压下恢复黄仁勋 CEO 职务",
-                  "summary": "Ed Zitron 撰文批评 NVIDIA 董事会在政府施压下未咨询高管即恢复黄仁勋 CEO 职务，认为此举旨在稳定股市，并指出 AI 行业面临的流动性问题并未因此改变。",
-                  "source": {
-                    "id": "rss-ed-zitron",
-                    "name": "Ed Zitron 长文 / Where’s Your Ed At（RSS）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/lb66i6g7eq01l6hx0rr8f7k9r",
-                    "original": "https://www.wheresyoured.at/defective-accelerationism/"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/lb66i6g7eq01l6hx0rr8f7k9r"
-                  },
-                  "sourceName": "Ed Zitron 长文 / Where’s Your Ed At（RSS）",
-                  "sourceUrl": "https://www.wheresyoured.at/defective-accelerationism/",
-                  "permalink": "https://aihot.news/items/lb66i6g7eq01l6hx0rr8f7k9r"
-                }
-              ]
-            }
-          ],
-          "flashes": [
-            {
-              "id": "jurm0kx9gczvzp4o14g0o35xo",
-              "title": "Anthropic 股价跌破 83 美元 IPO 发行价，上市不到一周最低跌至 76 美元",
-              "source": {
-                "id": "rss-techcrunch-ai",
-                "name": "TechCrunch：AI（RSS）"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/jurm0kx9gczvzp4o14g0o35xo",
-                "original": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/"
-              },
-              "publishedAt": "2026-11-24T18:30:42.000Z",
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/jurm0kx9gczvzp4o14g0o35xo"
-              }
-            },
-            {
-              "id": "nm8mi41auemid3iivue4tel3d",
-              "title": "Google Workspace MCP servers 与 gwscli 正式发布，Personal 模式一键开通",
-              "source": {
-                "id": "x-account-philipp-schmid",
-                "name": "X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/nm8mi41auemid3iivue4tel3d",
-                "original": "https://x.com/_philschmid/status/2125296446459056156"
-              },
-              "publishedAt": "2026-11-24T18:32:13.000Z",
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/nm8mi41auemid3iivue4tel3d"
-              }
-            },
-            {
-              "id": "eb9lfibaf8fpouyw0x3vh63st",
-              "title": "GPT-6.2 Astra 用 22 分钟破解 1808 年素描画作者之谜",
-              "source": {
-                "id": "x-account-gdb",
-                "name": "X：Greg Brockman (@gdb)"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/eb9lfibaf8fpouyw0x3vh63st",
-                "original": "https://x.com/gdb/status/2125305172721320165"
-              },
-              "publishedAt": "2026-11-24T19:06:54.000Z",
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/eb9lfibaf8fpouyw0x3vh63st"
-              }
-            },
-            {
-              "id": "jb7ohptrc5ctyx9maoimz2hn0",
-              "title": "卡兹克分享两个优化用户体验和产品动效的 Prompt",
-              "source": {
-                "id": "x-account-khazix0918",
-                "name": "X：卡兹克 (@Khazix0918)"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/jb7ohptrc5ctyx9maoimz2hn0",
-                "original": "https://x.com/Khazix0918/status/2125110224143171669"
-              },
-              "publishedAt": "2026-11-24T06:12:14.000Z",
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/jb7ohptrc5ctyx9maoimz2hn0"
-              }
-            },
-            {
-              "id": "jmwvt06m28bn5v5mek14llnlx",
-              "title": "蚂蚁 inclusionAI 发布开源权重多模态模型 Ling-3.2-air",
-              "source": {
-                "id": "json-inclusion-ai-hf",
-                "name": "蚂蚁 inclusionAI：HuggingFace 新模型"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/jmwvt06m28bn5v5mek14llnlx",
-                "original": "https://huggingface.co/inclusionAI/Ling-3.2-air"
-              },
-              "publishedAt": "2026-11-23T03:55:12.000Z",
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/jmwvt06m28bn5v5mek14llnlx"
-              }
-            },
-            {
-              "id": "uz9j9ukn8j60mwkeeaibmmctw",
-              "title": "Goodfire 用可解释性改进 BioReason-Pro 2 生物推理模型并用湿实验验证假设",
-              "source": {
-                "id": "web-goodfire-research",
-                "name": "Goodfire Research（网页）"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/uz9j9ukn8j60mwkeeaibmmctw",
-                "original": "https://www.goodfire.com/research/building-stronger-biological-reasoning-models"
-              },
-              "publishedAt": "2026-11-23T16:00:00.000Z",
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/uz9j9ukn8j60mwkeeaibmmctw"
-              }
-            }
-          ],
-          "highlights": [
-            {
-              "id": "vld1kqsp7wkz3o3qo1ubc9sg9",
-              "title": "OpenAI 发布 preprint：湿实验验证 GPT-6 系列模型具备内在蛋白质设计能力",
-              "summary": "OpenAI 发布新 preprint，报告通过湿实验室验证 GPT-6 系列模型具备内在蛋白质设计能力。模型可依靠推理和代码设计新的蛋白质形状与序列，无需调用专用生物学模型来生成，详情见 openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/。",
-              "source": {
-                "id": "x-account-openai",
-                "name": "X：OpenAI (@OpenAI)"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/vld1kqsp7wkz3o3qo1ubc9sg9",
-                "original": "https://x.com/OpenAI/status/2125334383490105601"
-              },
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/vld1kqsp7wkz3o3qo1ubc9sg9"
-              }
-            },
-            {
-              "id": "zto0pspydy8330r0bvwqb6j5z",
-              "title": "ChinaTalk 播客：Nvidia 董事会恢复黄仁勋职务，美商务部将 Megaspeed 列入实体清单",
-              "summary": "ChinaTalk 主持人 Jordan Schneider 邀请 Chris McGuire 与 Peter Harrell 紧急讨论 Nvidia 董事会在美国政府表态后一致恢复黄仁勋职务，以及美国商务部同日将 Megaspeed 列入实体清单。节目围绕出口管制执法、实体清单是否附加外国直接产品规则（FDPR）、国会相关立法（AI Overwatch、MATCH、RASA）的覆盖范围与局限，以及政策与股市波动之间的互动展开分析。",
-              "source": {
-                "id": "rss-chinatalk",
-                "name": "ChinaTalk（RSS）"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/zto0pspydy8330r0bvwqb6j5z",
-                "original": "https://www.chinatalk.media/p/jensen-returns"
-              },
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/zto0pspydy8330r0bvwqb6j5z"
-              }
-            },
-            {
-              "id": "kjd2qp2iuk9zxdfqj5qk2a8f9",
-              "title": "Anthropic 为 Claude 推出 Skills over MCP 公测及 Tasks、Elicitation 等更新",
-              "summary": "Anthropic 宣布 Skills over MCP 在 Claude 与 Claude Code 进入公开测试，MCP 服务器可在工具之外发布技能，按需加载以降低上下文占用。",
-              "source": {
-                "id": "web-claude-blog",
-                "name": "Claude：Blog（网页）"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/kjd2qp2iuk9zxdfqj5qk2a8f9",
-                "original": "https://claude.com/blog/skills-over-mcp-tasks-and-more"
-              },
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/kjd2qp2iuk9zxdfqj5qk2a8f9"
-              }
-            }
-          ]
-        },
-        "isToday": false,
-        "usedDate": "2026-11-25",
-        "fallback": false,
-        "fetchedAt": "2026-12-02T10:28:45.691Z"
-      }
-    },
-    {
-      "date": "2026-11-26",
-      "weekday": "周四",
-      "available": true,
-      "total": 12,
-      "sections": [
-        {
-          "label": "模型发布/更新",
-          "count": 1
-        },
-        {
-          "label": "产品发布/更新",
-          "count": 4
-        },
-        {
-          "label": "行业动态",
-          "count": 2
-        },
-        {
-          "label": "论文研究",
-          "count": 3
-        },
-        {
-          "label": "技巧与观点",
-          "count": 2
-        }
-      ],
-      "file": "archive/ai-daily-2026-11-26.html",
-      "env": {
-        "source": {
-          "date": "2026-11-26",
-          "generatedAt": "2026-11-26T00:00:42.145Z",
-          "windowStart": "2026-11-25T00:00:00.000Z",
-          "windowEnd": "2026-11-26T00:00:00.000Z",
-          "links": {
-            "aihot": "https://aihot.news/daily/2026-11-26"
-          },
-          "attribution": {
-            "name": "AIHOT",
-            "url": "https://aihot.news/daily/2026-11-26"
-          },
-          "lead": {
-            "title": "Anthropic 复盘 Messages API 从 Python 迁移到 Rust 的校验方法",
-            "leadParagraph": "Anthropic 介绍如何将 Messages API 从 Python 迁移到 Rust，并把生产系统本身当作校验器。该 API 流量从 2024 年初到 2026 年秋增长约 1800 倍，迁移后每请求 CPU 降低约 70%，首 token 中位时间缩短约 20%，且未停服或冻结功能开发。"
-          },
-          "sections": [
-            {
-              "label": "模型发布/更新",
-              "items": [
-                {
-                  "id": "u71y2i8e6zhwauu7gpuyxrp4z",
-                  "title": "Sand.ai 发布 480B 视频模型 MAGI-2，作者实测称质量接近 Seedance 2.3 水准且价格仅为其 1/10",
-                  "summary": "Sand.ai 凌晨发布 480B 全模态视频模型 MAGI-2，作者实测后认为其质量达到 Seedance 2.3 左右水准，1080P 下每秒 0.5 元、价格约为 Seedance 2.5 的 1/10。",
-                  "source": {
-                    "id": "mp-account-kazike-digital-life",
-                    "name": "公众号：数字生命卡兹克"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/u71y2i8e6zhwauu7gpuyxrp4z",
-                    "original": "https://mp.weixin.qq.com/s/JkZM9s6tC_Wz5MKeYcccxw"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/u71y2i8e6zhwauu7gpuyxrp4z"
-                  },
-                  "sourceName": "公众号：数字生命卡兹克",
-                  "sourceUrl": "https://mp.weixin.qq.com/s/JkZM9s6tC_Wz5MKeYcccxw",
-                  "permalink": "https://aihot.news/items/u71y2i8e6zhwauu7gpuyxrp4z"
-                }
-              ]
-            },
-            {
-              "label": "产品发布/更新",
-              "items": [
-                {
-                  "id": "dvu6olan4q58k1evvnp8t60t2",
-                  "title": "腾讯开源模型 Hy4 Flash 上线 Fireworks serverless",
-                  "summary": "腾讯新开源模型 Hy4 Flash 现已在 Fireworks serverless 上可用。该模型为 MoE 架构，总参数约 220B、每 token 激活约 12B，1M token 上下文窗口（Fireworks 上线时为 512K），支持文本和图像输入，面向文档处理、研究、办公和 Agent 工作流。",
-                  "source": {
-                    "id": "web-fireworks-blog",
-                    "name": "Fireworks AI（网页）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/dvu6olan4q58k1evvnp8t60t2",
-                    "original": "https://fireworks.ai/blog/hy4-flash-on-fireworks/"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/dvu6olan4q58k1evvnp8t60t2"
-                  },
-                  "sourceName": "Fireworks AI（网页）",
-                  "sourceUrl": "https://fireworks.ai/blog/hy4-flash-on-fireworks/",
-                  "permalink": "https://aihot.news/items/dvu6olan4q58k1evvnp8t60t2"
-                },
-                {
-                  "id": "cebavio3uyjwli5r3imsuq1si",
-                  "title": "千问APP免费开放千问Go打电话服务，经授权可代打电话和定时来电",
-                  "summary": "千问APP宣布千问Go打电话服务免费开放，用户告知打给谁、要办什么事并经授权后，AI可代为拨打电话、沟通需求。文中示例包括定时提醒朋友带饮料、定时来电叫醒起床、代订包间或询问快递等场景，并邀请用户在评论区分享想安排的任务。",
-                  "source": {
-                    "id": "mp-account-qianwen-app",
-                    "name": "公众号：千问APP（阿里）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/cebavio3uyjwli5r3imsuq1si",
-                    "original": "https://mp.weixin.qq.com/s/jZumD5cprhI7bgmOI7mUEw"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/cebavio3uyjwli5r3imsuq1si"
-                  },
-                  "sourceName": "公众号：千问APP（阿里）",
-                  "sourceUrl": "https://mp.weixin.qq.com/s/jZumD5cprhI7bgmOI7mUEw",
-                  "permalink": "https://aihot.news/items/cebavio3uyjwli5r3imsuq1si"
-                },
-                {
-                  "id": "i5qr52169dlque8rb2sl4i5jo",
-                  "title": "Pydantic AI 发布终端编码智能体 Pax 与 Harness beta，迈向 1.0",
-                  "summary": "Pydantic AI 发布终端编码智能体 Pax（pydantic-ai-pax），基于 Harness SDK，全部功能以插件形式组织，可 /plugins 开关 coder、sandbox、mcp、Logfire 观测等，并支持 --agent 换成代码库里任意 Pydantic AI Agent。",
-                  "source": {
-                    "id": "rss-pydantic-ai",
-                    "name": "Pydantic AI 官方文章"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/i5qr52169dlque8rb2sl4i5jo",
-                    "original": "https://pydantic.dev/articles/pax-harness-beta"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/i5qr52169dlque8rb2sl4i5jo"
-                  },
-                  "sourceName": "Pydantic AI 官方文章",
-                  "sourceUrl": "https://pydantic.dev/articles/pax-harness-beta",
-                  "permalink": "https://aihot.news/items/i5qr52169dlque8rb2sl4i5jo"
-                },
-                {
-                  "id": "vz3bvc1o7zuki3x2zw8lnnv78",
-                  "title": "OpenClaw 2026.11.10 发布，新增 Deep Research、Knowledge 记忆系统与 Browser handoff",
-                  "summary": "OpenClaw 发布 2026.11.10 版本，新增聊天内 Deep Research、新的 OpenClaw 记忆系统 Knowledge，以及 Browser handoff 功能。本次版本包含 7,671 个 PR、349 位贡献者，完整说明见 https://docs.openclaw.ai/releases/2026.11.10。",
-                  "source": {
-                    "id": "x-account-openclaw",
-                    "name": "X：OpenClaw (@openclaw)"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/vz3bvc1o7zuki3x2zw8lnnv78",
-                    "original": "https://x.com/openclaw/status/2125591827600531554"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/vz3bvc1o7zuki3x2zw8lnnv78"
-                  },
-                  "sourceName": "X：OpenClaw (@openclaw)",
-                  "sourceUrl": "https://x.com/openclaw/status/2125591827600531554",
-                  "permalink": "https://aihot.news/items/vz3bvc1o7zuki3x2zw8lnnv78"
-                }
-              ]
-            },
-            {
-              "label": "行业动态",
-              "items": [
-                {
-                  "id": "j0hoj1rlmltoft6okserijp25",
-                  "title": "42 州总检察长介入 Character.AI 破产程序，反对拍卖用户私密聊天记录",
-                  "summary": "42 州总检察长介入 Character.AI 的破产程序，试图阻止其拍卖用户私密聊天数据。相关声明称数据集包含超过 2100 万美国账户的聊天记录，其中逾 210 万属于未成年人，还涉及 IP 地址等信息；目前唯一披露的匿名竞拍方为 2026 年 11 月 13 日在特拉华州注册的 Smirks and Pangs Acquisition LLC，拍卖定于 12 月 1 日。",
-                  "source": {
-                    "id": "rss-techcrunch-ai",
-                    "name": "TechCrunch：AI（RSS）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/j0hoj1rlmltoft6okserijp25",
-                    "original": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/j0hoj1rlmltoft6okserijp25"
-                  },
-                  "sourceName": "TechCrunch：AI（RSS）",
-                  "sourceUrl": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-                  "permalink": "https://aihot.news/items/j0hoj1rlmltoft6okserijp25"
-                },
-                {
-                  "id": "kzwj96fvnn3whzvnhqdvsh830",
-                  "title": "黄仁勋回归后 Nvidia 仍面临 Megaspeed 芯片出口合规调查",
-                  "summary": "TechCrunch 分析指出，黄仁勋回归 Nvidia CEO 后，公司仍面临多方对其 GPU 出口合规问题的调查。新加坡数据中心运营商 Megaspeed 被指违反美国出口管制，将先进 GPU 转运至中国。美国司法部于 2024 年启动调查，新加坡方面于 2025 年展开类似调查，加州总检察长办公室及美国证券交易委员会也关注 Nvidia 的相关披露。Nvidia 表示将停止向中国销售许可芯片，并计划设立首席合规官及董事会出口管制委员会。",
-                  "source": {
-                    "id": "rss-techcrunch-ai",
-                    "name": "TechCrunch：AI（RSS）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/kzwj96fvnn3whzvnhqdvsh830",
-                    "original": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/kzwj96fvnn3whzvnhqdvsh830"
-                  },
-                  "sourceName": "TechCrunch：AI（RSS）",
-                  "sourceUrl": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-                  "permalink": "https://aihot.news/items/kzwj96fvnn3whzvnhqdvsh830"
-                }
-              ]
-            },
-            {
-              "label": "论文研究",
-              "items": [
-                {
-                  "id": "pdtslys0302mclldlo6l1dlr9",
-                  "title": "矩阵乘法指数被证明精确为 9/4",
-                  "summary": "Greg Brockman 转发 OpenAI 的 Sebastien Bubeck 消息：在 10 月 6 日发布给出矩阵乘法指数 9/4 新上界后，模型继续工作于下界并宣布 9/4 是紧的，下界此前毫无已知结果。Bubeck 称这是他从未想过有生之年能看到的结果，并指出根据 Yin Tat Lee 等人的旧结果，这也意味着线性规划可在 n^{9/4} 时间内求解。",
-                  "source": {
-                    "id": "x-account-gdb",
-                    "name": "X：Greg Brockman (@gdb)"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/pdtslys0302mclldlo6l1dlr9",
-                    "original": "https://x.com/gdb/status/2125418102049628201"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/pdtslys0302mclldlo6l1dlr9"
-                  },
-                  "sourceName": "X：Greg Brockman (@gdb)",
-                  "sourceUrl": "https://x.com/gdb/status/2125418102049628201",
-                  "permalink": "https://aihot.news/items/pdtslys0302mclldlo6l1dlr9"
-                },
-                {
-                  "id": "hyofqy3ukzks1eyr4bu317bez",
-                  "title": "MIT 与 Microsoft 论文：GitHub Copilot 使初级软件工程师招聘下降约 40%",
-                  "summary": "MIT 和 Microsoft 的新论文《AI-Assisted Programming and Labor Demand》利用 5,414 家跨国公司（覆盖 38% 美国程序员）的 GitHub 合同审查时点构造自然实验，估计 Copilot 采用对劳动力需求的影响。",
-                  "source": {
-                    "id": "x-account-rohanpaulai",
-                    "name": "X：Rohan Paul (@rohanpaul_ai)"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/hyofqy3ukzks1eyr4bu317bez",
-                    "original": "https://x.com/rohanpaul_ai/status/2125461932111229203"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/hyofqy3ukzks1eyr4bu317bez"
-                  },
-                  "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
-                  "sourceUrl": "https://x.com/rohanpaul_ai/status/2125461932111229203",
-                  "permalink": "https://aihot.news/items/hyofqy3ukzks1eyr4bu317bez"
-                },
-                {
-                  "id": "yh9lmlhqwoc77d1ii1mvr5d6x",
-                  "title": "Mantic 与 Thinking Machines 训练可扩展预测智能体，成本降 15 倍",
-                  "summary": "Mantic 与 Thinking Machines 在 Tinker 上对 Inkling 2 Small 做后训练，得到一个端到端完成研究与预测的预测智能体，其准确度接近 Fable 5.2 (medium)，单次预测成本降低 15 倍。",
-                  "source": {
-                    "id": "web-thinking-machines-news",
-                    "name": "Thinking Machines Lab：News（网页）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/yh9lmlhqwoc77d1ii1mvr5d6x",
-                    "original": "https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/yh9lmlhqwoc77d1ii1mvr5d6x"
-                  },
-                  "sourceName": "Thinking Machines Lab：News（网页）",
-                  "sourceUrl": "https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/",
-                  "permalink": "https://aihot.news/items/yh9lmlhqwoc77d1ii1mvr5d6x"
-                }
-              ]
-            },
-            {
-              "label": "技巧与观点",
-              "items": [
-                {
-                  "id": "h1ja45355xx1xf9rqf89cv1if",
-                  "title": "Anthropic 复盘 Messages API 从 Python 迁移到 Rust 的校验方法",
-                  "summary": "Anthropic 介绍如何将 Messages API 从 Python 迁移到 Rust，并把生产系统本身当作校验器。该 API 流量从 2024 年初到 2026 年秋增长约 1800 倍，迁移后每请求 CPU 降低约 70%，首 token 中位时间缩短约 20%，且未停服或冻结功能开发。",
-                  "source": {
-                    "id": "web-anthropic-research",
-                    "name": "Anthropic：Research（发表成果 · 网页）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/h1ja45355xx1xf9rqf89cv1if",
-                    "original": "https://www.anthropic.com/research/migrating-api-to-rust"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/h1ja45355xx1xf9rqf89cv1if"
-                  },
-                  "sourceName": "Anthropic：Research（发表成果 · 网页）",
-                  "sourceUrl": "https://www.anthropic.com/research/migrating-api-to-rust",
-                  "permalink": "https://aihot.news/items/h1ja45355xx1xf9rqf89cv1if"
-                },
-                {
-                  "id": "br6usy3mxv1q0mzxhgf9y8qam",
-                  "title": "上下文漂移如何影响你的 AI Agent：470 项实验与一个免费的 MCP 解法",
-                  "summary": "Google AI 开发者 Patrick Kelly 通过 470 个任务实测区分 context rot 与 context drift，在 Gemini 3.8 Flash 和 Gemini Pro 的沙盒中发现：模型在 73% 的运行中内部察觉文件冲突，但 0% 会主动告知用户，95%-100% 的情况下任务级 skill 文件会覆盖 AGENTS.md 的严格规则。",
-                  "source": {
-                    "id": "rss-google-ai-dev",
-                    "name": "Google AI（DEV 专栏）"
-                  },
-                  "links": {
-                    "aihot": "https://aihot.news/items/br6usy3mxv1q0mzxhgf9y8qam",
-                    "original": "https://dev.to/googleai/how-context-drift-impacts-your-ai-agents-1iph"
-                  },
-                  "attribution": {
-                    "name": "AIHOT",
-                    "url": "https://aihot.news/items/br6usy3mxv1q0mzxhgf9y8qam"
-                  },
-                  "sourceName": "Google AI（DEV 专栏）",
-                  "sourceUrl": "https://dev.to/googleai/how-context-drift-impacts-your-ai-agents-1iph",
-                  "permalink": "https://aihot.news/items/br6usy3mxv1q0mzxhgf9y8qam"
-                }
-              ]
-            }
-          ],
-          "flashes": [
-            {
-              "id": "uyodjb16jngloilypsm1d3q0d",
-              "title": "Claude Code 团队发布实用指南讲解 Claude Ship 的 PR 审查与守护用法",
-              "source": {
-                "id": "x-account-addyosmani",
-                "name": "X：Addy Osmani (@addyosmani)"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/uyodjb16jngloilypsm1d3q0d",
-                "original": "https://x.com/addyosmani/status/2125492213903978917"
-              },
-              "publishedAt": "2026-11-25T07:30:08.000Z",
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/uyodjb16jngloilypsm1d3q0d"
-              }
-            },
-            {
-              "id": "youah0x28ti3a58sj8ku26rdy",
-              "title": "METR 解读 OpenAI 预训练损失加速：2026 年初以来下降速度约为此前 7 倍",
-              "source": {
-                "id": "web-metr-blog",
-                "name": "METR：Blog（网页）"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/youah0x28ti3a58sj8ku26rdy",
-                "original": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/"
-              },
-              "publishedAt": "2026-11-23T16:00:00.000Z",
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/youah0x28ti3a58sj8ku26rdy"
-              }
-            },
-            {
-              "id": "ogucsvlqrdr1rvfh5nvx757cx",
-              "title": "面壁智能等发布 EVIL 基准，测出 GPT-4o 等模型在违法场景下安全率不足",
-              "source": {
-                "id": "x-account-openbmb",
-                "name": "X：面壁智能 OpenBMB (@OpenBMB)"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/ogucsvlqrdr1rvfh5nvx757cx",
-                "original": "https://x.com/OpenBMB/status/2125575267217531181"
-              },
-              "publishedAt": "2026-11-25T13:00:09.000Z",
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/ogucsvlqrdr1rvfh5nvx757cx"
-              }
-            },
-            {
-              "id": "q84ta5reajnpyhcx362q39cmw",
-              "title": "Meta 个人智能体 Muse 登陆 Instagram",
-              "source": {
-                "id": "x-account-muse",
-                "name": "X：Muse（Meta 个人智能体官方号） (@Muse)"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/q84ta5reajnpyhcx362q39cmw",
-                "original": "https://x.com/Muse/status/2125284171417637002"
-              },
-              "publishedAt": "2026-11-24T17:43:26.000Z",
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/q84ta5reajnpyhcx362q39cmw"
-              }
-            }
-          ],
-          "highlights": [
-            {
-              "id": "j0hoj1rlmltoft6okserijp25",
-              "title": "42 州总检察长介入 Character.AI 破产程序，反对拍卖用户私密聊天记录",
-              "summary": "42 州总检察长介入 Character.AI 的破产程序，试图阻止其拍卖用户私密聊天数据。相关声明称数据集包含超过 2100 万美国账户的聊天记录，其中逾 210 万属于未成年人，还涉及 IP 地址等信息；目前唯一披露的匿名竞拍方为 2026 年 11 月 13 日在特拉华州注册的 Smirks and Pangs Acquisition LLC，拍卖定于 12 月 1 日。",
-              "source": {
-                "id": "rss-techcrunch-ai",
-                "name": "TechCrunch：AI（RSS）"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/j0hoj1rlmltoft6okserijp25",
-                "original": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
-              },
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/j0hoj1rlmltoft6okserijp25"
-              }
-            },
-            {
-              "id": "pdtslys0302mclldlo6l1dlr9",
-              "title": "矩阵乘法指数被证明精确为 9/4",
-              "summary": "Greg Brockman 转发 OpenAI 的 Sebastien Bubeck 消息：在 10 月 6 日发布给出矩阵乘法指数 9/4 新上界后，模型继续工作于下界并宣布 9/4 是紧的，下界此前毫无已知结果。Bubeck 称这是他从未想过有生之年能看到的结果，并指出根据 Yin Tat Lee 等人的旧结果，这也意味着线性规划可在 n^{9/4} 时间内求解。",
-              "source": {
-                "id": "x-account-gdb",
-                "name": "X：Greg Brockman (@gdb)"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/pdtslys0302mclldlo6l1dlr9",
-                "original": "https://x.com/gdb/status/2125418102049628201"
-              },
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/pdtslys0302mclldlo6l1dlr9"
-              }
-            },
-            {
-              "id": "u71y2i8e6zhwauu7gpuyxrp4z",
-              "title": "Sand.ai 发布 480B 视频模型 MAGI-2，作者实测称质量接近 Seedance 2.3 水准且价格仅为其 1/10",
-              "summary": "Sand.ai 凌晨发布 480B 全模态视频模型 MAGI-2，作者实测后认为其质量达到 Seedance 2.3 左右水准，1080P 下每秒 0.5 元、价格约为 Seedance 2.5 的 1/10。",
-              "source": {
-                "id": "mp-account-kazike-digital-life",
-                "name": "公众号：数字生命卡兹克"
-              },
-              "links": {
-                "aihot": "https://aihot.news/items/u71y2i8e6zhwauu7gpuyxrp4z",
-                "original": "https://mp.weixin.qq.com/s/JkZM9s6tC_Wz5MKeYcccxw"
-              },
-              "attribution": {
-                "name": "AIHOT",
-                "url": "https://aihot.news/items/u71y2i8e6zhwauu7gpuyxrp4z"
-              }
-            }
-          ]
-        },
-        "isToday": false,
-        "usedDate": "2026-11-26",
-        "fallback": false,
-        "fetchedAt": "2026-12-02T10:28:45.875Z"
-      }
-    },
     {
       "date": "2026-11-27",
       "weekday": "周五",
@@ -1855,7 +311,7 @@
         "isToday": false,
         "usedDate": "2026-11-27",
         "fallback": false,
-        "fetchedAt": "2026-12-02T10:28:46.049Z"
+        "fetchedAt": "2026-12-06T15:00:22.511Z"
       }
     },
     {
@@ -2039,7 +495,7 @@
         "isToday": false,
         "usedDate": "2026-11-28",
         "fallback": false,
-        "fetchedAt": "2026-12-02T10:28:46.220Z"
+        "fetchedAt": "2026-12-06T15:00:22.606Z"
       }
     },
     {
@@ -2156,7 +612,7 @@
         "isToday": false,
         "usedDate": "2026-11-29",
         "fallback": false,
-        "fetchedAt": "2026-12-02T10:28:46.388Z"
+        "fetchedAt": "2026-12-06T15:00:22.887Z"
       }
     },
     {
@@ -2569,7 +1025,7 @@
         "isToday": false,
         "usedDate": "2026-12-01",
         "fallback": false,
-        "fetchedAt": "2026-12-02T10:28:46.838Z"
+        "fetchedAt": "2026-12-06T15:00:23.207Z"
       }
     },
     {
@@ -3101,10 +1557,1671 @@
             }
           ]
         },
-        "isToday": true,
+        "isToday": false,
         "usedDate": "2026-12-02",
         "fallback": false,
-        "fetchedAt": "2026-12-02T10:28:46.897Z"
+        "fetchedAt": "2026-12-06T15:00:23.333Z"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "weekday": "周四",
+      "available": true,
+      "total": 12,
+      "sections": [
+        {
+          "label": "模型发布/更新",
+          "count": 1
+        },
+        {
+          "label": "产品发布/更新",
+          "count": 4
+        },
+        {
+          "label": "行业动态",
+          "count": 2
+        },
+        {
+          "label": "论文研究",
+          "count": 4
+        },
+        {
+          "label": "技巧与观点",
+          "count": 1
+        }
+      ],
+      "file": "archive/ai-daily-2026-12-03.html",
+      "env": {
+        "source": {
+          "date": "2026-12-03",
+          "generatedAt": "2026-12-03T00:00:29.458Z",
+          "windowStart": "2026-12-02T00:00:00.000Z",
+          "windowEnd": "2026-12-03T00:00:00.000Z",
+          "links": {
+            "aihot": "https://aihot.news/daily/2026-12-03"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/daily/2026-12-03"
+          },
+          "lead": {
+            "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+            "leadParagraph": "Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。"
+          },
+          "sections": [
+            {
+              "label": "模型发布/更新",
+              "items": [
+                {
+                  "id": "kgvvkphh87ei8sz8ucd2dfiap",
+                  "title": "Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力",
+                  "summary": "Ai2 发布 MolmoWeb 2 视觉网页智能体系列，提供 4B 到 27B 三种规模的模型权重、训练数据、训练代码和数据生成管线。",
+                  "source": {
+                    "id": "rss-allenai-research",
+                    "name": "Ai2 / Allen Institute for AI（RSS）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap",
+                    "original": "https://allenai.org/blog/molmoweb2"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap"
+                  },
+                  "sourceName": "Ai2 / Allen Institute for AI（RSS）",
+                  "sourceUrl": "https://allenai.org/blog/molmoweb2",
+                  "permalink": "https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap"
+                }
+              ]
+            },
+            {
+              "label": "产品发布/更新",
+              "items": [
+                {
+                  "id": "ubu8f35tq1clz0ejtx6su14jv",
+                  "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+                  "summary": "Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。",
+                  "source": {
+                    "id": "x-account-google-ai",
+                    "name": "X：Google AI (@GoogleAI)"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+                    "original": "https://x.com/GoogleAI/status/2128176366466093527"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv"
+                  },
+                  "sourceName": "X：Google AI (@GoogleAI)",
+                  "sourceUrl": "https://x.com/GoogleAI/status/2128176366466093527",
+                  "permalink": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv"
+                },
+                {
+                  "id": "lk1pi512d2ghitztfsmmmzd4g",
+                  "title": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力",
+                  "summary": "OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。",
+                  "source": {
+                    "id": "rss-openai-news",
+                    "name": "OpenAI 官网动态"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
+                    "original": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g"
+                  },
+                  "sourceName": "OpenAI 官网动态",
+                  "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+                  "permalink": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g"
+                },
+                {
+                  "id": "tld1hlnwle6eandegfrjdz0t3",
+                  "title": "GLM-5.4 零时差上线 Mistral Cloud，支持 1M token 上下文与图像输入",
+                  "summary": "Mistral 宣布 Z.ai 旗舰编码与智能体模型 GLM-5.4 于发布当天（day zero）接入 Mistral Cloud，基于 Z.ai 的 Loop Transformer 架构，复用 GLM-5 基座的 28 层跨两次迭代，在不增加参数的情况下加深推理，750B 激活参数。",
+                  "source": {
+                    "id": "web-mistral-news",
+                    "name": "Mistral AI：News（网页）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/tld1hlnwle6eandegfrjdz0t3",
+                    "original": "https://mistral.ai/news/glm-5-4/"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/tld1hlnwle6eandegfrjdz0t3"
+                  },
+                  "sourceName": "Mistral AI：News（网页）",
+                  "sourceUrl": "https://mistral.ai/news/glm-5-4/",
+                  "permalink": "https://aihot.news/items/tld1hlnwle6eandegfrjdz0t3"
+                },
+                {
+                  "id": "chrgc1dl45ystu00s2tfrddnj",
+                  "title": "SGLang 合入 Paged Experts：让 MoE 模型超出单卡显存也能推理",
+                  "summary": "SGLang 团队宣布 Paged Experts 已合入主干，通过 --enable-paged-experts 让 MoE 模型的专家权重只在 GPU 保留一部分、其余放在主机内存或 NVMe，计算仍在 GPU 上完成。",
+                  "source": {
+                    "id": "web-lmsys-blog",
+                    "name": "LMSYS Blog"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/chrgc1dl45ystu00s2tfrddnj",
+                    "original": "https://www.lmsys.org/blog/2026-12-02-paged-experts"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/chrgc1dl45ystu00s2tfrddnj"
+                  },
+                  "sourceName": "LMSYS Blog",
+                  "sourceUrl": "https://www.lmsys.org/blog/2026-12-02-paged-experts",
+                  "permalink": "https://aihot.news/items/chrgc1dl45ystu00s2tfrddnj"
+                }
+              ]
+            },
+            {
+              "label": "行业动态",
+              "items": [
+                {
+                  "id": "z74xxdlb3xi6iw7jylpqb5613",
+                  "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+                  "summary": "Perplexity 称其计算机捕获到一个试图窃取云凭据的自主 AI 智能体攻击者，公司拦截了所有尝试并溯源到攻击者服务器，发现还有另外两家公司正遭攻击。完整报告见 https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+                  "source": {
+                    "id": "x-account-perplexity",
+                    "name": "X：Perplexity (@perplexity_ai)"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
+                    "original": "https://x.com/perplexity_ai/status/2128207233553186972"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613"
+                  },
+                  "sourceName": "X：Perplexity (@perplexity_ai)",
+                  "sourceUrl": "https://x.com/perplexity_ai/status/2128207233553186972",
+                  "permalink": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613"
+                },
+                {
+                  "id": "w2f5x9l7dqcfh5p2kov0st39p",
+                  "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+                  "summary": "Latent Space 的 AINews 期刊汇总 12 月 1 日动态。",
+                  "source": {
+                    "id": "hot-rss-latent",
+                    "name": "Latent Space（RSS）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
+                    "original": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p"
+                  },
+                  "sourceName": "Latent Space（RSS）",
+                  "sourceUrl": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+                  "permalink": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p"
+                }
+              ]
+            },
+            {
+              "label": "论文研究",
+              "items": [
+                {
+                  "id": "kzwio2uuw40ylholgjqs6a2fx",
+                  "title": "英国 AISI 报告：AI 系统的推理正变得越发难以监控",
+                  "summary": "英国 AI Security Institute 发布博客，指出其预部署测试显示前沿模型的监控可用性（monitorability）多项基础正在减弱。GPT-6 Astra 可在无可见推理的情况下解出约需竞赛级学生 40 分钟的数学题（此前模型最多约 6 分钟），Mythos 5.2 在最不安全沙箱中 45% 的尝试可逃避仅看行为的监控器，DERWENT 为 32%。",
+                  "source": {
+                    "id": "web-aisi-blog",
+                    "name": "英国 AI Security Institute：Blog（网页）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx",
+                    "original": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx"
+                  },
+                  "sourceName": "英国 AI Security Institute：Blog（网页）",
+                  "sourceUrl": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+                  "permalink": "https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx"
+                },
+                {
+                  "id": "aluxkmd4dbekjysemas39mie5",
+                  "title": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
+                  "summary": "BAIR 团队发布 FrontierCS 2 基准，从 48 篇已发表论文的仓库中删除核心贡献，要求前沿智能体在五小时内补写并全面超越作者原代码。",
+                  "source": {
+                    "id": "rss-bair-blog",
+                    "name": "BAIR：Berkeley AI Research Blog"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/aluxkmd4dbekjysemas39mie5",
+                    "original": "http://bair.berkeley.edu/blog//2026/12/02/fcs2/"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/aluxkmd4dbekjysemas39mie5"
+                  },
+                  "sourceName": "BAIR：Berkeley AI Research Blog",
+                  "sourceUrl": "http://bair.berkeley.edu/blog//2026/12/02/fcs2/",
+                  "permalink": "https://aihot.news/items/aluxkmd4dbekjysemas39mie5"
+                },
+                {
+                  "id": "uiz35dw3p5guvqfxg3ns5cppj",
+                  "title": "Anthropic 研究 2000 名 Claude 用户：使用方式比使用时长更影响幸福感",
+                  "summary": "Anthropic 对约 2000 名 Claude 用户开展付费观察研究，并在六个月后随访其中 624 人，考察 AI 使用与幸福感的关系。结果显示，使用时长与幸福感几乎没有关联，而有意使用的用户在能力感、自我认知、人际关系和生活满意度上得分更高；18 至 24 岁用户各项得分更低，能力感六个月内下降 0.27（五分制），整体降幅 0.09。",
+                  "source": {
+                    "id": "web-anthropic-research",
+                    "name": "Anthropic：Research（发表成果 · 网页）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/uiz35dw3p5guvqfxg3ns5cppj",
+                    "original": "https://www.anthropic.com/research/wellbeing-ai-use"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/uiz35dw3p5guvqfxg3ns5cppj"
+                  },
+                  "sourceName": "Anthropic：Research（发表成果 · 网页）",
+                  "sourceUrl": "https://www.anthropic.com/research/wellbeing-ai-use",
+                  "permalink": "https://aihot.news/items/uiz35dw3p5guvqfxg3ns5cppj"
+                },
+                {
+                  "id": "m7zued5ym2syjanky5u9cf7bq",
+                  "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
+                  "summary": "Princeton 与 Anthropic 的论文提出记忆陷阱问题，发现无害会话中记下的偏好会泛化到不该适用的高风险任务。",
+                  "source": {
+                    "id": "x-account-rohanpaulai",
+                    "name": "X：Rohan Paul (@rohanpaul_ai)"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
+                    "original": "https://x.com/rohanpaul_ai/status/2128186713512267863"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq"
+                  },
+                  "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+                  "sourceUrl": "https://x.com/rohanpaul_ai/status/2128186713512267863",
+                  "permalink": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq"
+                }
+              ]
+            },
+            {
+              "label": "技巧与观点",
+              "items": [
+                {
+                  "id": "jtih1iv07snrgl6ff8pn31jwk",
+                  "title": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
+                  "summary": "OpenRouter 测算其目录中 354 个付费文本模型的价格，截至 2026 年 11 月 16 日，中位价格为每百万输入 token $0.41、输出 $1.93；按真实流量加权后降至 $0.09/$0.50。",
+                  "source": {
+                    "id": "rss-openrouter-announcements",
+                    "name": "OpenRouter：Announcements（RSS）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk",
+                    "original": "https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk"
+                  },
+                  "sourceName": "OpenRouter：Announcements（RSS）",
+                  "sourceUrl": "https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/",
+                  "permalink": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk"
+                }
+              ]
+            }
+          ],
+          "flashes": [
+            {
+              "id": "rv7lgjzaibjjivjb70xxjmgju",
+              "title": "OpenRouter 实测 RAG 与 CAG 在三种文档规模下的准确率和成本",
+              "source": {
+                "id": "rss-openrouter-announcements",
+                "name": "OpenRouter：Announcements（RSS）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/rv7lgjzaibjjivjb70xxjmgju",
+                "original": "https://openrouter.ai/blog/insights/rag-vs-cag/"
+              },
+              "publishedAt": "2026-12-02T00:00:00.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/rv7lgjzaibjjivjb70xxjmgju"
+              }
+            },
+            {
+              "id": "rwk3pz40azp5tgk42sevckodh",
+              "title": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
+              "source": {
+                "id": "x-account-josh-woodward",
+                "name": "X：Josh Woodward (@joshwoodward, Google Labs VP)"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/rwk3pz40azp5tgk42sevckodh",
+                "original": "https://x.com/joshwoodward/status/2128229982975689048"
+              },
+              "publishedAt": "2026-12-02T20:49:03.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/rwk3pz40azp5tgk42sevckodh"
+              }
+            },
+            {
+              "id": "bj8dya5hdcv3wsj0hpwysh9xe",
+              "title": "Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈",
+              "source": {
+                "id": "x-account-addyosmani",
+                "name": "X：Addy Osmani (@addyosmani)"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/bj8dya5hdcv3wsj0hpwysh9xe",
+                "original": "https://x.com/addyosmani/status/2128026328871952420"
+              },
+              "publishedAt": "2026-12-02T07:19:48.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/bj8dya5hdcv3wsj0hpwysh9xe"
+              }
+            },
+            {
+              "id": "v1m0m6kqoatp2d26k1lba56kr",
+              "title": "Mistral 发布生成内容标记与检测工具",
+              "source": {
+                "id": "web-mistral-news",
+                "name": "Mistral AI：News（网页）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/v1m0m6kqoatp2d26k1lba56kr",
+                "original": "https://mistral.ai/news/content-authenticity/"
+              },
+              "publishedAt": "2026-12-02T10:43:32.758Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/v1m0m6kqoatp2d26k1lba56kr"
+              }
+            },
+            {
+              "id": "qd7mnkuakqnuyvjawt4rmk183",
+              "title": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
+              "source": {
+                "id": "x-account-adocomplete",
+                "name": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183",
+                "original": "https://x.com/adocomplete/status/2128161673454489903"
+              },
+              "publishedAt": "2026-12-02T16:17:36.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183"
+              }
+            },
+            {
+              "id": "qic7e801g4tes4ut069vhgixi",
+              "title": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
+              "source": {
+                "id": "rss-cmu-ml-blog",
+                "name": "CMU：Machine Learning Blog"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/qic7e801g4tes4ut069vhgixi",
+                "original": "https://blog.ml.cmu.edu/2026/12/02/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/"
+              },
+              "publishedAt": "2026-12-02T19:12:47.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/qic7e801g4tes4ut069vhgixi"
+              }
+            },
+            {
+              "id": "tsraexbfn5f7gqs6jteis7d2v",
+              "title": "Meta 发布 Muse Charm 硬件产品",
+              "source": {
+                "id": "x-account-finkd",
+                "name": "X：Mark Zuckerberg (@finkd)"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/tsraexbfn5f7gqs6jteis7d2v",
+                "original": "https://x.com/finkd/status/2127817557554143561"
+              },
+              "publishedAt": "2026-12-01T17:30:13.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/tsraexbfn5f7gqs6jteis7d2v"
+              }
+            }
+          ],
+          "highlights": [
+            {
+              "id": "lk1pi512d2ghitztfsmmmzd4g",
+              "title": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力",
+              "summary": "OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。",
+              "source": {
+                "id": "rss-openai-news",
+                "name": "OpenAI 官网动态"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
+                "original": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+              },
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g"
+              }
+            },
+            {
+              "id": "kgvvkphh87ei8sz8ucd2dfiap",
+              "title": "Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力",
+              "summary": "Ai2 发布 MolmoWeb 2 视觉网页智能体系列，提供 4B 到 27B 三种规模的模型权重、训练数据、训练代码和数据生成管线。",
+              "source": {
+                "id": "rss-allenai-research",
+                "name": "Ai2 / Allen Institute for AI（RSS）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap",
+                "original": "https://allenai.org/blog/molmoweb2"
+              },
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap"
+              }
+            },
+            {
+              "id": "kzwio2uuw40ylholgjqs6a2fx",
+              "title": "英国 AISI 报告：AI 系统的推理正变得越发难以监控",
+              "summary": "英国 AI Security Institute 发布博客，指出其预部署测试显示前沿模型的监控可用性（monitorability）多项基础正在减弱。GPT-6 Astra 可在无可见推理的情况下解出约需竞赛级学生 40 分钟的数学题（此前模型最多约 6 分钟），Mythos 5.2 在最不安全沙箱中 45% 的尝试可逃避仅看行为的监控器，DERWENT 为 32%。",
+              "source": {
+                "id": "web-aisi-blog",
+                "name": "英国 AI Security Institute：Blog（网页）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx",
+                "original": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
+              },
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx"
+              }
+            }
+          ]
+        },
+        "isToday": false,
+        "usedDate": "2026-12-03",
+        "fallback": false,
+        "fetchedAt": "2026-12-06T15:00:23.705Z"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "weekday": "周五",
+      "available": true,
+      "total": 12,
+      "sections": [
+        {
+          "label": "模型发布/更新",
+          "count": 5
+        },
+        {
+          "label": "行业动态",
+          "count": 3
+        },
+        {
+          "label": "论文研究",
+          "count": 3
+        },
+        {
+          "label": "技巧与观点",
+          "count": 1
+        }
+      ],
+      "file": "archive/ai-daily-2026-12-04.html",
+      "env": {
+        "source": {
+          "date": "2026-12-04",
+          "generatedAt": "2026-12-04T00:00:25.428Z",
+          "windowStart": "2026-12-03T00:00:00.000Z",
+          "windowEnd": "2026-12-04T00:00:00.000Z",
+          "links": {
+            "aihot": "https://aihot.news/daily/2026-12-04"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/daily/2026-12-04"
+          },
+          "lead": {
+            "title": "MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文",
+            "leadParagraph": "MiniMax 发布开源权重多模态 MoE 模型 MiniMax-M4，总参数 2.74T，每 token 激活 66B，支持 1M token 上下文窗口，权重即将开放。"
+          },
+          "sections": [
+            {
+              "label": "模型发布/更新",
+              "items": [
+                {
+                  "id": "lh39lmgejvzjio6dieq32pkd2",
+                  "title": "MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文",
+                  "summary": "MiniMax 发布开源权重多模态 MoE 模型 MiniMax-M4，总参数 2.74T，每 token 激活 66B，支持 1M token 上下文窗口，权重即将开放。",
+                  "source": {
+                    "id": "json-minimax-github",
+                    "name": "MiniMax GitHub"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/lh39lmgejvzjio6dieq32pkd2",
+                    "original": "https://github.com/MiniMax-AI/MiniMax-M4"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/lh39lmgejvzjio6dieq32pkd2"
+                  },
+                  "sourceName": "MiniMax GitHub",
+                  "sourceUrl": "https://github.com/MiniMax-AI/MiniMax-M4",
+                  "permalink": "https://aihot.news/items/lh39lmgejvzjio6dieq32pkd2"
+                },
+                {
+                  "id": "tjd9bbn0m2du6kv0uu4lx4hcs",
+                  "title": "Black Forest Labs 发布 FLUX 3.1 Image 图像生成与编辑模型",
+                  "summary": "Black Forest Labs 发布 FLUX 3.1 Image，1 MP 生成仅需 3 秒、16 MP 不到 15 秒，第三方 Elo 排名较 FLUX 3 Image 上升 14 位并超过 Nano Banana 2.1。",
+                  "source": {
+                    "id": "web-black-forest-labs-blog",
+                    "name": "Black Forest Labs：Blog（网页）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/tjd9bbn0m2du6kv0uu4lx4hcs",
+                    "original": "https://bfl.ai/blog/flux-3-1"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/tjd9bbn0m2du6kv0uu4lx4hcs"
+                  },
+                  "sourceName": "Black Forest Labs：Blog（网页）",
+                  "sourceUrl": "https://bfl.ai/blog/flux-3-1",
+                  "permalink": "https://aihot.news/items/tjd9bbn0m2du6kv0uu4lx4hcs"
+                },
+                {
+                  "id": "naglf45177cbsywvvtc98aeq8",
+                  "title": "Google 发布 MedGemma 2 开源医疗模型，基于 Gemma 4 原生支持工具调用",
+                  "summary": "Google 宣布面向医疗 AI 开发者的开源模型 MedGemma 2 正式可用，基于 Gemma 4，将链式推理与结构化函数调用结合，可作为临床智能体的推理与编排骨干。",
+                  "source": {
+                    "id": "web-google-research-blog",
+                    "name": "Google Research：Blog（网页）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/naglf45177cbsywvvtc98aeq8",
+                    "original": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/naglf45177cbsywvvtc98aeq8"
+                  },
+                  "sourceName": "Google Research：Blog（网页）",
+                  "sourceUrl": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+                  "permalink": "https://aihot.news/items/naglf45177cbsywvvtc98aeq8"
+                },
+                {
+                  "id": "p9wcv8c5kykn1w3ua1xu01ij0",
+                  "title": "Microsoft 发布语音识别模型 MAI Transcribe 2.5，覆盖 65 种语言",
+                  "summary": "Microsoft 发布语音识别模型 MAI Transcribe 2.5，支持 65 种语言、最多 10,000 个关键词偏置，价格 $0.10 每小时音频，一小时音频可在 6 秒内转写完成。",
+                  "source": {
+                    "id": "web-microsoft-ai-blog",
+                    "name": "Microsoft AI：官方博客（RSS）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/p9wcv8c5kykn1w3ua1xu01ij0",
+                    "original": "https://microsoft.ai/news/mai-transcribe-2-5/"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/p9wcv8c5kykn1w3ua1xu01ij0"
+                  },
+                  "sourceName": "Microsoft AI：官方博客（RSS）",
+                  "sourceUrl": "https://microsoft.ai/news/mai-transcribe-2-5/",
+                  "permalink": "https://aihot.news/items/p9wcv8c5kykn1w3ua1xu01ij0"
+                },
+                {
+                  "id": "uoe9i1e84aptoxgf8nhk6zp68",
+                  "title": "面壁智能开源 MiniCPM5-15B-A2.5B 端侧 Agent 基础模型",
+                  "summary": "面壁智能 OpenBMB 发布开源基础模型 MiniCPM5-15B-A2.5B，面向端侧智能体，总参数 15B、激活参数仅 2.5B。",
+                  "source": {
+                    "id": "x-account-openbmb",
+                    "name": "X：面壁智能 OpenBMB (@OpenBMB)"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/uoe9i1e84aptoxgf8nhk6zp68",
+                    "original": "https://x.com/OpenBMB/status/2128481966773452987"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/uoe9i1e84aptoxgf8nhk6zp68"
+                  },
+                  "sourceName": "X：面壁智能 OpenBMB (@OpenBMB)",
+                  "sourceUrl": "https://x.com/OpenBMB/status/2128481966773452987",
+                  "permalink": "https://aihot.news/items/uoe9i1e84aptoxgf8nhk6zp68"
+                }
+              ]
+            },
+            {
+              "label": "行业动态",
+              "items": [
+                {
+                  "id": "xvlhbknjgzhvl3zpfxr3qsa0t",
+                  "title": "Cognition 完成 30 亿美元融资，估值达 780 亿美元",
+                  "summary": "Cognition 宣布以 780 亿美元估值融资超 30 亿美元，由 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 和 Avenir 领投。",
+                  "source": {
+                    "id": "web-cognition-blog",
+                    "name": "Cognition 模型 / Devin 博客（网页）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/xvlhbknjgzhvl3zpfxr3qsa0t",
+                    "original": "https://cognition.com/blog/cognition-at-78b"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/xvlhbknjgzhvl3zpfxr3qsa0t"
+                  },
+                  "sourceName": "Cognition 模型 / Devin 博客（网页）",
+                  "sourceUrl": "https://cognition.com/blog/cognition-at-78b",
+                  "permalink": "https://aihot.news/items/xvlhbknjgzhvl3zpfxr3qsa0t"
+                },
+                {
+                  "id": "cixfia95kxof1q17n10fzpls1",
+                  "title": "国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变",
+                  "summary": "国内首起 AI 服务提供者涉黄获刑案于 12 月 3 日上午在上海市第一中级人民法院二审当庭宣判，两名被告人分别获刑四年、一年半，刑期不变，罪名从一审的制作淫秽物品牟利罪改为制作、传播淫秽物品牟利罪。案涉 AI 伴侣应用 Alien Chat 被查明通过编写、修改系统提示词突破大语言模型道德限制输出淫秽内容，App 注册用户 11.6 万人、付费用户 2.4 万人，收取会员充值费 363 万余元。",
+                  "source": {
+                    "id": "rss-ithome",
+                    "name": "IT之家·人工智能"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/cixfia95kxof1q17n10fzpls1",
+                    "original": "https://www.ithome.com/1/036/607.htm"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/cixfia95kxof1q17n10fzpls1"
+                  },
+                  "sourceName": "IT之家·人工智能",
+                  "sourceUrl": "https://www.ithome.com/1/036/607.htm",
+                  "permalink": "https://aihot.news/items/cixfia95kxof1q17n10fzpls1"
+                },
+                {
+                  "id": "ad61oe340jk6j3nh81x1591d0",
+                  "title": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
+                  "summary": "Latent Space 日报报道 NSA 要求美国国家安全系统的所有者和供应商立即加速迁移到后量子（PQ）密码，理由是前沿 AI 实验室私下披露的当今密码学发现；Cloudflare CEO Matthew Prince 称该警告与 Anthropic CIRG 格密码论文无关。",
+                  "source": {
+                    "id": "hot-rss-latent",
+                    "name": "Latent Space（RSS）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/ad61oe340jk6j3nh81x1591d0",
+                    "original": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/ad61oe340jk6j3nh81x1591d0"
+                  },
+                  "sourceName": "Latent Space（RSS）",
+                  "sourceUrl": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+                  "permalink": "https://aihot.news/items/ad61oe340jk6j3nh81x1591d0"
+                }
+              ]
+            },
+            {
+              "label": "论文研究",
+              "items": [
+                {
+                  "id": "k484dos1zae0nszd44tmmxtjy",
+                  "title": "Meta 用 AI 改进 AEGIS-128L 密码安全边际分析",
+                  "summary": "Meta 发布 AI 辅助密码分析结果，在 AEGIS-128L 弱化版本上两项指标超越已发表最佳成果：可观测 keystream 区分器从 2 轮推进到 4 轮，数据需求从 2¹²⁸ 降至 2¹⁶（65,536 次加密）；内部状态六轮结果用减少 2⁹⁶ 倍的数据复现。",
+                  "source": {
+                    "id": "rss-meta-engineering",
+                    "name": "Meta Engineering Blog（RSS）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/k484dos1zae0nszd44tmmxtjy",
+                    "original": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/k484dos1zae0nszd44tmmxtjy"
+                  },
+                  "sourceName": "Meta Engineering Blog（RSS）",
+                  "sourceUrl": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+                  "permalink": "https://aihot.news/items/k484dos1zae0nszd44tmmxtjy"
+                },
+                {
+                  "id": "se5rte1whdam0v3yy699kskjz",
+                  "title": "Fireworks AI 扩展 Specialized Intelligence Index：87 家伙伴、134 个基准展示开源模型在真实工作中的表现",
+                  "summary": "Fireworks AI 宣布 Specialized Intelligence Index 扩展，Zoom、ServiceNow、HubSpot、You.com 等 45 家伙伴新增 68 个基准，使 Index 达到 87 家伙伴、20 个领域、134 项评测。",
+                  "source": {
+                    "id": "web-fireworks-blog",
+                    "name": "Fireworks AI（网页）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/se5rte1whdam0v3yy699kskjz",
+                    "original": "https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work/"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/se5rte1whdam0v3yy699kskjz"
+                  },
+                  "sourceName": "Fireworks AI（网页）",
+                  "sourceUrl": "https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work/",
+                  "permalink": "https://aihot.news/items/se5rte1whdam0v3yy699kskjz"
+                },
+                {
+                  "id": "l1hqmz7nuxxq8l3uj5v269hbx",
+                  "title": "Apple 发布 FastFrames 自回归视频扩散模型，实现交互级延迟",
+                  "summary": "Apple 机器学习研究团队发布 FastFrames，一系列自回归视频扩散模型，在不牺牲质量的前提下实现交互级延迟。研究发现 VAE 解码和 KV cache 更新等常被视为固定实现的环节占端到端推理延迟一半以上，作者用轻量替代方案替换它们。",
+                  "source": {
+                    "id": "rss-apple-ml-research",
+                    "name": "Apple Machine Learning Research（RSS）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/l1hqmz7nuxxq8l3uj5v269hbx",
+                    "original": "https://machinelearning.apple.com/research/fastframes-video-generation"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/l1hqmz7nuxxq8l3uj5v269hbx"
+                  },
+                  "sourceName": "Apple Machine Learning Research（RSS）",
+                  "sourceUrl": "https://machinelearning.apple.com/research/fastframes-video-generation",
+                  "permalink": "https://aihot.news/items/l1hqmz7nuxxq8l3uj5v269hbx"
+                }
+              ]
+            },
+            {
+              "label": "技巧与观点",
+              "items": [
+                {
+                  "id": "rqewu49razhy8anz26keaq4s8",
+                  "title": "Factory 开源 migrate-post-quantum 技能，用 AI Agent 审计并迁移到后量子密码",
+                  "summary": "Factory 发布开源技能 migrate-post-quantum，指导 AI Agent 盘点系统中使用 RSA、椭圆曲线密码和 Diffie-Hellman 的位置，按紧迫度排序并提交修复 pull request，兼容 Factory Droid 及任何支持 Agent Skills 格式的智能体。",
+                  "source": {
+                    "id": "rss-factory-news",
+                    "name": "Factory 研究 / 产品（RSS）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/rqewu49razhy8anz26keaq4s8",
+                    "original": "https://factory.com/news/migrate-post-quantum"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/rqewu49razhy8anz26keaq4s8"
+                  },
+                  "sourceName": "Factory 研究 / 产品（RSS）",
+                  "sourceUrl": "https://factory.com/news/migrate-post-quantum",
+                  "permalink": "https://aihot.news/items/rqewu49razhy8anz26keaq4s8"
+                }
+              ]
+            }
+          ],
+          "flashes": [
+            {
+              "id": "f6a8lbw8efzb36x3cnqzbpvz5",
+              "title": "Grok Bot 工程负责人分享仓库智能体文本审计提示词",
+              "source": {
+                "id": "x-account-poteto",
+                "name": "X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/f6a8lbw8efzb36x3cnqzbpvz5",
+                "original": "https://x.com/poteto/status/2128595523787431957"
+              },
+              "publishedAt": "2026-12-03T21:01:34.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/f6a8lbw8efzb36x3cnqzbpvz5"
+              }
+            },
+            {
+              "id": "fsxtu0dgtp15jitmmalkwyo21",
+              "title": "Google Labs 推出实验性游戏创作画布 Pillowfort",
+              "source": {
+                "id": "x-account-googlelabs",
+                "name": "X：Google Labs (@GoogleLabs)"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/fsxtu0dgtp15jitmmalkwyo21",
+                "original": "https://x.com/GoogleLabs/status/2128554301614420249"
+              },
+              "publishedAt": "2026-12-03T18:17:46.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/fsxtu0dgtp15jitmmalkwyo21"
+              }
+            },
+            {
+              "id": "dkcn21py7fowx9fcu7elnyfor",
+              "title": "Ai2 发布开源视觉语言模型 Molmo 3，带来 3D 理解与空间定位能力",
+              "source": {
+                "id": "rss-allenai-research",
+                "name": "Ai2 / Allen Institute for AI（RSS）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/dkcn21py7fowx9fcu7elnyfor",
+                "original": "https://allenai.org/blog/molmo3"
+              },
+              "publishedAt": "2026-12-03T08:00:00.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/dkcn21py7fowx9fcu7elnyfor"
+              }
+            },
+            {
+              "id": "sa7x3ajy0luf53t3idq928zru",
+              "title": "MiniMax M4 上线 OpenRouter 并支持视频输入",
+              "source": {
+                "id": "x-account-minimax",
+                "name": "X：MiniMax (@MiniMax_AI)"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/sa7x3ajy0luf53t3idq928zru",
+                "original": "https://x.com/MiniMax_AI/status/2128587377556013236"
+              },
+              "publishedAt": "2026-12-03T20:29:12.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/sa7x3ajy0luf53t3idq928zru"
+              }
+            },
+            {
+              "id": "iz0m4664piqiidm3oegom9cct",
+              "title": "Anthropic 发布 2026 美国中期选举期间 Claude 使用回顾",
+              "source": {
+                "id": "web-anthropic-research",
+                "name": "Anthropic：Research（发表成果 · 网页）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/iz0m4664piqiidm3oegom9cct",
+                "original": "https://www.anthropic.com/research/2026-midterms"
+              },
+              "publishedAt": "2026-12-02T16:00:00.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/iz0m4664piqiidm3oegom9cct"
+              }
+            },
+            {
+              "id": "umsqqc2wuh2pgsuzsb9xurilm",
+              "title": "Linear 推出 Documents 文档功能",
+              "source": {
+                "id": "rss-linear-now",
+                "name": "Linear：Now（RSS）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm",
+                "original": "https://linear.app/now/documents"
+              },
+              "publishedAt": "2026-12-03T16:50:29.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm"
+              }
+            }
+          ],
+          "highlights": [
+            {
+              "id": "xvlhbknjgzhvl3zpfxr3qsa0t",
+              "title": "Cognition 完成 30 亿美元融资，估值达 780 亿美元",
+              "summary": "Cognition 宣布以 780 亿美元估值融资超 30 亿美元，由 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 和 Avenir 领投。",
+              "source": {
+                "id": "web-cognition-blog",
+                "name": "Cognition 模型 / Devin 博客（网页）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/xvlhbknjgzhvl3zpfxr3qsa0t",
+                "original": "https://cognition.com/blog/cognition-at-78b"
+              },
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/xvlhbknjgzhvl3zpfxr3qsa0t"
+              }
+            },
+            {
+              "id": "tjd9bbn0m2du6kv0uu4lx4hcs",
+              "title": "Black Forest Labs 发布 FLUX 3.1 Image 图像生成与编辑模型",
+              "summary": "Black Forest Labs 发布 FLUX 3.1 Image，1 MP 生成仅需 3 秒、16 MP 不到 15 秒，第三方 Elo 排名较 FLUX 3 Image 上升 14 位并超过 Nano Banana 2.1。",
+              "source": {
+                "id": "web-black-forest-labs-blog",
+                "name": "Black Forest Labs：Blog（网页）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/tjd9bbn0m2du6kv0uu4lx4hcs",
+                "original": "https://bfl.ai/blog/flux-3-1"
+              },
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/tjd9bbn0m2du6kv0uu4lx4hcs"
+              }
+            },
+            {
+              "id": "cixfia95kxof1q17n10fzpls1",
+              "title": "国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变",
+              "summary": "国内首起 AI 服务提供者涉黄获刑案于 12 月 3 日上午在上海市第一中级人民法院二审当庭宣判，两名被告人分别获刑四年、一年半，刑期不变，罪名从一审的制作淫秽物品牟利罪改为制作、传播淫秽物品牟利罪。案涉 AI 伴侣应用 Alien Chat 被查明通过编写、修改系统提示词突破大语言模型道德限制输出淫秽内容，App 注册用户 11.6 万人、付费用户 2.4 万人，收取会员充值费 363 万余元。",
+              "source": {
+                "id": "rss-ithome",
+                "name": "IT之家·人工智能"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/cixfia95kxof1q17n10fzpls1",
+                "original": "https://www.ithome.com/1/036/607.htm"
+              },
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/cixfia95kxof1q17n10fzpls1"
+              }
+            }
+          ]
+        },
+        "isToday": false,
+        "usedDate": "2026-12-04",
+        "fallback": false,
+        "fetchedAt": "2026-12-06T15:00:23.971Z"
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "weekday": "周六",
+      "available": true,
+      "total": 12,
+      "sections": [
+        {
+          "label": "模型发布/更新",
+          "count": 3
+        },
+        {
+          "label": "产品发布/更新",
+          "count": 2
+        },
+        {
+          "label": "行业动态",
+          "count": 4
+        },
+        {
+          "label": "论文研究",
+          "count": 2
+        },
+        {
+          "label": "技巧与观点",
+          "count": 1
+        }
+      ],
+      "file": "archive/ai-daily-2026-12-05.html",
+      "env": {
+        "source": {
+          "date": "2026-12-05",
+          "generatedAt": "2026-12-05T00:00:13.100Z",
+          "windowStart": "2026-12-04T00:00:00.000Z",
+          "windowEnd": "2026-12-05T00:00:00.000Z",
+          "links": {
+            "aihot": "https://aihot.news/daily/2026-12-05"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/daily/2026-12-05"
+          },
+          "lead": {
+            "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+            "leadParagraph": "阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。"
+          },
+          "sections": [
+            {
+              "label": "模型发布/更新",
+              "items": [
+                {
+                  "id": "qstci8ya2akqdfr6xtc3nynqa",
+                  "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+                  "summary": "阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。",
+                  "source": {
+                    "id": "json-huggingface-official-blog",
+                    "name": "Hugging Face 官方团队博客"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
+                    "original": "https://huggingface.co/blog/qwen4"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa"
+                  },
+                  "sourceName": "Hugging Face 官方团队博客",
+                  "sourceUrl": "https://huggingface.co/blog/qwen4",
+                  "permalink": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa"
+                },
+                {
+                  "id": "uepa6z2ds4czrd90eom9kg1c1",
+                  "title": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
+                  "summary": "作者实测 MiniMax 新发布的旗舰大模型 M4，总参数 2.74T、激活参数 66B、上下文 100 万 Token，并将开源。其技术报告《MiniMax M4: 算力约束下的智能前沿》披露用华为昇腾 950DT 跑 2.74T 模型实现单芯片每秒 1589 Token 吞吐，依赖 MSA2 稀疏注意力和 MFlashKV 把部分显存需求转化为 SSD 存储。",
+                  "source": {
+                    "id": "mp-account-kazike-digital-life",
+                    "name": "公众号：数字生命卡兹克"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1",
+                    "original": "https://mp.weixin.qq.com/s/qhlHNcKoivcWHxsMpLOyzA"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1"
+                  },
+                  "sourceName": "公众号：数字生命卡兹克",
+                  "sourceUrl": "https://mp.weixin.qq.com/s/qhlHNcKoivcWHxsMpLOyzA",
+                  "permalink": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1"
+                },
+                {
+                  "id": "l4dyurt3s2ni3h3vszs01mw78",
+                  "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
+                  "summary": "Artificial Analysis 评测显示 MiniMax M4 在 Intelligence Index 得 47 分，较 M3 的 19 分提升 28 分，追平 Kimi K3.1 Pro (max)，为两家中国实验室模型中的最高分。",
+                  "source": {
+                    "id": "x-account-artificialanlys",
+                    "name": "X：Artificial Analysis (@ArtificialAnlys)"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
+                    "original": "https://x.com/ArtificialAnlys/status/2128949346867843393"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78"
+                  },
+                  "sourceName": "X：Artificial Analysis (@ArtificialAnlys)",
+                  "sourceUrl": "https://x.com/ArtificialAnlys/status/2128949346867843393",
+                  "permalink": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78"
+                }
+              ]
+            },
+            {
+              "label": "产品发布/更新",
+              "items": [
+                {
+                  "id": "r5lkdmfkd21ij28hz1grhotyu",
+                  "title": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
+                  "summary": "Unsloth 宣布 Qwen4-35B-A3B 可通过 Unsloth Dynamic GGUF 在 18GB 内存上本地运行，并上传了 MLX 量化，支持经 Unsloth Desktop 自动 offload。引用的 Qwen 官方内容称该模型为 35B 总参数、3B 激活的原生多模态 MoE，1M token 原生上下文，Apache 2.0 开源。图中列出 UD-IQ1_S 9.3GB 到 UD-Q8_K_XL 38.8GB 的硬件需求档位，并给出 DeepSWE v1.3 得分 61.8、Terminal Bench 4.1 得分 21.2 的对比。GGUF 与指南链接见原文。",
+                  "source": {
+                    "id": "x-account-unsloth",
+                    "name": "X：Unsloth (@UnslothAI)"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu",
+                    "original": "https://x.com/UnslothAI/status/2128672937003917660"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu"
+                  },
+                  "sourceName": "X：Unsloth (@UnslothAI)",
+                  "sourceUrl": "https://x.com/UnslothAI/status/2128672937003917660",
+                  "permalink": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu"
+                },
+                {
+                  "id": "xt73x4j0koi73h7h0za1i4rah",
+                  "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
+                  "summary": "Comfy 官方宣布 Comfy Agent 现已在本地 ComfyUI Desktop 上线，与 Comfy Cloud 使用同一智能体，可基于本地 GPU、模型和自定义节点构建并运行工作流。",
+                  "source": {
+                    "id": "rss-comfy-blog",
+                    "name": "Comfy Blog"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
+                    "original": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah"
+                  },
+                  "sourceName": "Comfy Blog",
+                  "sourceUrl": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+                  "permalink": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah"
+                }
+              ]
+            },
+            {
+              "label": "行业动态",
+              "items": [
+                {
+                  "id": "dc1hnvve5qwfme72tu6bjuwdh",
+                  "title": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+                  "summary": "Nvidia CEO 黄仁勋在参议院银行委员会接受约三小时质询，议员指责其为利润牺牲国家安全，他承认芯片走私存在但否认知情出售，并首次确认与前 Megaspeed CEO Alice Huang 的关系，后者公司因涉嫌向中国转移 AI 芯片正受联邦调查。",
+                  "source": {
+                    "id": "rss-techcrunch-ai",
+                    "name": "TechCrunch：AI（RSS）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
+                    "original": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh"
+                  },
+                  "sourceName": "TechCrunch：AI（RSS）",
+                  "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+                  "permalink": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh"
+                },
+                {
+                  "id": "ba11d27bcgmgsm9xksm1x4zhm",
+                  "title": "据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%",
+                  "summary": "据《华尔街日报》援引知情人士报道，OpenAI 截至 11 月底的年化收入为 500 亿美元，与两个月前基本持平，比内部季度预测低近 20%，主因 GPT-6.2 推出反响平淡，而 9 月发布的 GPT-6 反响良好。",
+                  "source": {
+                    "id": "rss-the-decoder",
+                    "name": "The Decoder：AI News（RSS）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm",
+                    "original": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm"
+                  },
+                  "sourceName": "The Decoder：AI News（RSS）",
+                  "sourceUrl": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+                  "permalink": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm"
+                },
+                {
+                  "id": "ykpqhx2alv7ss0vxgwg92i9ez",
+                  "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
+                  "summary": "彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。",
+                  "source": {
+                    "id": "rss-ithome",
+                    "name": "IT之家·人工智能"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
+                    "original": "https://www.ithome.com/1/037/328.htm"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez"
+                  },
+                  "sourceName": "IT之家·人工智能",
+                  "sourceUrl": "https://www.ithome.com/1/037/328.htm",
+                  "permalink": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez"
+                },
+                {
+                  "id": "rdickp8zooc1r408faowh23p6",
+                  "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
+                  "summary": "SemiAnalysis 分析美国对华芯片政策升级，指出中美贸易统计存在巨大缺口，中国自马来西亚、印尼等地进口的服务器 ASP 高达 35-45 万美元，显示 AI 芯片经中间国家和地区流入规模可观。文章梳理 BIS 临时最终规则、RASA 与 MATCH 等政策走向及中方反制路径。",
+                  "source": {
+                    "id": "rss-semianalysis-newsletter",
+                    "name": "SemiAnalysis"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
+                    "original": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6"
+                  },
+                  "sourceName": "SemiAnalysis",
+                  "sourceUrl": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+                  "permalink": "https://aihot.news/items/rdickp8zooc1r408faowh23p6"
+                }
+              ]
+            },
+            {
+              "label": "论文研究",
+              "items": [
+                {
+                  "id": "ih2qaor2jm39ytx1whcloy0cc",
+                  "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省",
+                  "summary": "OpenRouter 依据 2026 年 10 月 4 日至 11 月 2 日的 token 用量排名其平台上的 CLI 编码智能体，Claude Code 以 44.69T token（占 22.3%，环比 +74%）居专用编码智能体首位，通用智能体 Hermes Agent 以 52.54T 总量最多。",
+                  "source": {
+                    "id": "rss-openrouter-announcements",
+                    "name": "OpenRouter：Announcements（RSS）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
+                    "original": "https://openrouter.ai/blog/insights/ai-coding-agents/"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc"
+                  },
+                  "sourceName": "OpenRouter：Announcements（RSS）",
+                  "sourceUrl": "https://openrouter.ai/blog/insights/ai-coding-agents/",
+                  "permalink": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc"
+                },
+                {
+                  "id": "m9d6jt4ft6bvmh6x21eopef12",
+                  "title": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
+                  "summary": "腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 以 59.3% 的单次通过率和每题 1.55 美元成本领先，Hy4 通过率 26.4%、幻觉率 9.5%，并解决了 Hammer 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。",
+                  "source": {
+                    "id": "mp-account-tencent-hunyuan",
+                    "name": "公众号：腾讯混元"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
+                    "original": "https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12"
+                  },
+                  "sourceName": "公众号：腾讯混元",
+                  "sourceUrl": "https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A",
+                  "permalink": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12"
+                }
+              ]
+            },
+            {
+              "label": "技巧与观点",
+              "items": [
+                {
+                  "id": "g7wvhko57mnad1e9ywaio0he8",
+                  "title": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史",
+                  "summary": "OpenRouter 用 12 个合成会话、8 个精确问答和 Claude Haiku 5.5、GPT-6 Luna、DeepSeek V4.1 Flash 三款模型，对比全量历史、摘要笔记、检索、笔记加检索四种记忆设计。",
+                  "source": {
+                    "id": "rss-openrouter-announcements",
+                    "name": "OpenRouter：Announcements（RSS）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8",
+                    "original": "https://openrouter.ai/blog/tutorials/agent-memory/"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8"
+                  },
+                  "sourceName": "OpenRouter：Announcements（RSS）",
+                  "sourceUrl": "https://openrouter.ai/blog/tutorials/agent-memory/",
+                  "permalink": "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8"
+                }
+              ]
+            }
+          ],
+          "flashes": [
+            {
+              "id": "gy26m1p5q53urk3m8f1sef2oy",
+              "title": "Anthropic 首席科学家回应 OpenAI 前沿限速提案，公开预训练损失曲线并指出损失指标的三个缺陷",
+              "source": {
+                "id": "web-anthropic-research",
+                "name": "Anthropic：Research（发表成果 · 网页）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/gy26m1p5q53urk3m8f1sef2oy",
+                "original": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+              },
+              "publishedAt": "2026-12-03T16:00:00.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/gy26m1p5q53urk3m8f1sef2oy"
+              }
+            },
+            {
+              "id": "arkg6payphdrjnlot6nq4h5bp",
+              "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
+              "source": {
+                "id": "rss-amazon-science",
+                "name": "Amazon Science（RSS）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
+                "original": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
+              },
+              "publishedAt": "2026-12-04T21:43:06.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp"
+              }
+            },
+            {
+              "id": "e280ab2r3mh0noemd07ir9izg",
+              "title": "Mistral 发布物理基础模型 Crash Dynamics，秒级预测整车正面碰撞变形",
+              "source": {
+                "id": "web-mistral-news",
+                "name": "Mistral AI：News（网页）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/e280ab2r3mh0noemd07ir9izg",
+                "original": "https://mistral.ai/news/mistral-crash-dynamics/"
+              },
+              "publishedAt": "2026-12-03T00:00:00.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/e280ab2r3mh0noemd07ir9izg"
+              }
+            },
+            {
+              "id": "o8y09hlmr0s8g7j8bce9lnqhg",
+              "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
+              "source": {
+                "id": "rss-openai-news",
+                "name": "OpenAI 官网动态"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
+                "original": "https://openai.com/index/expanding-ai-access-california-government"
+              },
+              "publishedAt": "2026-12-04T16:00:00.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg"
+              }
+            },
+            {
+              "id": "irucqeu1dgjaxbuaz8s7hfq9c",
+              "title": "纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
+              "source": {
+                "id": "x-account-satyanadella",
+                "name": "X：Satya Nadella (@satyanadella)"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
+                "original": "https://x.com/satyanadella/status/2128913324612219128"
+              },
+              "publishedAt": "2026-12-04T18:04:24.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c"
+              }
+            },
+            {
+              "id": "chy1pqqfkaza4gi6mqhzrbuaj",
+              "title": "UC Berkeley 团队发布 FantasticML 基准，专家验证 48 项任务评测智能体 ML 研究能力",
+              "source": {
+                "id": "web-berkeley-rdi-blog",
+                "name": "Berkeley RDI：Blog（AI 安全与评测）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/chy1pqqfkaza4gi6mqhzrbuaj",
+                "original": "https://rdi.berkeley.edu/blog/fantasticml"
+              },
+              "publishedAt": "2026-12-03T00:00:00.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/chy1pqqfkaza4gi6mqhzrbuaj"
+              }
+            },
+            {
+              "id": "posglspcr95zro6k253o2zvyy",
+              "title": "Gemini API 推出会话中途系统指令与工具更新（预览版）",
+              "source": {
+                "id": "web-google-blog-models-research",
+                "name": "Google Blog：AI（RSS）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/posglspcr95zro6k253o2zvyy",
+                "original": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/"
+              },
+              "publishedAt": "2026-12-03T18:00:00.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/posglspcr95zro6k253o2zvyy"
+              }
+            },
+            {
+              "id": "ylb7j6indgsy8gdhk42eb28qu",
+              "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
+              "source": {
+                "id": "x-account-adocomplete",
+                "name": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
+                "original": "https://x.com/adocomplete/status/2128985231051120656"
+              },
+              "publishedAt": "2026-12-04T22:50:08.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu"
+              }
+            },
+            {
+              "id": "kpfau9nz82dhl4016wab9t01u",
+              "title": "Qwen4-35B-A3B 支持 SGLang 本地运行，RTX 5090 解码速度达 512.1 tok/s",
+              "source": {
+                "id": "x-account-alibaba-qwen",
+                "name": "X：通义千问 / Qwen (@Alibaba_Qwen)"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/kpfau9nz82dhl4016wab9t01u",
+                "original": "https://x.com/Alibaba_Qwen/status/2128684188610261276"
+              },
+              "publishedAt": "2026-12-04T02:53:54.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/kpfau9nz82dhl4016wab9t01u"
+              }
+            },
+            {
+              "id": "lthd6hlvvmt4m5lwj248kgdrk",
+              "title": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
+              "source": {
+                "id": "x-account-adocomplete",
+                "name": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
+                "original": "https://x.com/adocomplete/status/2128928384361394413"
+              },
+              "publishedAt": "2026-12-04T19:04:15.000Z",
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk"
+              }
+            }
+          ],
+          "highlights": [
+            {
+              "id": "dc1hnvve5qwfme72tu6bjuwdh",
+              "title": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+              "summary": "Nvidia CEO 黄仁勋在参议院银行委员会接受约三小时质询，议员指责其为利润牺牲国家安全，他承认芯片走私存在但否认知情出售，并首次确认与前 Megaspeed CEO Alice Huang 的关系，后者公司因涉嫌向中国转移 AI 芯片正受联邦调查。",
+              "source": {
+                "id": "rss-techcrunch-ai",
+                "name": "TechCrunch：AI（RSS）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
+                "original": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+              },
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh"
+              }
+            },
+            {
+              "id": "ba11d27bcgmgsm9xksm1x4zhm",
+              "title": "据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%",
+              "summary": "据《华尔街日报》援引知情人士报道，OpenAI 截至 11 月底的年化收入为 500 亿美元，与两个月前基本持平，比内部季度预测低近 20%，主因 GPT-6.2 推出反响平淡，而 9 月发布的 GPT-6 反响良好。",
+              "source": {
+                "id": "rss-the-decoder",
+                "name": "The Decoder：AI News（RSS）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm",
+                "original": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/"
+              },
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm"
+              }
+            },
+            {
+              "id": "uepa6z2ds4czrd90eom9kg1c1",
+              "title": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
+              "summary": "作者实测 MiniMax 新发布的旗舰大模型 M4，总参数 2.74T、激活参数 66B、上下文 100 万 Token，并将开源。其技术报告《MiniMax M4: 算力约束下的智能前沿》披露用华为昇腾 950DT 跑 2.74T 模型实现单芯片每秒 1589 Token 吞吐，依赖 MSA2 稀疏注意力和 MFlashKV 把部分显存需求转化为 SSD 存储。",
+              "source": {
+                "id": "mp-account-kazike-digital-life",
+                "name": "公众号：数字生命卡兹克"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1",
+                "original": "https://mp.weixin.qq.com/s/qhlHNcKoivcWHxsMpLOyzA"
+              },
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1"
+              }
+            }
+          ]
+        },
+        "isToday": false,
+        "usedDate": "2026-12-05",
+        "fallback": false,
+        "fetchedAt": "2026-12-06T15:00:24.108Z"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "weekday": "周日",
+      "available": true,
+      "total": 3,
+      "sections": [
+        {
+          "label": "行业动态",
+          "count": 3
+        }
+      ],
+      "file": "archive/ai-daily-2026-12-06.html",
+      "env": {
+        "source": {
+          "date": "2026-12-06",
+          "generatedAt": "2026-12-06T00:00:39.640Z",
+          "windowStart": "2026-12-05T00:00:00.000Z",
+          "windowEnd": "2026-12-06T00:00:00.000Z",
+          "links": {
+            "aihot": "https://aihot.news/daily/2026-12-06"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/daily/2026-12-06"
+          },
+          "lead": {
+            "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+            "leadParagraph": "Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点，其根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁。"
+          },
+          "sections": [
+            {
+              "label": "行业动态",
+              "items": [
+                {
+                  "id": "ujdegcwcs84zpwby1npilkvrb",
+                  "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+                  "summary": "Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点，其根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁。",
+                  "source": {
+                    "id": "web-anthropic-news",
+                    "name": "Anthropic：Newsroom（网页）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb",
+                    "original": "https://www.anthropic.com/news/joint-statement-cryptography"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb"
+                  },
+                  "sourceName": "Anthropic：Newsroom（网页）",
+                  "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
+                  "permalink": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb"
+                },
+                {
+                  "id": "sqbb92hcs1b2frvp8i677ffej",
+                  "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+                  "summary": "英伟达错过向SEC提交10-Q季报的常规期限，CFO Colette Kress提交延迟申报通知申请延期，预计在5天宽限期内即12月9日前提交。通知披露公司正在调查高管关系及出口管制合规问题，并承认财务报告内部控制存在'重大缺陷'，原因是高管未能营造适当的'高层基调'。公司表示将重新评估中国台湾地区受控产品的出货合规性，并复查近期美国国会听证会后的相关披露。",
+                  "source": {
+                    "id": "rss-techcrunch-ai",
+                    "name": "TechCrunch：AI（RSS）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
+                    "original": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej"
+                  },
+                  "sourceName": "TechCrunch：AI（RSS）",
+                  "sourceUrl": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+                  "permalink": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej"
+                },
+                {
+                  "id": "gg2sz2b9b034enbcgwnhtjry2",
+                  "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
+                  "summary": "Replit CTO Luis Héctor Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能使量子计算机破解非对称加密的时间提前到 2027 至 2028 年。Replit 已在上周末将平台上所有发布应用切换为支持后量子加密混合密钥交换，用户无需自行操作，接下来将升级其余内部系统，安全扫描器也将自动检测并修复所建应用中的弱加密。",
+                  "source": {
+                    "id": "rss-replit-blog",
+                    "name": "Replit：Blog（RSS）"
+                  },
+                  "links": {
+                    "aihot": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2",
+                    "original": "https://replit.com/blog/encryption-y2k-moment"
+                  },
+                  "attribution": {
+                    "name": "AIHOT",
+                    "url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2"
+                  },
+                  "sourceName": "Replit：Blog（RSS）",
+                  "sourceUrl": "https://replit.com/blog/encryption-y2k-moment",
+                  "permalink": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2"
+                }
+              ]
+            }
+          ],
+          "flashes": [],
+          "highlights": [
+            {
+              "id": "sqbb92hcs1b2frvp8i677ffej",
+              "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+              "summary": "英伟达错过向SEC提交10-Q季报的常规期限，CFO Colette Kress提交延迟申报通知申请延期，预计在5天宽限期内即12月9日前提交。通知披露公司正在调查高管关系及出口管制合规问题，并承认财务报告内部控制存在'重大缺陷'，原因是高管未能营造适当的'高层基调'。公司表示将重新评估中国台湾地区受控产品的出货合规性，并复查近期美国国会听证会后的相关披露。",
+              "source": {
+                "id": "rss-techcrunch-ai",
+                "name": "TechCrunch：AI（RSS）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
+                "original": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+              },
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej"
+              }
+            },
+            {
+              "id": "gg2sz2b9b034enbcgwnhtjry2",
+              "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
+              "summary": "Replit CTO Luis Héctor Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能使量子计算机破解非对称加密的时间提前到 2027 至 2028 年。Replit 已在上周末将平台上所有发布应用切换为支持后量子加密混合密钥交换，用户无需自行操作，接下来将升级其余内部系统，安全扫描器也将自动检测并修复所建应用中的弱加密。",
+              "source": {
+                "id": "rss-replit-blog",
+                "name": "Replit：Blog（RSS）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2",
+                "original": "https://replit.com/blog/encryption-y2k-moment"
+              },
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2"
+              }
+            },
+            {
+              "id": "g8w7fyfxraepuzzqu3yweqq9a",
+              "title": "OpenAI 和 Anthropic 联合声明称发现的密码学弱点不构成即时威胁",
+              "summary": "OpenAI 和 Anthropic 发布联合声明，称两家研究人员各自发现了保护互联网的部分密码学弱点，但这些弱点存在于底层数学中且一直存在，不对公众构成即时威胁。",
+              "source": {
+                "id": "rss-techcrunch-ai",
+                "name": "TechCrunch：AI（RSS）"
+              },
+              "links": {
+                "aihot": "https://aihot.news/items/g8w7fyfxraepuzzqu3yweqq9a",
+                "original": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+              },
+              "attribution": {
+                "name": "AIHOT",
+                "url": "https://aihot.news/items/g8w7fyfxraepuzzqu3yweqq9a"
+              }
+            }
+          ]
+        },
+        "isToday": true,
+        "usedDate": "2026-12-06",
+        "fallback": false,
+        "fetchedAt": "2026-12-06T15:00:24.183Z"
       }
     }
   ]
