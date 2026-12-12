@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI HOT 每日晨报</title>
+<style>
+  :root{
+    --bg:#eef2f9; --bg2:#f7f9fc; --panel:#ffffff; --panel2:#f8fafc;
+    --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; --line2:#eef2f7;
+    --shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px rgba(15,23,42,.06);
+    --shadow-hi:0 6px 18px rgba(15,23,42,.10),0 18px 48px rgba(15,23,42,.12);
+    --brand:#6366f1; --brand2:#0ea5e9;
+    --radius:18px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0b1020; --bg2:#0e1426; --panel:#141b30; --panel2:#101728;
+      --ink:#e6ecf7; --muted:#94a3b8; --line:#243049; --line2:#1c2438;
+      --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35);
+      --shadow-hi:0 8px 24px rgba(0,0,0,.45),0 20px 50px rgba(0,0,0,.5);
+      --brand:#818cf8; --brand2:#38bdf8;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);
+    color:var(--ink); font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1180px; margin:0 auto; padding:0 20px 64px}
+
+  /* Hero */
+  .hero{
+    position:relative; overflow:hidden; margin:22px 0 14px; padding:34px 32px 30px;
+    border-radius:26px; color:#fff;
+    background:
+      radial-gradient(1100px 320px at 12% -20%, rgba(99,102,241,.55), transparent 60%),
+      radial-gradient(900px 320px at 95% 0%, rgba(14,165,233,.45), transparent 55%),
+      linear-gradient(135deg,#4f46e5 0%,#0ea5e9 60%,#22d3ee 100%);
+    box-shadow:var(--shadow-hi);
+  }
+  .hero::after{content:"";position:absolute;inset:0;background:radial-gradient(600px 200px at 80% 120%,rgba(255,255,255,.18),transparent 60%);pointer-events:none}
+  .hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+  .brand{font-weight:700;letter-spacing:.5px;font-size:14px;opacity:.95;
+    display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(255,255,255,.10)}
+  .brand .dot{width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.25)}
+  .hero-date{font-size:14px;opacity:.95;font-weight:600}
+  .hero-title{margin:18px 0 6px;font-size:clamp(30px,5vw,46px);font-weight:800;letter-spacing:1px;line-height:1.1}
+  .hero-sub{margin:0;font-size:15px;opacity:.95}
+  .hero-sub strong{font-size:20px}
+  .hero-stats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:22px}
+  .stat{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:12px 10px;text-align:center;backdrop-filter:blur(6px)}
+  .stat-ico{font-size:20px;display:block;line-height:1}
+  .stat-num{display:block;font-size:26px;font-weight:800;margin:4px 0 2px}
+  .stat-lbl{display:block;font-size:11.5px;opacity:.92;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .hero-note{margin-top:18px;font-size:12.5px;opacity:.85;display:flex;gap:14px;flex-wrap:wrap}
+  .hero-note .pill{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:3px 10px}
+  .hero-note .warn{background:rgba(251,191,36,.22);border-color:rgba(251,191,36,.5);color:#fff}
+
+  /* Nav */
+  .nav{position:sticky;top:0;z-index:20;display:flex;gap:8px;flex-wrap:wrap;align-items:center;
+    margin:14px 0 22px;padding:10px;background:color-mix(in srgb,var(--panel) 86%,transparent);
+    border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);backdrop-filter:blur(10px)}
+  .nav a{display:inline-flex;align-items:center;gap:6px;padding:8px 13px;border-radius:11px;
+    color:var(--ink);text-decoration:none;font-size:13.5px;font-weight:600;border:1px solid transparent;transition:.18s}
+  .nav a:hover{background:var(--panel2);border-color:var(--line)}
+  .nav a b{font-variant-numeric:tabular-nums;background:var(--line2);border-radius:7px;padding:1px 7px;font-size:12px;color:var(--muted)}
+  .nav .nav-all{margin-left:auto;color:var(--brand)}
+  @media(max-width:640px){.nav .nav-all{margin-left:0}}
+
+  /* History bar */
+  .hist-toggle{display:inline-flex;align-items:center;gap:6px;margin:0 0 14px;padding:8px 14px;border-radius:11px;cursor:pointer;
+    border:1px solid var(--line);background:var(--panel);color:var(--ink);font-weight:700;font-size:13.5px;box-shadow:var(--shadow);transition:.18s}
+  .hist-toggle:hover{border-color:var(--brand);transform:translateY(-2px)}
+  .histbar{margin:0 0 22px;padding:14px;background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+  .hist-title{font-weight:800;font-size:13.5px;color:var(--muted);display:block;margin-bottom:10px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{display:inline-flex;align-items:center;gap:5px;padding:7px 12px;border-radius:10px;font-size:12.5px;font-weight:600;
+    text-decoration:none;cursor:pointer;border:1px solid var(--line);background:var(--panel2);color:var(--ink);transition:.16s;font-variant-numeric:tabular-nums}
+  .chip:hover{border-color:var(--brand);background:color-mix(in srgb,var(--brand) 8%,var(--panel2));transform:translateY(-1px)}
+  .chip-home{background:color-mix(in srgb,var(--brand) 12%,var(--panel));border-color:color-mix(in srgb,var(--brand) 30%,var(--line));color:var(--brand)}
+  .histbanner{margin:0 0 20px;padding:10px 16px;border-radius:12px;font-size:13px;font-weight:600;
+    background:color-mix(in srgb,#f59e0b 14%,var(--panel));border:1px solid color-mix(in srgb,#f59e0b 35%,var(--line));color:var(--ink)}
+  .histbanner b{color:#d97706}
+  @media(prefers-color-scheme:dark){.histbanner b{color:#fbbf24}}
+
+  /* Sections */
+  .sec{margin:30px 0}
+  .sec-head{display:flex;align-items:center;gap:12px;margin:0 0 16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+  .sec-ico{width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;border-radius:11px;font-size:19px;
+    background:color-mix(in srgb,var(--c) 16%,transparent);border:1px solid color-mix(in srgb,var(--c) 30%,transparent)}
+  .sec-head h2{margin:0;font-size:21px;font-weight:800;letter-spacing:.3px}
+  .sec-count{margin-left:auto;font-size:13px;font-weight:700;color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent);
+    border:1px solid color-mix(in srgb,var(--c) 28%,transparent);border-radius:999px;padding:3px 12px;font-variant-numeric:tabular-nums}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+  .card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px 20px 16px;box-shadow:var(--shadow);transition:transform .18s,box-shadow .18s,border-color .18s;overflow:hidden}
+  .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--c);opacity:.85}
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hi);border-color:color-mix(in srgb,var(--c) 45%,var(--line))}
+  .card-num{position:absolute;top:14px;right:16px;font-size:13px;font-weight:800;color:var(--c);
+    background:color-mix(in srgb,var(--c) 12%,transparent);border:1px solid color-mix(in srgb,var(--c) 26%,transparent);
+    border-radius:9px;min-width:30px;height:30px;display:grid;place-items:center;font-variant-numeric:tabular-nums}
+  .card-title{margin:0 38px 8px 0;font-size:16.5px;line-height:1.4;font-weight:700}
+  .card-title a{color:var(--ink);text-decoration:none}
+  .card-title a:hover{color:var(--c);text-decoration:underline;text-underline-offset:3px}
+  .card-sum{margin:0 0 14px;font-size:13.5px;color:var(--muted);line-height:1.65}
+  .card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px;border-top:1px solid var(--line2)}
+  .src{font-size:12px;color:var(--muted);display:inline-flex;align-items:center;gap:6px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .src .badge{background:var(--line2);border-radius:6px;padding:1px 7px;font-weight:600;color:var(--ink)}
+  .lnk{font-size:12.5px;font-weight:700;color:var(--c);text-decoration:none;white-space:nowrap;
+    display:inline-flex;align-items:center;gap:3px;padding:5px 10px;border-radius:9px;border:1px solid color-mix(in srgb,var(--c) 30%,transparent);background:color-mix(in srgb,var(--c) 8%,transparent)}
+  .lnk:hover{background:color-mix(in srgb,var(--c) 16%,transparent)}
+
+  .empty{background:var(--panel2);border:1px dashed var(--line);border-radius:14px;padding:22px;text-align:center;color:var(--muted);font-size:13.5px}
+
+  /* Footer */
+  footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:12.5px}
+  .refresh{display:inline-flex;align-items:center;gap:7px;cursor:pointer;border:1px solid var(--line);background:var(--panel);
+    color:var(--ink);font-weight:700;font-size:13px;padding:9px 15px;border-radius:11px;box-shadow:var(--shadow);transition:.18s}
+  .refresh:hover{transform:translateY(-2px);box-shadow:var(--shadow-hi);border-color:var(--brand)}
+  .refresh:disabled{opacity:.6;cursor:progress;transform:none}
+  .toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);opacity:0;
+    background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;font-size:13px;font-weight:600;
+    box-shadow:var(--shadow-hi);transition:.25s;pointer-events:none;z-index:50}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+  noscript{display:block;padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:14px;color:var(--muted)}
+  @media(max-width:680px){
+    .hero-stats{grid-template-columns:repeat(2,1fr)}
+    .hero{padding:26px 20px}
+    .wrap{padding:0 14px 48px}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero" id="hero"></header>
+    <nav class="nav" id="nav"></nav>
+    <button class="hist-toggle" id="histToggle" type="button">📅 历史日报</button>
+    <div class="histbar" id="histbar" hidden>
+      <span class="hist-title">选择日期查看历史日报（站内直接切换，无需跳走）</span>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="histbanner" id="histbanner" hidden></div>
+    <main id="content"></main>
+    <footer>
+      <span id="foot-meta"></span>
+      <button class="refresh" id="refreshBtn">⟳ 刷新数据</button>
+    </footer>
+  </div>
+  <div class="toast" id="toast"></div>
+
+  <script type="application/json" id="aihot-data">{"source":{"date":"2026-12-10","generatedAt":"2026-12-10T00:00:22.491Z","windowStart":"2026-12-09T00:00:00.000Z","windowEnd":"2026-12-10T00:00:00.000Z","links":{"aihot":"https://aihot.news/daily/2026-12-10"},"attribution":{"name":"AIHOT","url":"https://aihot.news/daily/2026-12-10"},"lead":{"title":"Google 宣布 Gemini agent for business 今日起全球推出","leadParagraph":"Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍：该工作通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，可在 Web、移动端、CLI、Google Workspace 等入口调用，将推出个人与团队两种形式的 minis，开始接入 Gmail、Docs、Sheets 等 Workspace 应用，支持 Gemini 4 Neon 并动态路由 Gemini 4 Argon 和 Gemini 4 Hydrogen，管理员可选用 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型下周起陆续开放，并配有管理控制台、微 VM 沙箱、Agent Gateway 与 Model Armor 等治理与安全机制。"},"sections":[{"label":"模型发布/更新","items":[{"id":"z0o1t3hzpysd8oz1g6moybqqi","title":"Midjourney 发布 V9 图像模型，新增 4K 放大、实时预览与 thinking mode","summary":"Midjourney 发布 V9 图像模型，主打更细腻、更细节的生成效果。新功能包括输入时的实时图像预览、4K 放大器、新的编辑模型、更好的排版文字，以及面向更长更复杂提示词的 thinking mode。","source":{"id":"x-account-midjourney","name":"X：Midjourney (@midjourney)"},"links":{"aihot":"https://aihot.news/items/z0o1t3hzpysd8oz1g6moybqqi","original":"https://x.com/midjourney/status/2130759354194518145"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/z0o1t3hzpysd8oz1g6moybqqi"},"sourceName":"X：Midjourney (@midjourney)","sourceUrl":"https://x.com/midjourney/status/2130759354194518145","permalink":"https://aihot.news/items/z0o1t3hzpysd8oz1g6moybqqi"},{"id":"wd9ocbtzpxyw2u651kk63jz5h","title":"Black Forest Labs 发布 FLUX 3.1 Video 参考图生视频模型","summary":"Black Forest Labs 发布 FLUX 3.1 Video，可在一次请求中组合图片、视频片段和音频生成带声音的视频，并保持角色与产品在镜头间的一致性。","source":{"id":"web-black-forest-labs-blog","name":"Black Forest Labs：Blog（网页）"},"links":{"aihot":"https://aihot.news/items/wd9ocbtzpxyw2u651kk63jz5h","original":"https://bfl.ai/blog/flux-3-1-video"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/wd9ocbtzpxyw2u651kk63jz5h"},"sourceName":"Black Forest Labs：Blog（网页）","sourceUrl":"https://bfl.ai/blog/flux-3-1-video","permalink":"https://aihot.news/items/wd9ocbtzpxyw2u651kk63jz5h"}]},{"label":"产品发布/更新","items":[{"id":"c7mjld28rsiewm5w08u7v9nss","title":"Google 宣布 Gemini agent for business 今日起全球推出","summary":"Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍：该工作通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，可在 Web、移动端、CLI、Google Workspace 等入口调用，将推出个人与团队两种形式的 minis，开始接入 Gmail、Docs、Sheets 等 Workspace 应用，支持 Gemini 4 Neon 并动态路由 Gemini 4 Argon 和 Gemini 4 Hydrogen，管理员可选用 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型下周起陆续开放，并配有管理控制台、微 VM 沙箱、Agent Gateway 与 Model Armor 等治理与安全机制。","source":{"id":"x-account-sundarpichai","name":"X：Sundar Pichai (@sundarpichai)"},"links":{"aihot":"https://aihot.news/items/c7mjld28rsiewm5w08u7v9nss","original":"https://x.com/sundarpichai/status/2130707563381694577"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/c7mjld28rsiewm5w08u7v9nss"},"sourceName":"X：Sundar Pichai (@sundarpichai)","sourceUrl":"https://x.com/sundarpichai/status/2130707563381694577","permalink":"https://aihot.news/items/c7mjld28rsiewm5w08u7v9nss"},{"id":"aquwm6g0rg4fresioh4gv7drt","title":"Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个","summary":"Cloudflare 开源新版 security-audit-skill，把审计编排从提示词改为代码 harness，无需专用安全模型即可运行。盲测 10 个自家已修复漏洞找到 7 个，每次全量审计成本约 $15 到 $100，同代码两次运行一致率约 90%，高于所测开源工具的约 50%。","source":{"id":"rss-cloudflare-blog","name":"Cloudflare AI 博客"},"links":{"aihot":"https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt","original":"https://blog.cloudflare.com/new-security-audit-skill/"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt"},"sourceName":"Cloudflare AI 博客","sourceUrl":"https://blog.cloudflare.com/new-security-audit-skill/","permalink":"https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt"},{"id":"jtlb30g27wqyt8d2ost34n8b6","title":"Google AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4","summary":"Google 推出试点，Google AI Ultra 订阅者可获独立月度额度，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中直接使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。","source":{"id":"web-google-blog-models-research","name":"Google Blog：AI（RSS）"},"links":{"aihot":"https://aihot.news/items/jtlb30g27wqyt8d2ost34n8b6","original":"https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/jtlb30g27wqyt8d2ost34n8b6"},"sourceName":"Google Blog：AI（RSS）","sourceUrl":"https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/","permalink":"https://aihot.news/items/jtlb30g27wqyt8d2ost34n8b6"},{"id":"gdnoddxozpfl9gbyuu0z9ynhq","title":"Claude 推出 Explore 页面，可查找并基于同事共享的 Artifacts 再创作","summary":"Anthropic 推出 Claude Explore 页面（beta），同事用 Claude 做的 artifact 可被其他人使用或通过 Make your own 生成私有副本再修改，无需写代码。","source":{"id":"web-claude-blog","name":"Claude：Blog（网页）"},"links":{"aihot":"https://aihot.news/items/gdnoddxozpfl9gbyuu0z9ynhq","original":"https://claude.com/blog/explore-artifacts"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/gdnoddxozpfl9gbyuu0z9ynhq"},"sourceName":"Claude：Blog（网页）","sourceUrl":"https://claude.com/blog/explore-artifacts","permalink":"https://aihot.news/items/gdnoddxozpfl9gbyuu0z9ynhq"}]},{"label":"行业动态","items":[{"id":"uyk1pbin8g7a067yosfrdovjb","title":"美国首次起诉英伟达芯片走私案，解封短信显示 Alice Huang 疑似充当中间人","summary":"美国司法部首次起诉三名男子，指控他们通过空壳公司和假服务器将约 25 亿美元的 Supermicro 服务器（含 Nvidia B200 和 H200 GPU）未经许可走私到中国，供 Megaspeed 等买家使用。解封短信显示，Alice Huang 疑似在交易中充当中间人，加快交付流程，但她未被列为被告。","source":{"id":"rss-arstechnica-ai","name":"Ars Technica：AI（RSS）"},"links":{"aihot":"https://aihot.news/items/uyk1pbin8g7a067yosfrdovjb","original":"https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/uyk1pbin8g7a067yosfrdovjb"},"sourceName":"Ars Technica：AI（RSS）","sourceUrl":"https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/","permalink":"https://aihot.news/items/uyk1pbin8g7a067yosfrdovjb"},{"id":"p0kc5raw1ywuj4e5has79rbld","title":"Vercel 发布 AI Gateway 2026 年度生产 AI 报告","summary":"Vercel 发布 AI Gateway Production Index 2026 年度报告，基于 2025 年 12 月至 2026 年 11 月付费团队流量数据复盘生产端 AI 使用格局。","source":{"id":"rss-vercel-ai-blog","name":"Vercel AI 动态"},"links":{"aihot":"https://aihot.news/items/p0kc5raw1ywuj4e5has79rbld","original":"https://vercel.com/blog/the-state-of-production-ai-in-2026"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/p0kc5raw1ywuj4e5has79rbld"},"sourceName":"Vercel AI 动态","sourceUrl":"https://vercel.com/blog/the-state-of-production-ai-in-2026","permalink":"https://aihot.news/items/p0kc5raw1ywuj4e5has79rbld"}]},{"label":"论文研究","items":[{"id":"tjukcpsv6j7yvmdeggqszfife","title":"OpenAI 发布 ChatGPT 与 Codex 单次查询水电消耗研究报告","summary":"OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告，估算 ChatGPT 和 Codex 单次查询的资源消耗。典型查询用电 0.33 瓦时，数据中心用水中位数 0.002 毫升；报告称是首个同时统计数据中心用水和发电用水的行业研究。数据覆盖其推理容量约四分之一，未含训练、API 流量等；3 至 7 月平均每查询用电下降 27%，数据中心用水下降 49%。","source":{"id":"rss-openai-news","name":"OpenAI 官网动态"},"links":{"aihot":"https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife","original":"https://openai.com/index/how-much-water-and-electricity-does-ai-use"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife"},"sourceName":"OpenAI 官网动态","sourceUrl":"https://openai.com/index/how-much-water-and-electricity-does-ai-use","permalink":"https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife"}]},{"label":"技巧与观点","items":[{"id":"m6ozhpzejnj1rywp6d5504wn6","title":"AI 加密恐慌解读：公钥密码学为何可能被 AI 攻破","summary":"Understanding AI 撰文解释近期 AI 与加密相关的风波：Anthropic 公布针对 ML-KEM 的理论攻击，NSA 随后建议加速向后量子密码过渡，Cloudflare CEO 称事情重大但不能透露细节。","source":{"id":"rss-understanding-ai","name":"Timothy B. Lee：Understanding AI（RSS）"},"links":{"aihot":"https://aihot.news/items/m6ozhpzejnj1rywp6d5504wn6","original":"https://www.understandingai.org/p/the-ai-encryption-scare-explained"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/m6ozhpzejnj1rywp6d5504wn6"},"sourceName":"Timothy B. Lee：Understanding AI（RSS）","sourceUrl":"https://www.understandingai.org/p/the-ai-encryption-scare-explained","permalink":"https://aihot.news/items/m6ozhpzejnj1rywp6d5504wn6"},{"id":"blpi5hbslnf3730uzue2zkhhi","title":"OpenRouter 实测 Claude Skills：按需加载如何在三个阶段节省 token","summary":"OpenRouter 用 20 个技能库在 Claude Sonnet 5.5、GPT-6 Luna 和 DeepSeek V4.1 Flash 上测试 Claude Skills 的按需加载机制，180 次运行中按需加载比把全部技能放进 system prompt 减少 91% 到 94% 输入 token。","source":{"id":"rss-openrouter-announcements","name":"OpenRouter：Announcements（RSS）"},"links":{"aihot":"https://aihot.news/items/blpi5hbslnf3730uzue2zkhhi","original":"https://openrouter.ai/blog/insights/what-are-claude-skills/"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/blpi5hbslnf3730uzue2zkhhi"},"sourceName":"OpenRouter：Announcements（RSS）","sourceUrl":"https://openrouter.ai/blog/insights/what-are-claude-skills/","permalink":"https://aihot.news/items/blpi5hbslnf3730uzue2zkhhi"},{"id":"e0zurws4sf0o9uwg8jvhn3e4w","title":"OpenAI 复盘与 Mazda 用 Astra 优化汽车空气动力学与碰撞结构设计","summary":"OpenAI 介绍与 Mazda 合作中如何用 Astra 智能体做汽车工程设计。在碰撞吸能盒设计中，Astra 经数十次迭代将吸能提升近一倍且重量更轻；在前脸上部面板优化中约 24 小时测试数十个设计，局部压力损失降低 12.8%。","source":{"id":"rss-openai-news","name":"OpenAI 官网动态"},"links":{"aihot":"https://aihot.news/items/e0zurws4sf0o9uwg8jvhn3e4w","original":"https://openai.com/index/mazda-openai-automotive-design-astra"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/e0zurws4sf0o9uwg8jvhn3e4w"},"sourceName":"OpenAI 官网动态","sourceUrl":"https://openai.com/index/mazda-openai-automotive-design-astra","permalink":"https://aihot.news/items/e0zurws4sf0o9uwg8jvhn3e4w"}]}],"flashes":[{"id":"ynpl04b0gleuga71kwpn9m7ws","title":"实测Nano Banana 3：长板极长的偏科生图模型","source":{"id":"mp-account-kazike-digital-life","name":"公众号：数字生命卡兹克"},"links":{"aihot":"https://aihot.news/items/ynpl04b0gleuga71kwpn9m7ws","original":"https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw"},"publishedAt":"2026-12-09T00:04:49.000Z","attribution":{"name":"AIHOT","url":"https://aihot.news/items/ynpl04b0gleuga71kwpn9m7ws"}},{"id":"p3u8aj0dbbidk6ou4ciu9idn5","title":"生数科技开源实时视频模型 Vidu S3，支持 1080p 实时输出","source":{"id":"mp-account-shengshu","name":"公众号：生数科技（Vidu·视频）"},"links":{"aihot":"https://aihot.news/items/p3u8aj0dbbidk6ou4ciu9idn5","original":"https://mp.weixin.qq.com/s/36uhR0lpmpga7WYYuMPdbA"},"publishedAt":"2026-12-08T04:51:36.000Z","attribution":{"name":"AIHOT","url":"https://aihot.news/items/p3u8aj0dbbidk6ou4ciu9idn5"}},{"id":"a0g3rn6k8njiypnz4j14uiq2q","title":"ChatGPT 介绍通过 dot 的邮箱地址在邮件中直接调用协助","source":{"id":"x-account-chatgpt-app","name":"X：ChatGPT (@ChatGPT)"},"links":{"aihot":"https://aihot.news/items/a0g3rn6k8njiypnz4j14uiq2q","original":"https://x.com/ChatGPT/status/2130424190591533396"},"publishedAt":"2026-12-08T22:08:03.000Z","attribution":{"name":"AIHOT","url":"https://aihot.news/items/a0g3rn6k8njiypnz4j14uiq2q"}},{"id":"ijluej81b5fb34yqhlncysagp","title":"昆仑万维发布全音频一体化模型 SkyAudio 并开源 SkyAudio-EditBench","source":{"id":"mp-account-kunlun","name":"公众号：昆仑万维（天工）"},"links":{"aihot":"https://aihot.news/items/ijluej81b5fb34yqhlncysagp","original":"https://mp.weixin.qq.com/s/bh9CKSSa1KHvGOQ39b1uug"},"publishedAt":"2026-12-09T01:46:54.000Z","attribution":{"name":"AIHOT","url":"https://aihot.news/items/ijluej81b5fb34yqhlncysagp"}},{"id":"iu6xs5lchoj9z7l86dl0qv0sv","title":"Anthropic 研究多智能体系统的政治经济学治理：五类集体失败与制度性修复实验","source":{"id":"web-anthropic-research","name":"Anthropic：Research（发表成果 · 网页）"},"links":{"aihot":"https://aihot.news/items/iu6xs5lchoj9z7l86dl0qv0sv","original":"https://www.anthropic.com/research/multi-agent-governance"},"publishedAt":"2026-12-08T16:00:00.000Z","attribution":{"name":"AIHOT","url":"https://aihot.news/items/iu6xs5lchoj9z7l86dl0qv0sv"}},{"id":"xby3odad3k5le4uzkpcrow3ve","title":"MIT CSAIL 开发可从睡眠呼吸检测抗抑郁药使用的 AI 模型","source":{"id":"hot-rss-mit","name":"MIT News（RSS）"},"links":{"aihot":"https://aihot.news/items/xby3odad3k5le4uzkpcrow3ve","original":"https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209"},"publishedAt":"2026-12-09T16:25:00.000Z","attribution":{"name":"AIHOT","url":"https://aihot.news/items/xby3odad3k5le4uzkpcrow3ve"}},{"id":"yguvvu6jwme5dffumdqk84se8","title":"面壁智能 MiniCPM5-15B-A2.5B 以 123 分获 CMO 2026 金牌，分享端侧高阶推理实践","source":{"id":"mp-account-mianbi","name":"公众号：面壁智能（MiniCPM）"},"links":{"aihot":"https://aihot.news/items/yguvvu6jwme5dffumdqk84se8","original":"https://mp.weixin.qq.com/s/rIGmwMCyaZc5GLcfFw7J0g"},"publishedAt":"2026-12-09T00:30:00.000Z","attribution":{"name":"AIHOT","url":"https://aihot.news/items/yguvvu6jwme5dffumdqk84se8"}},{"id":"vdkrlobamygefwk8d1dlm00to","title":"Google Quantum AI 与 MIT 达成首个现场部署商用量子计算机协议","source":{"id":"web-google-blog-models-research","name":"Google Blog：AI（RSS）"},"links":{"aihot":"https://aihot.news/items/vdkrlobamygefwk8d1dlm00to","original":"https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/"},"publishedAt":"2026-12-09T11:30:00.000Z","attribution":{"name":"AIHOT","url":"https://aihot.news/items/vdkrlobamygefwk8d1dlm00to"}},{"id":"bowfguwxcjfa0fi8p8gtyk86x","title":"Perplexity 支持在一个 Project 中添加多个 Teammates 协作","source":{"id":"x-account-perplexity","name":"X：Perplexity (@perplexity_ai)"},"links":{"aihot":"https://aihot.news/items/bowfguwxcjfa0fi8p8gtyk86x","original":"https://x.com/perplexity_ai/status/2130710815858950333"},"publishedAt":"2026-12-09T17:06:59.000Z","attribution":{"name":"AIHOT","url":"https://aihot.news/items/bowfguwxcjfa0fi8p8gtyk86x"}},{"id":"qf1vwm42jn6ddk1dapxse6p9q","title":"Transluce 参与 EU AI Office 联盟发布 AI 模型有害操纵风险评估报告","source":{"id":"web-transluce-news","name":"Transluce（网页）"},"links":{"aihot":"https://aihot.news/items/qf1vwm42jn6ddk1dapxse6p9q","original":"https://transluce.org/eu-ai-office-harmful-manipulation"},"publishedAt":"2026-12-08T16:00:00.000Z","attribution":{"name":"AIHOT","url":"https://aihot.news/items/qf1vwm42jn6ddk1dapxse6p9q"}}],"highlights":[{"id":"uyk1pbin8g7a067yosfrdovjb","title":"美国首次起诉英伟达芯片走私案，解封短信显示 Alice Huang 疑似充当中间人","summary":"美国司法部首次起诉三名男子，指控他们通过空壳公司和假服务器将约 25 亿美元的 Supermicro 服务器（含 Nvidia B200 和 H200 GPU）未经许可走私到中国，供 Megaspeed 等买家使用。解封短信显示，Alice Huang 疑似在交易中充当中间人，加快交付流程，但她未被列为被告。","source":{"id":"rss-arstechnica-ai","name":"Ars Technica：AI（RSS）"},"links":{"aihot":"https://aihot.news/items/uyk1pbin8g7a067yosfrdovjb","original":"https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/uyk1pbin8g7a067yosfrdovjb"}},{"id":"tjukcpsv6j7yvmdeggqszfife","title":"OpenAI 发布 ChatGPT 与 Codex 单次查询水电消耗研究报告","summary":"OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告，估算 ChatGPT 和 Codex 单次查询的资源消耗。典型查询用电 0.33 瓦时，数据中心用水中位数 0.002 毫升；报告称是首个同时统计数据中心用水和发电用水的行业研究。数据覆盖其推理容量约四分之一，未含训练、API 流量等；3 至 7 月平均每查询用电下降 27%，数据中心用水下降 49%。","source":{"id":"rss-openai-news","name":"OpenAI 官网动态"},"links":{"aihot":"https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife","original":"https://openai.com/index/how-much-water-and-electricity-does-ai-use"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife"}},{"id":"aquwm6g0rg4fresioh4gv7drt","title":"Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个","summary":"Cloudflare 开源新版 security-audit-skill，把审计编排从提示词改为代码 harness，无需专用安全模型即可运行。盲测 10 个自家已修复漏洞找到 7 个，每次全量审计成本约 $15 到 $100，同代码两次运行一致率约 90%，高于所测开源工具的约 50%。","source":{"id":"rss-cloudflare-blog","name":"Cloudflare AI 博客"},"links":{"aihot":"https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt","original":"https://blog.cloudflare.com/new-security-audit-skill/"},"attribution":{"name":"AIHOT","url":"https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt"}}]},"isToday":false,"usedDate":"2026-12-10","fallback":false,"fetchedAt":"2026-12-12T07:18:51.838Z"}</script>
+  <script type="application/json" id="hist-index">[{"date":"2026-12-03","weekday":"周四","total":12,"file":"archive/ai-daily-2026-12-03.html"},{"date":"2026-12-04","weekday":"周五","total":12,"file":"archive/ai-daily-2026-12-04.html"},{"date":"2026-12-05","weekday":"周六","total":12,"file":"archive/ai-daily-2026-12-05.html"},{"date":"2026-12-06","weekday":"周日","total":3,"file":"archive/ai-daily-2026-12-06.html"},{"date":"2026-12-07","weekday":"周一","total":7,"file":"archive/ai-daily-2026-12-07.html"},{"date":"2026-12-08","weekday":"周二","total":12,"file":"archive/ai-daily-2026-12-08.html"},{"date":"2026-12-09","weekday":"周三","total":12,"file":"archive/ai-daily-2026-12-09.html"},{"date":"2026-12-10","weekday":"周四","total":12,"file":"archive/ai-daily-2026-12-10.html"},{"date":"2026-12-11","weekday":"周五","total":12,"file":"archive/ai-daily-2026-12-11.html"},{"date":"2026-12-12","weekday":"周六","total":12,"file":"archive/ai-daily-2026-12-12.html"}]</script>
+  <script>
+  (function(){
+    "use strict";
+    var CANON=[
+      {key:"ai-models",  label:"模型发布/更新", icon:"🚀", color:"#6366f1"},
+      {key:"ai-products",label:"产品发布/更新", icon:"🧰", color:"#0ea5e9"},
+      {key:"industry",   label:"行业动态",     icon:"🌐", color:"#10b981"},
+      {key:"paper",      label:"论文研究",     icon:"📄", color:"#f59e0b"},
+      {key:"tip",        label:"技巧与观点",   icon:"💡", color:"#ec4899"}
+    ];
+    var LABEL2KEY={"模型发布/更新":"ai-models","产品发布/更新":"ai-products","行业动态":"industry","论文研究":"paper","技巧与观点":"tip"};
+    var WEEK=["星期日","星期一","星期二","星期三","星期四","星期五","星期六"];
+
+    function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+    function fmtDate(str){if(!str)return"";var p=String(str).split("-");if(p.length<3)return str;return (+p[0])+"年"+(+p[1])+"月"+(+p[2])+"日";}
+    function weekday(str){var p=String(str).split("-").map(Number);if(p.length<3)return"";return WEEK[new Date(p[0],p[1]-1,p[2]).getDay()];}
+
+    function normalize(env){
+      var d=env.source||{};
+      var byLabel={};(d.sections||[]).forEach(function(s){if(s&&s.label)byLabel[s.label]=s;});
+      var secs=CANON.map(function(c){
+        var s=byLabel[c.label];
+        var items=(s&&Array.isArray(s.items))?s.items:[];
+        return {key:c.key,label:c.label,icon:c.icon,color:c.color,items:items.slice()};
+      });
+      (d.sections||[]).forEach(function(s){if(s&&s.label&&!LABEL2KEY[s.label]){secs.push({key:"extra-"+secs.length,label:s.label,icon:"📰",color:"#64748b",items:(s.items||[]).slice()});}});
+      var n=0;secs.forEach(function(sec){sec.items.forEach(function(it){it._n=++n;});});
+      return {secs:secs,total:n,raw:d,env:env};
+    }
+
+    function renderHero(m){
+      var d=m.raw, env=m.env;
+      var dateStr=env.usedDate||d.date||"";
+      var stats=m.secs.map(function(s){
+        return '<div class="stat" style="--c:'+s.color+'">'
+          +'<span class="stat-ico">'+s.icon+'</span>'
+          +'<span class="stat-num">'+s.items.length+'</span>'
+          +'<span class="stat-lbl">'+esc(s.label)+'</span></div>';
+      }).join("");
+      var note='<span class="pill">数据日期：'+esc(dateStr)+(weekday(dateStr)?' '+weekday(dateStr):'')+'</span>';
+      if(d.windowStart&&d.windowEnd){note+='<span class="pill">窗口：'+esc(d.windowStart.slice(0,10))+' → '+esc(d.windowEnd.slice(0,10))+'</span>';}
+      if(d.generatedAt){note+='<span class="pill">生成于 '+esc(d.generatedAt.replace('T',' ').slice(0,16))+' UTC</span>';}
+      if(env.fallback){note+='<span class="warn">⚠ 当日日报尚未生成，已回退至最近一期（'+esc(dateStr)+'）</span>';}
+      return '<div class="hero-top">'
+        +'<span class="brand"><span class="dot"></span>AI HOT · 每日晨报</span>'
+        +'<span class="hero-date">'+fmtDate(dateStr)+(weekday(dateStr)?' '+weekday(dateStr):'')+'</span></div>'
+        +'<h1 class="hero-title">AI 日报</h1>'
+        +'<p class="hero-sub">今日共 <strong>'+m.total+'</strong> 条 · 覆盖 模型 / 产品 / 行业 / 论文 / 观点 五大版块</p>'
+        +'<div class="hero-stats">'+stats+'</div>'
+        +'<div class="hero-note">'+note+'</div>';
+    }
+
+    function renderNav(m){
+      var links=m.secs.map(function(s){
+        return '<a href="#sec-'+s.key+'">'+s.icon+' '+esc(s.label)+' <b>'+s.items.length+'</b></a>';
+      }).join("");
+      return links+'<a href="#hero" class="nav-all">全部 <b>'+m.total+'</b></a>';
+    }
+
+    function renderContent(m){
+      return m.secs.map(function(s){
+        var body;
+        if(s.items.length===0){
+          body='<div class="empty">今日暂未收录「'+esc(s.label)+'」版块内容</div>';
+        }else{
+          body='<div class="grid">'+s.items.map(function(it){
+            var title=esc(it.title||"(无标题)");
+            var permalink=esc(it.permalink||it.sourceUrl||"#");
+            var srcUrl=esc(it.sourceUrl||it.permalink||"#");
+            var srcName=esc(it.sourceName||"AI HOT");
+            return '<article class="card" style="--c:'+s.color+'">'
+              +'<div class="card-num">'+it._n+'</div>'
+              +'<h3 class="card-title"><a href="'+permalink+'" target="_blank" rel="noopener">'+title+'</a></h3>'
+              +'<p class="card-sum">'+esc(it.summary||"")+'</p>'
+              +'<div class="card-foot"><span class="src"><span class="badge">'+srcName+'</span></span>'
+              +'<a class="lnk" href="'+srcUrl+'" target="_blank" rel="noopener">查看原文 ↗</a></div>'
+              +'</article>';
+          }).join("")+'</div>';
+        }
+        return '<section class="sec" id="sec-'+s.key+'">'
+          +'<div class="sec-head" style="--c:'+s.color+'">'
+          +'<span class="sec-ico">'+s.icon+'</span>'
+          +'<h2>'+esc(s.label)+'</h2>'
+          +'<span class="sec-count">'+s.items.length+' 条</span></div>'
+          +body+'</section>';
+      }).join("");
+    }
+
+    function render(env){
+      var m=normalize(env);
+      document.getElementById("hero").innerHTML=renderHero(m);
+      document.getElementById("nav").innerHTML=renderNav(m);
+      document.getElementById("content").innerHTML=renderContent(m);
+      var foot='数据来源：AI HOT（aihot.virxact.com）';
+      if(env.fetchedAt)foot+=' · 拉取于 '+esc(env.fetchedAt.replace('T',' ').slice(0,16));
+      document.getElementById("foot-meta").textContent=foot;
+      document.title='AI HOT 晨报 · '+(env.usedDate||"");
+      return m;
+    }
+
+    // initial render
+    var dataEl=document.getElementById("aihot-data");
+    var env=JSON.parse(dataEl.textContent);
+    render(env);
+
+    // ---------- 历史日报切换 ----------
+    var TODAY_ENV=env;
+    var HIST_INDEX=JSON.parse(document.getElementById("hist-index").textContent||"[]");
+    var histbar=document.getElementById("histbar");
+    var chips=document.getElementById("chips");
+    var banner=document.getElementById("histbanner");
+    var histToggle=document.getElementById("histToggle");
+
+    function hideBanner(){ banner.hidden=true; banner.innerHTML=""; }
+    function showBanner(d){ banner.hidden=false; banner.innerHTML='📅 正在查看 <b>'+esc(d)+'</b>（历史快照） · 点击「🏠 今日」返回最新'; }
+    function switchTo(e){
+      render(e);
+      if(e===TODAY_ENV || (e.usedDate&&TODAY_ENV.usedDate&&e.usedDate===TODAY_ENV.usedDate)){ hideBanner(); }
+      else { showBanner(e.usedDate||""); }
+    }
+    function chipHome(){
+      var b=document.createElement("button");
+      b.className="chip chip-home"; b.type="button"; b.textContent="🏠 今日";
+      b.onclick=function(){ switchTo(TODAY_ENV); window.scrollTo({top:0,behavior:"smooth"}); };
+      return b;
+    }
+    function buildChipsInline(hist){
+      chips.innerHTML=""; chips.appendChild(chipHome());
+      (hist.days||[]).forEach(function(d){
+        if(d.env&&d.env.usedDate&&TODAY_ENV.usedDate&&d.env.usedDate===TODAY_ENV.usedDate) return;
+        var c=document.createElement("button");
+        c.type="button"; c.className="chip";
+        c.textContent=d.date.slice(5)+" "+d.weekday+" · "+d.total+" 条";
+        c.onclick=function(){ switchTo(d.env); window.scrollTo({top:0,behavior:"smooth"}); };
+        chips.appendChild(c);
+      });
+    }
+    function buildChipsLinks(idx){
+      chips.innerHTML=""; chips.appendChild(chipHome());
+      (idx||[]).forEach(function(d){
+        var a=document.createElement("a");
+        a.className="chip"; a.textContent=d.date.slice(5)+" "+d.weekday+" · "+d.total+" 条";
+        a.href=d.file||("archive/ai-daily-"+d.date+".html"); a.target="_self";
+        chips.appendChild(a);
+      });
+    }
+    function loadHistory(){ return fetch("records/history.json").then(function(r){ if(!r.ok) throw 0; return r.json(); }); }
+    function openHistory(){
+      histbar.hidden=!histbar.hidden;
+      if(histbar.hidden||chips.childElementCount) return;
+      if(location.protocol==="https:"){
+        loadHistory().then(buildChipsInline).catch(function(){ buildChipsLinks(HIST_INDEX); });
+      } else {
+        buildChipsLinks(HIST_INDEX);
+      }
+    }
+    histToggle.addEventListener("click", openHistory);
+
+    // refresh (best-effort): refetch latest daily; fallback through CORS proxies
+    var btn=document.getElementById("refreshBtn");
+    var toast=document.getElementById("toast");
+    var toastT;
+    function showToast(msg){toast.textContent=msg;toast.classList.add("show");clearTimeout(toastT);toastT=setTimeout(function(){toast.classList.remove("show");},2600);}
+    function tryFetch(url,opts){return fetch(url,opts);}
+    btn.addEventListener("click",function(){
+      btn.disabled=true;showToast("正在刷新…");
+      var direct="https://aihot.virxact.com/api/public/daily";
+      var proxies=[
+        "https://api.allorigins.win/raw?url="+encodeURIComponent(direct),
+        "https://corsproxy.io/?url="+encodeURIComponent(direct)
+      ];
+      var attempts=[direct].concat(proxies);
+      (function next(i){
+        if(i>=attempts.length){btn.disabled=false;showToast("刷新失败：浏览器网络/CORS 受限，已保留当前内容");return;}
+        tryFetch(attempts[i],{headers:{"User-Agent":"Mozilla/5.0"}}).then(function(r){return r.ok?r.json():Promise.reject("http "+r.status);}).then(function(json){
+          var ne={source:json,usedDate:json.date,isToday:false,fallback:true,fetchedAt:new Date().toISOString()};
+          render(ne);TODAY_ENV=ne;hideBanner();btn.disabled=false;showToast("已更新至最新一期（"+json.date+"）");
+        }).catch(function(e){next(i+1);});
+      })(0);
+    });
+  })();
+  </script>
+</body>
+</html>
